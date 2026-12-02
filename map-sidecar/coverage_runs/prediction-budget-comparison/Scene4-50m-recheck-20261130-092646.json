@@ -1,0 +1,62 @@
+{
+  "scene": "Scene4",
+  "heightMetres": 50,
+  "verifiedOn": "2026-11-30",
+  "test": "offline fixed-route pose replay comparing two independently stored forecasts",
+  "newFlight": false,
+  "liveBudgetChanged": false,
+  "occlusionIncluded": true,
+  "sameStartAndOtherSettings": true,
+  "mapOpticsAndForecastEngineMatched": true,
+  "candidatesAndRouteIdentical": true,
+  "verifiedCameraPosesPerForecast": 109,
+  "allIndividualAndCumulativeFootprintsMatched": true,
+  "totalCandidateGroundSquareMetres": 25537,
+  "forecasts": [
+    {
+      "source": "20261127-183942-477899ef",
+      "budgetSeconds": 1800,
+      "secondsIncludingReturn": 194.46199344913515,
+      "coveredSquareMetres": 13291,
+      "coveragePercent": 52.04605082821005,
+      "numberOfInitialInsertionsRejectedForBudget": 0
+    },
+    {
+      "source": "20261127-192829-054d4d81",
+      "budgetSeconds": null,
+      "secondsIncludingReturn": 194.46199344913515,
+      "coveredSquareMetres": 13291,
+      "coveragePercent": 52.04605082821005,
+      "numberOfInitialInsertionsRejectedForBudget": 0
+    }
+  ],
+  "forecastsStopReasonDuringInitialSelection": "bounded-stop-count-reached",
+  "flightsVerifiedByRecountingUniqueGroundCells": [
+    {
+      "run": "5ef0ee60e5084000b3e712502e3c6040",
+      "mode": "saved-route",
+      "matchedSameRoute": true,
+      "budgetSeconds": 1800,
+      "countedSeconds": 1431.717999999877,
+      "remainingSeconds": 368.28200000012293,
+      "observedSquareMetres": 19959.75,
+      "coveragePercent": 78.16012060931197,
+      "framesCompleted": 113,
+      "framesTotal": 113,
+      "stopReason": "saved-route-complete"
+    },
+    {
+      "run": "ca0eac00cd204733b98d7206f0451fb6",
+      "mode": "saved-route",
+      "matchedSameRoute": true,
+      "budgetSeconds": 1800,
+      "countedSeconds": 1428.3600000003353,
+      "remainingSeconds": 371.6399999996647,
+      "observedSquareMetres": 19975.5,
+      "coveragePercent": 78.22179582566473,
+      "framesCompleted": 113,
+      "framesTotal": 113,
+      "stopReason": "saved-route-complete"
+    }
+  ]
+}

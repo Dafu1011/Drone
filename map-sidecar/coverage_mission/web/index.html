@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>区域排查 · 动态视角规划</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><span class="mark">◈</span><div><small>EMBODIED CITY / COVERAGE LAB</small><h1>动态视角 · 区域排查</h1></div></div><div class="header-right"><span id="mode" class="pill">合成场景</span><span id="status" class="pill">准备就绪</span><a href="http://127.0.0.1:8765" target="_blank" rel="noreferrer">原始五层地图 ↗</a></div></header>
+<main><aside>
+<div class="section-title"><span>01</span> 任务设置</div>
+<button id="followCLI" class="secondary">跟随命令行任务 / 查看最新结果</button><p id="feedStatus" class="muted">网页任务与命令行任务可在此切换。</p>
+<p><a href="http://127.0.0.1:8771/" target="_blank" rel="noreferrer">多高度探索预评估 · 三图与航线 ↗</a></p><p class="muted">先运行 python predict_main.py，查看预计可见范围和路线；预测与实测记录分开显示。</p>
+<label>任务目标<select id="objective"><option value="coverage">区域覆盖</option><option value="target_search">限时寻找指定目标</option></select></label>
+<label>数据集任务编号<input id="taskId" value="1" inputmode="numeric"></label>
+<label class="check"><input id="syntheticAbsent" type="checkbox">合成测试：无目标对照（不改变真实场景）</label>
+<label>扫描区域<select id="source"><option value="District01">01 核心南区 · 6.72 km² · 超清</option><option value="block">合成街区 · 算法测试</option><option value="single">合成单楼 · 算法测试</option><option>Scene1</option><option>Scene2</option><option>Scene3</option><option>Scene4</option><option>Scene5</option><option>Scene6</option></select></label>
+<label>规划策略<select id="strategy"><option value="dynamic">动态视角 + 盲区补扫</option><option value="lawnmower">基线：固定扫线</option><option value="rotate">基线：原地转向</option></select></label>
+<div class="form-row"><label>时间预算 / 秒<input id="budget" type="number" min="10" max="3600" value="120"></label><label>覆盖采样 / 米<select id="resolution"><option value="0.5">0.5</option><option value="1" selected>1</option><option value="2">2</option><option value="4">4</option></select></label></div>
+<div class="actions"><button data-budget="180">3 分钟</button><button data-budget="300">5 分钟</button><button data-budget="600">10 分钟</button></div>
+<div class="form-row"><label>高度上限 / 米<input id="maxAltitude" type="number" min="23" max="200" value="60"></label><label>地面高程 / 米<input id="ground" type="number" value="0" step="0.1"></label></div>
+<button id="configure" class="secondary">载入区域 / 新建任务</button><button id="locate" class="secondary" style="margin-top:8px">超清查看无人机 / 验收位置</button><p id="precision" class="muted">原始底图 0.1 m · 地面校准 0.5 m · 全区分母不裁剪</p>
+<div class="actions"><button id="start" class="primary">开始扫描</button><button id="step">单步</button><button id="pause">暂停</button><button id="stop" class="danger">停止</button></div>
+<p id="notice" class="notice" role="status">合成测试使用独立几何传感器校验，不代表真实城市实测。</p>
+<details id="liveDetails"><summary>真实 AirSim 接入</summary><label>相机名称<input id="camera" value="0"></label><label>车辆名称（默认留空）<input id="vehicle" value=""></label><div class="actions"><button id="observe">只读观测</button><button id="fly">执行连续飞行</button><button id="land" disabled>结束后降落</button></div><p class="muted">载入南区或 Scene 底图后接入。自主飞行要求无人机已在区域内起飞。深度帧确认后才累计覆盖；任务结束后持续悬停，可点击降落释放控制。</p></details>
+<div class="section-title"><span>02</span> 图层与轨迹</div>
+<label>地图视野（不改变任务范围）<select id="mapRegion"><option value="activity">已扫区域与航迹</option><option value="overview" selected>全域：南区 + Scene1～6</option><option value="task">当前任务范围</option><option value="District01">01 核心南区</option><option>Scene1</option><option>Scene2</option><option>Scene3</option><option>Scene4</option><option>Scene5</option><option>Scene6</option></select></label>
+<label class="check"><input id="showScanned" type="checkbox" checked>累计已扫描区域（绿色）</label>
+<label class="check"><input id="showVisible" type="checkbox" checked>最近观测的可见范围</label><label class="check"><input id="showBlocked" type="checkbox" checked>最近观测视角的遮挡（黄色纹理）</label><label class="check"><input id="showPlan" type="checkbox" checked>下一段计划航线</label><label class="check"><input id="showTrail" type="checkbox" checked>历史飞行路线</label>
+<div id="targetAnnotationControls"></div>
+<div class="section-title"><span>03</span> 记录与对比</div>
+<div class="actions"><button id="export">导出任务 JSON</button><button id="image">导出高清地图</button></div>
+<label class="file-label">导入任务回放<input id="import" type="file" accept="application/json,.json"></label>
+<button id="compare" class="secondary">运行三策略 × 两场景实验</button><p class="muted">同一起点、相机与预算；规划耗时计入预算。结果保存 JSON、CSV 和完整回放。</p>
+<button id="searchCompare" class="secondary">3 / 5 / 10 分钟目标搜索对比</button><p class="muted">三策略 × 有／无目标，共 18 组模拟回归。真实最佳预算需通过有真值的 AirSim 实验确定。</p>
+</aside>
+<section class="workspace">
+<article class="panel" id="searchPanel" style="margin-bottom:18px" hidden><h2 id="searchOutcome">限时目标搜索</h2><p id="searchTarget"></p><p id="searchProgress"></p><p id="searchConclusion"></p><p id="searchReason"></p><p id="landingResult"></p></article>
+<div class="metrics"><article><small id="coverageLabel">累计已观测场景投影</small><strong id="coverage">0<span>%</span></strong><div class="meter"><i id="meter"></i></div></article><article><small>已扫 / 待扫面积 · m²</small><strong id="areas">0 / 0</strong><p id="areaMeaning">实测表面的水平投影</p></article><article><small>任务时间 / 预算 · s</small><strong id="elapsed">0 / 120</strong><p id="planning">规划等待中</p></article><article><small>最大连续未扫区域 · m²</small><strong id="largest">0</strong><p id="unknown">未知几何 0 m²</p></article></div>
+<div class="search-timer" id="searchTimer" hidden>
+  <div class="search-timer-reading"><span id="searchTimeLabel">无人机已搜索时间</span><output id="searchTime" role="timer" aria-live="off" aria-labelledby="searchTimeLabel">00:00.0</output><span id="searchTimeDetail">0.0 秒 · 等待开始</span></div>
+  <p>含扫描、识别与规划；起飞、返航和降落不计入</p>
+</div>
+<article class="map-card"><div class="map-heading"><div><h2 id="mapTitle">街区覆盖测试</h2><p id="subtitle">北向上 · ENU 米制坐标 · 累计覆盖与当前遮挡独立记录</p></div><div class="map-tools"><button id="focusCoverage">已扫区域与航迹</button><button id="zoomIn" aria-label="放大">＋</button><button id="zoomOut" aria-label="缩小">−</button><button id="fit">适应区域</button></div></div>
+<p id="coverageCaption" class="coverage-caption"></p>
+<nav class="tabs" aria-label="五层地图"><button data-layer="coverage" class="selected">05 涂鸦覆盖</button><button data-layer="base">01 基础地图</button><button data-layer="height">02 高度</button><button data-layer="semantic">03 语义</button><button data-layer="difficulty">04 覆盖难度</button></nav>
+<section id="surfacePanel" hidden style="border-block:1px solid #d7e4df;padding:12px 16px">
+<div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap"><strong>三维已知表面与盲区</strong><label>最低高程 <input id="surfaceLow" type="number" step="1" style="width:75px"> m</label><label>最高高程 <input id="surfaceHigh" type="number" step="1" style="width:75px"> m</label><button id="surfaceReset">全部高度 / 重置视角</button></div>
+<p id="surfaceHint" class="muted">拖动旋转 · 滚轮缩放 · 限定高度可查看墙脚、树冠下层。绿色为实测表面；黄色为最近视角遮挡；蓝色为上层已观测、下层待确认；米色未观测，灰色下层几何待验证。橙红点为无人机，深紫线为航迹。</p>
+<div style="position:relative;overflow:hidden"><canvas id="surfaceMap" aria-label="按高度和立面区分的三维已知区域" style="width:100%;height:520px;display:block;touch-action:none"></canvas><span id="surfaceTargetLabel" hidden style="position:absolute;pointer-events:none;padding:4px 7px;background:#fff7fe;color:#861591;border:1px solid #b31cbd;border-radius:4px;font-size:12px;font-weight:600;white-space:nowrap"></span></div>
+</section>
+<div class="map-stage"><canvas id="map" aria-label="无人机航迹与覆盖地图"></canvas><div class="north">N<br>↑</div><div class="map-badge" id="mapBadge">覆盖采样 1 m · 矢量航迹</div><div class="map-help">滚轮缩放 · 拖动平移 · 点击检查</div></div>
+<div class="legend"><span><i class="seen"></i><span id="legendKnown">俯视绿色：该格已建模各层均已观测</span></span><span id="legendUnderlayer"><i style="background:#267ee6"></i>蓝色：上层已观测、下层待确认</span><span id="legendPartial"><i style="background:#8b73b4"></i>紫色：部分高度 / 立面已知</span><span><i class="unseen"></i>浅米色：未观测</span><span><i class="blocked"></i>黄色：最近视角存在遮挡</span><span><i class="unknown"></i>灰色：几何未知</span><span><i class="route"></i>深紫线：飞行路线</span></div>
+<div class="timeline"><button id="realtime">实时</button><input id="timeline" aria-label="任务回放时间" type="range" min="0" max="0" value="0" step="0.001" disabled><span id="timeLabel">实时观测</span></div></article>
+<p class="muted" id="surfaceMeaning">三维视图中的绿色对应实际观测到的高度与表面；看到屋顶不代表立面、背面和下层已知。下方超清俯视图仅作分层状态摘要，紫色格需要在三维视图中继续检查。高程底图不是完整三维模型，不能用参考表面观测率宣布全区已知或目标不存在。</p>
+<div class="lower"><article class="panel"><div class="panel-heading"><h2>覆盖进程</h2><span id="pathLength">航程 0 m</span></div><canvas id="chart" aria-label="覆盖面积随时间变化"></canvas></article><article class="panel"><h2>区域检查 / 下一视点</h2><p id="inspection">点击地图中的未扫描区域，检查当前位置的遮挡状态。</p><div id="decision" class="decision">大块遮挡盲区优先补扫，并综合新增可见面积、重复观测和剩余返航时间选择视点。</div></article></div>
+<article class="panel" style="margin-top:18px"><h2>真实 AirSim 相机 / 验收证据</h2><p id="liveEvidence">等待真实仿真验收记录。</p><button id="liveReplay" disabled>回放最近实测</button><p class="muted">验收为局部实际飞行；全区未观测部分继续保持未扫描。下方为最近保存的真实相机画面，时间轴回放覆盖与航迹。</p><img id="liveCamera" alt="最近保存的真实相机画面" style="display:none;width:100%;max-width:640px;border-radius:8px"></article>
+<article class="panel comparisons"><div class="panel-heading"><h2>策略对比 · 独立几何校验</h2><span id="benchStatus">尚未运行</span></div><div class="table-scroll"><table><thead><tr><th>场景</th><th>策略</th><th>覆盖率</th><th>剩余面积</th><th>重复扫描</th><th>预测误标</th><th>耗时 / 预算</th><th>记录</th></tr></thead><tbody id="benchRows"><tr><td colspan="8">运行实验后显示结果；此处不会把预建底图计作已扫描。</td></tr></tbody></table></div></article>
+<article class="panel comparisons"><div class="panel-heading"><h2>限时搜索对比 · 模拟回归</h2><span id="searchBenchStatus">尚未运行</span></div><p class="muted">发现率、错误排除率和最佳预算需要足够的独立实测样本。下表不能代替真实目标搜索验收。</p><div class="table-scroll"><table><thead><tr><th>场景 / 真值</th><th>策略</th><th>预算</th><th>搜索结论</th><th>停止搜索</th><th>地面覆盖</th><th>检测覆盖</th><th>记录</th></tr></thead><tbody id="searchBenchRows"></tbody></table></div></article>
+</section></main><div id="toast" role="alert" hidden></div><script type="module" src="/app.mjs"></script></body></html>

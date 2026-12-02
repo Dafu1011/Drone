@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {taskIdentity,matchingAnnotation,targetDiagnostics} from './target-overlay.mjs';
+const world={bounds:[0,0,2,2],resolution:1,width:2,height:2};
+const annotation={taskId:'99',region:'Scene2',pointENU:[.25,.25,.25],displayOnly:true};
+const state={id:'one',search:{task:{id:'99',region:'Scene2'},outcome:'inconclusive',stoppedAt:2},metrics:{elapsed:4},states:[2,1,1,1],trail:[[10,0,10,1],[5,0,10,2],[.25,.25,10,3]],surfaceCoverage:{version:2,voxelWidth:4,voxelHeight:4,voxelResolution:.5,verticalResolution:.5,voxelKeys:[0]}};
+test('marker requires matching task and Scene and is never a detection',()=>{assert.equal(matchingAnnotation(state,annotation),annotation);assert.equal(matchingAnnotation({...state,search:{task:{id:'267',region:'Scene3'}}},annotation),null);assert.equal(matchingAnnotation(state,{...annotation,displayOnly:false}),null);assert.equal(taskIdentity({search:{task:{id:'synthetic'}}}),null);});
+test('seen ground near annotation does not mean target was found',()=>{const before=structuredClone(state),d=targetDiagnostics(world,state,annotation);assert.equal(d.nearbyVoxels,1);assert.equal(d.nearestObservedMetres,0);assert.equal(d.confirmed,false);assert.equal(d.insideROI,true);assert.deepEqual(state,before);});
+test('closest search distance excludes the return leg',()=>{const d=targetDiagnostics(world,state,annotation);assert.equal(d.closestSearchHorizontalMetres,Math.hypot(4.75,-.25));});
+test('same XY at roof height is not evidence of the lower target point',()=>{const d=targetDiagnostics(world,{...state,surfaceCoverage:{...state.surfaceCoverage,voxelKeys:[320]}},annotation);assert.equal(d.nearbyVoxels,0);assert.equal(d.nearestObservedMetres,10);});
+test('replay before observations and legacy data do not invent target observations',()=>{const empty=targetDiagnostics(world,{...state,trail:[],surfaceCoverage:{...state.surfaceCoverage,voxelKeys:[]}},annotation);assert.equal(empty.nearbyVoxels,0);assert.equal(empty.closestSearchHorizontalMetres,null);const legacy=targetDiagnostics(world,{...state,surfaceCoverage:{version:1}},annotation);assert.equal(legacy.nearbyVoxels,null);});
+test('out-of-region annotation is reported without changing mission bounds',()=>{const before=[...world.bounds];assert.equal(targetDiagnostics(world,state,{...annotation,pointENU:[100,100,20]}).insideROI,false);assert.deepEqual(world.bounds,before);});

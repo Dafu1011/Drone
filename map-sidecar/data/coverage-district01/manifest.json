@@ -1,0 +1,3371 @@
+{
+  "schema": 2,
+  "region": "District01",
+  "name": "01 核心南区",
+  "bounds": [
+    -6100.0,
+    4900.0,
+    -2900.0,
+    7000.0
+  ],
+  "resolution": 0.5,
+  "atlasVersion": "atlas-7ddafcd9dbd1-v9",
+  "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+  "sceneId": "embodiedcity-local-ned-v1",
+  "method": "progressive morphology + roughness + slope; live depth holdout checks stored separately",
+  "groundVerified": false,
+  "tiles": [
+    {
+      "id": "district01--6100-4900",
+      "bounds": [
+        -6120,
+        4880,
+        -5880,
+        5120
+      ],
+      "coreBounds": [
+        -6100,
+        4900,
+        -5900,
+        5100
+      ],
+      "groundArea": 25658.5,
+      "nonGroundArea": 12487.5,
+      "unknownArea": 1854.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-5100",
+      "bounds": [
+        -6120,
+        5080,
+        -5880,
+        5320
+      ],
+      "coreBounds": [
+        -6100,
+        5100,
+        -5900,
+        5300
+      ],
+      "groundArea": 27970.75,
+      "nonGroundArea": 10770.5,
+      "unknownArea": 1258.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-5300",
+      "bounds": [
+        -6120,
+        5280,
+        -5880,
+        5520
+      ],
+      "coreBounds": [
+        -6100,
+        5300,
+        -5900,
+        5500
+      ],
+      "groundArea": 27460.75,
+      "nonGroundArea": 11409.0,
+      "unknownArea": 1130.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-5500",
+      "bounds": [
+        -6120,
+        5480,
+        -5880,
+        5720
+      ],
+      "coreBounds": [
+        -6100,
+        5500,
+        -5900,
+        5700
+      ],
+      "groundArea": 32296.0,
+      "nonGroundArea": 5461.25,
+      "unknownArea": 2242.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-5700",
+      "bounds": [
+        -6120,
+        5680,
+        -5880,
+        5920
+      ],
+      "coreBounds": [
+        -6100,
+        5700,
+        -5900,
+        5900
+      ],
+      "groundArea": 37770.0,
+      "nonGroundArea": 1956.75,
+      "unknownArea": 273.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-5900",
+      "bounds": [
+        -6120,
+        5880,
+        -5880,
+        6120
+      ],
+      "coreBounds": [
+        -6100,
+        5900,
+        -5900,
+        6100
+      ],
+      "groundArea": 37705.5,
+      "nonGroundArea": 2099.75,
+      "unknownArea": 194.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-6100",
+      "bounds": [
+        -6120,
+        6080,
+        -5880,
+        6320
+      ],
+      "coreBounds": [
+        -6100,
+        6100,
+        -5900,
+        6300
+      ],
+      "groundArea": 32219.75,
+      "nonGroundArea": 7050.75,
+      "unknownArea": 729.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-6300",
+      "bounds": [
+        -6120,
+        6280,
+        -5880,
+        6520
+      ],
+      "coreBounds": [
+        -6100,
+        6300,
+        -5900,
+        6500
+      ],
+      "groundArea": 28811.0,
+      "nonGroundArea": 9727.25,
+      "unknownArea": 1461.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-6500",
+      "bounds": [
+        -6120,
+        6480,
+        -5880,
+        6720
+      ],
+      "coreBounds": [
+        -6100,
+        6500,
+        -5900,
+        6700
+      ],
+      "groundArea": 31057.5,
+      "nonGroundArea": 7768.25,
+      "unknownArea": 1174.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-6700",
+      "bounds": [
+        -6120,
+        6680,
+        -5880,
+        6920
+      ],
+      "coreBounds": [
+        -6100,
+        6700,
+        -5900,
+        6900
+      ],
+      "groundArea": 31889.25,
+      "nonGroundArea": 7172.5,
+      "unknownArea": 938.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--6100-6900",
+      "bounds": [
+        -6120,
+        6880,
+        -5880,
+        7020
+      ],
+      "coreBounds": [
+        -6100,
+        6900,
+        -5900,
+        7000
+      ],
+      "groundArea": 12279.75,
+      "nonGroundArea": 7126.25,
+      "unknownArea": 594.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-4900",
+      "bounds": [
+        -5920,
+        4880,
+        -5680,
+        5120
+      ],
+      "coreBounds": [
+        -5900,
+        4900,
+        -5700,
+        5100
+      ],
+      "groundArea": 25579.5,
+      "nonGroundArea": 13135.0,
+      "unknownArea": 1285.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-5100",
+      "bounds": [
+        -5920,
+        5080,
+        -5680,
+        5320
+      ],
+      "coreBounds": [
+        -5900,
+        5100,
+        -5700,
+        5300
+      ],
+      "groundArea": 25043.0,
+      "nonGroundArea": 13555.75,
+      "unknownArea": 1401.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-5300",
+      "bounds": [
+        -5920,
+        5280,
+        -5680,
+        5520
+      ],
+      "coreBounds": [
+        -5900,
+        5300,
+        -5700,
+        5500
+      ],
+      "groundArea": 27217.25,
+      "nonGroundArea": 11630.0,
+      "unknownArea": 1152.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-5500",
+      "bounds": [
+        -5920,
+        5480,
+        -5680,
+        5720
+      ],
+      "coreBounds": [
+        -5900,
+        5500,
+        -5700,
+        5700
+      ],
+      "groundArea": 21152.5,
+      "nonGroundArea": 13853.75,
+      "unknownArea": 4993.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-5700",
+      "bounds": [
+        -5920,
+        5680,
+        -5680,
+        5920
+      ],
+      "coreBounds": [
+        -5900,
+        5700,
+        -5700,
+        5900
+      ],
+      "groundArea": 38282.5,
+      "nonGroundArea": 1467.25,
+      "unknownArea": 250.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-5900",
+      "bounds": [
+        -5920,
+        5880,
+        -5680,
+        6120
+      ],
+      "coreBounds": [
+        -5900,
+        5900,
+        -5700,
+        6100
+      ],
+      "groundArea": 32006.25,
+      "nonGroundArea": 7406.25,
+      "unknownArea": 587.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-6100",
+      "bounds": [
+        -5920,
+        6080,
+        -5680,
+        6320
+      ],
+      "coreBounds": [
+        -5900,
+        6100,
+        -5700,
+        6300
+      ],
+      "groundArea": 28724.25,
+      "nonGroundArea": 9635.75,
+      "unknownArea": 1640.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-6300",
+      "bounds": [
+        -5920,
+        6280,
+        -5680,
+        6520
+      ],
+      "coreBounds": [
+        -5900,
+        6300,
+        -5700,
+        6500
+      ],
+      "groundArea": 28508.0,
+      "nonGroundArea": 10107.5,
+      "unknownArea": 1384.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-6500",
+      "bounds": [
+        -5920,
+        6480,
+        -5680,
+        6720
+      ],
+      "coreBounds": [
+        -5900,
+        6500,
+        -5700,
+        6700
+      ],
+      "groundArea": 29022.25,
+      "nonGroundArea": 9549.25,
+      "unknownArea": 1428.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-6700",
+      "bounds": [
+        -5920,
+        6680,
+        -5680,
+        6920
+      ],
+      "coreBounds": [
+        -5900,
+        6700,
+        -5700,
+        6900
+      ],
+      "groundArea": 32221.0,
+      "nonGroundArea": 7006.0,
+      "unknownArea": 773.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5900-6900",
+      "bounds": [
+        -5920,
+        6880,
+        -5680,
+        7020
+      ],
+      "coreBounds": [
+        -5900,
+        6900,
+        -5700,
+        7000
+      ],
+      "groundArea": 14197.25,
+      "nonGroundArea": 5293.75,
+      "unknownArea": 509.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-4900",
+      "bounds": [
+        -5720,
+        4880,
+        -5480,
+        5120
+      ],
+      "coreBounds": [
+        -5700,
+        4900,
+        -5500,
+        5100
+      ],
+      "groundArea": 32711.75,
+      "nonGroundArea": 6563.75,
+      "unknownArea": 724.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-5100",
+      "bounds": [
+        -5720,
+        5080,
+        -5480,
+        5320
+      ],
+      "coreBounds": [
+        -5700,
+        5100,
+        -5500,
+        5300
+      ],
+      "groundArea": 33540.5,
+      "nonGroundArea": 5533.25,
+      "unknownArea": 926.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-5300",
+      "bounds": [
+        -5720,
+        5280,
+        -5480,
+        5520
+      ],
+      "coreBounds": [
+        -5700,
+        5300,
+        -5500,
+        5500
+      ],
+      "groundArea": 32658.5,
+      "nonGroundArea": 6438.0,
+      "unknownArea": 903.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-5500",
+      "bounds": [
+        -5720,
+        5480,
+        -5480,
+        5720
+      ],
+      "coreBounds": [
+        -5700,
+        5500,
+        -5500,
+        5700
+      ],
+      "groundArea": 27094.75,
+      "nonGroundArea": 11213.75,
+      "unknownArea": 1691.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-5700",
+      "bounds": [
+        -5720,
+        5680,
+        -5480,
+        5920
+      ],
+      "coreBounds": [
+        -5700,
+        5700,
+        -5500,
+        5900
+      ],
+      "groundArea": 31964.5,
+      "nonGroundArea": 5838.5,
+      "unknownArea": 2197.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-5900",
+      "bounds": [
+        -5720,
+        5880,
+        -5480,
+        6120
+      ],
+      "coreBounds": [
+        -5700,
+        5900,
+        -5500,
+        6100
+      ],
+      "groundArea": 30604.25,
+      "nonGroundArea": 7710.75,
+      "unknownArea": 1685.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-6100",
+      "bounds": [
+        -5720,
+        6080,
+        -5480,
+        6320
+      ],
+      "coreBounds": [
+        -5700,
+        6100,
+        -5500,
+        6300
+      ],
+      "groundArea": 30662.5,
+      "nonGroundArea": 6115.0,
+      "unknownArea": 3222.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-6300",
+      "bounds": [
+        -5720,
+        6280,
+        -5480,
+        6520
+      ],
+      "coreBounds": [
+        -5700,
+        6300,
+        -5500,
+        6500
+      ],
+      "groundArea": 33056.0,
+      "nonGroundArea": 4882.25,
+      "unknownArea": 2061.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-6500",
+      "bounds": [
+        -5720,
+        6480,
+        -5480,
+        6720
+      ],
+      "coreBounds": [
+        -5700,
+        6500,
+        -5500,
+        6700
+      ],
+      "groundArea": 33656.25,
+      "nonGroundArea": 4890.75,
+      "unknownArea": 1453.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-6700",
+      "bounds": [
+        -5720,
+        6680,
+        -5480,
+        6920
+      ],
+      "coreBounds": [
+        -5700,
+        6700,
+        -5500,
+        6900
+      ],
+      "groundArea": 33456.25,
+      "nonGroundArea": 3824.0,
+      "unknownArea": 2719.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5700-6900",
+      "bounds": [
+        -5720,
+        6880,
+        -5480,
+        7020
+      ],
+      "coreBounds": [
+        -5700,
+        6900,
+        -5500,
+        7000
+      ],
+      "groundArea": 17059.25,
+      "nonGroundArea": 2076.0,
+      "unknownArea": 864.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-4900",
+      "bounds": [
+        -5520,
+        4880,
+        -5280,
+        5120
+      ],
+      "coreBounds": [
+        -5500,
+        4900,
+        -5300,
+        5100
+      ],
+      "groundArea": 27299.25,
+      "nonGroundArea": 11030.0,
+      "unknownArea": 1670.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-5100",
+      "bounds": [
+        -5520,
+        5080,
+        -5280,
+        5320
+      ],
+      "coreBounds": [
+        -5500,
+        5100,
+        -5300,
+        5300
+      ],
+      "groundArea": 20333.5,
+      "nonGroundArea": 17801.25,
+      "unknownArea": 1865.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-5300",
+      "bounds": [
+        -5520,
+        5280,
+        -5280,
+        5520
+      ],
+      "coreBounds": [
+        -5500,
+        5300,
+        -5300,
+        5500
+      ],
+      "groundArea": 25988.25,
+      "nonGroundArea": 12680.0,
+      "unknownArea": 1331.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-5500",
+      "bounds": [
+        -5520,
+        5480,
+        -5280,
+        5720
+      ],
+      "coreBounds": [
+        -5500,
+        5500,
+        -5300,
+        5700
+      ],
+      "groundArea": 24443.5,
+      "nonGroundArea": 13423.25,
+      "unknownArea": 2133.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-5700",
+      "bounds": [
+        -5520,
+        5680,
+        -5280,
+        5920
+      ],
+      "coreBounds": [
+        -5500,
+        5700,
+        -5300,
+        5900
+      ],
+      "groundArea": 22695.5,
+      "nonGroundArea": 12981.75,
+      "unknownArea": 4322.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-5900",
+      "bounds": [
+        -5520,
+        5880,
+        -5280,
+        6120
+      ],
+      "coreBounds": [
+        -5500,
+        5900,
+        -5300,
+        6100
+      ],
+      "groundArea": 26349.75,
+      "nonGroundArea": 9038.25,
+      "unknownArea": 4612.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-6100",
+      "bounds": [
+        -5520,
+        6080,
+        -5280,
+        6320
+      ],
+      "coreBounds": [
+        -5500,
+        6100,
+        -5300,
+        6300
+      ],
+      "groundArea": 23127.25,
+      "nonGroundArea": 12987.0,
+      "unknownArea": 3885.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5500-6300",
+      "bounds": [
+        -5520,
+        6280,
+        -5280,
+        6520
+      ],
+      "coreBounds": [
+        -5500,
+        6300,
+        -5300,
+        6500
+      ],
+      "groundArea": 24905.75,
+      "nonGroundArea": 10912.25,
+      "unknownArea": 4182.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5500-6500",
+      "bounds": [
+        -5520,
+        6480,
+        -5280,
+        6720
+      ],
+      "coreBounds": [
+        -5500,
+        6500,
+        -5300,
+        6700
+      ],
+      "groundArea": 28672.75,
+      "nonGroundArea": 7036.5,
+      "unknownArea": 4290.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5500-6700",
+      "bounds": [
+        -5520,
+        6680,
+        -5280,
+        6920
+      ],
+      "coreBounds": [
+        -5500,
+        6700,
+        -5300,
+        6900
+      ],
+      "groundArea": 32913.75,
+      "nonGroundArea": 4232.0,
+      "unknownArea": 2854.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5500-6900",
+      "bounds": [
+        -5520,
+        6880,
+        -5280,
+        7020
+      ],
+      "coreBounds": [
+        -5500,
+        6900,
+        -5300,
+        7000
+      ],
+      "groundArea": 16545.0,
+      "nonGroundArea": 2210.0,
+      "unknownArea": 1245.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5300-4900",
+      "bounds": [
+        -5320,
+        4880,
+        -5080,
+        5120
+      ],
+      "coreBounds": [
+        -5300,
+        4900,
+        -5100,
+        5100
+      ],
+      "groundArea": 34346.25,
+      "nonGroundArea": 3893.0,
+      "unknownArea": 1760.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5300-5100",
+      "bounds": [
+        -5320,
+        5080,
+        -5080,
+        5320
+      ],
+      "coreBounds": [
+        -5300,
+        5100,
+        -5100,
+        5300
+      ],
+      "groundArea": 27574.5,
+      "nonGroundArea": 9490.5,
+      "unknownArea": 2935.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5300-5300",
+      "bounds": [
+        -5320,
+        5280,
+        -5080,
+        5520
+      ],
+      "coreBounds": [
+        -5300,
+        5300,
+        -5100,
+        5500
+      ],
+      "groundArea": 28120.0,
+      "nonGroundArea": 9917.0,
+      "unknownArea": 1963.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5300-5500",
+      "bounds": [
+        -5320,
+        5480,
+        -5080,
+        5720
+      ],
+      "coreBounds": [
+        -5300,
+        5500,
+        -5100,
+        5700
+      ],
+      "groundArea": 26719.0,
+      "nonGroundArea": 11259.75,
+      "unknownArea": 2021.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5300-5700",
+      "bounds": [
+        -5320,
+        5680,
+        -5080,
+        5920
+      ],
+      "coreBounds": [
+        -5300,
+        5700,
+        -5100,
+        5900
+      ],
+      "groundArea": 18745.25,
+      "nonGroundArea": 16149.25,
+      "unknownArea": 5105.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5300-5900",
+      "bounds": [
+        -5320,
+        5880,
+        -5080,
+        6120
+      ],
+      "coreBounds": [
+        -5300,
+        5900,
+        -5100,
+        6100
+      ],
+      "groundArea": 18092.75,
+      "nonGroundArea": 16858.75,
+      "unknownArea": 5048.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5300-6100",
+      "bounds": [
+        -5320,
+        6080,
+        -5080,
+        6320
+      ],
+      "coreBounds": [
+        -5300,
+        6100,
+        -5100,
+        6300
+      ],
+      "groundArea": 20025.0,
+      "nonGroundArea": 14342.0,
+      "unknownArea": 5633.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5300-6300",
+      "bounds": [
+        -5320,
+        6280,
+        -5080,
+        6520
+      ],
+      "coreBounds": [
+        -5300,
+        6300,
+        -5100,
+        6500
+      ],
+      "groundArea": 18371.5,
+      "nonGroundArea": 15887.0,
+      "unknownArea": 5741.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5300-6500",
+      "bounds": [
+        -5320,
+        6480,
+        -5080,
+        6720
+      ],
+      "coreBounds": [
+        -5300,
+        6500,
+        -5100,
+        6700
+      ],
+      "groundArea": 22443.0,
+      "nonGroundArea": 13565.5,
+      "unknownArea": 3991.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5300-6700",
+      "bounds": [
+        -5320,
+        6680,
+        -5080,
+        6920
+      ],
+      "coreBounds": [
+        -5300,
+        6700,
+        -5100,
+        6900
+      ],
+      "groundArea": 24612.0,
+      "nonGroundArea": 10649.0,
+      "unknownArea": 4739.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5300-6900",
+      "bounds": [
+        -5320,
+        6880,
+        -5080,
+        7020
+      ],
+      "coreBounds": [
+        -5300,
+        6900,
+        -5100,
+        7000
+      ],
+      "groundArea": 11663.25,
+      "nonGroundArea": 6003.0,
+      "unknownArea": 2333.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5100-4900",
+      "bounds": [
+        -5120,
+        4880,
+        -4880,
+        5120
+      ],
+      "coreBounds": [
+        -5100,
+        4900,
+        -4900,
+        5100
+      ],
+      "groundArea": 26450.75,
+      "nonGroundArea": 12407.5,
+      "unknownArea": 1141.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5100-5100",
+      "bounds": [
+        -5120,
+        5080,
+        -4880,
+        5320
+      ],
+      "coreBounds": [
+        -5100,
+        5100,
+        -4900,
+        5300
+      ],
+      "groundArea": 26090.75,
+      "nonGroundArea": 12740.5,
+      "unknownArea": 1168.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5100-5300",
+      "bounds": [
+        -5120,
+        5280,
+        -4880,
+        5520
+      ],
+      "coreBounds": [
+        -5100,
+        5300,
+        -4900,
+        5500
+      ],
+      "groundArea": 24095.5,
+      "nonGroundArea": 12290.25,
+      "unknownArea": 3614.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5100-5500",
+      "bounds": [
+        -5120,
+        5480,
+        -4880,
+        5720
+      ],
+      "coreBounds": [
+        -5100,
+        5500,
+        -4900,
+        5700
+      ],
+      "groundArea": 25331.0,
+      "nonGroundArea": 11770.5,
+      "unknownArea": 2898.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--5100-5700",
+      "bounds": [
+        -5120,
+        5680,
+        -4880,
+        5920
+      ],
+      "coreBounds": [
+        -5100,
+        5700,
+        -4900,
+        5900
+      ],
+      "groundArea": 27037.25,
+      "nonGroundArea": 8992.25,
+      "unknownArea": 3970.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5100-5900",
+      "bounds": [
+        -5120,
+        5880,
+        -4880,
+        6120
+      ],
+      "coreBounds": [
+        -5100,
+        5900,
+        -4900,
+        6100
+      ],
+      "groundArea": 15446.25,
+      "nonGroundArea": 21783.25,
+      "unknownArea": 2770.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5100-6100",
+      "bounds": [
+        -5120,
+        6080,
+        -4880,
+        6320
+      ],
+      "coreBounds": [
+        -5100,
+        6100,
+        -4900,
+        6300
+      ],
+      "groundArea": 22694.0,
+      "nonGroundArea": 12349.0,
+      "unknownArea": 4957.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5100-6300",
+      "bounds": [
+        -5120,
+        6280,
+        -4880,
+        6520
+      ],
+      "coreBounds": [
+        -5100,
+        6300,
+        -4900,
+        6500
+      ],
+      "groundArea": 23795.25,
+      "nonGroundArea": 11289.5,
+      "unknownArea": 4915.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5100-6500",
+      "bounds": [
+        -5120,
+        6480,
+        -4880,
+        6720
+      ],
+      "coreBounds": [
+        -5100,
+        6500,
+        -4900,
+        6700
+      ],
+      "groundArea": 25486.5,
+      "nonGroundArea": 10220.25,
+      "unknownArea": 4293.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5100-6700",
+      "bounds": [
+        -5120,
+        6680,
+        -4880,
+        6920
+      ],
+      "coreBounds": [
+        -5100,
+        6700,
+        -4900,
+        6900
+      ],
+      "groundArea": 22566.5,
+      "nonGroundArea": 10683.0,
+      "unknownArea": 6750.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--5100-6900",
+      "bounds": [
+        -5120,
+        6880,
+        -4880,
+        7020
+      ],
+      "coreBounds": [
+        -5100,
+        6900,
+        -4900,
+        7000
+      ],
+      "groundArea": 10889.5,
+      "nonGroundArea": 5913.75,
+      "unknownArea": 3196.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4900-4900",
+      "bounds": [
+        -4920,
+        4880,
+        -4680,
+        5120
+      ],
+      "coreBounds": [
+        -4900,
+        4900,
+        -4700,
+        5100
+      ],
+      "groundArea": 28188.5,
+      "nonGroundArea": 10661.25,
+      "unknownArea": 1150.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4900-5100",
+      "bounds": [
+        -4920,
+        5080,
+        -4680,
+        5320
+      ],
+      "coreBounds": [
+        -4900,
+        5100,
+        -4700,
+        5300
+      ],
+      "groundArea": 21569.75,
+      "nonGroundArea": 15043.5,
+      "unknownArea": 3386.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4900-5300",
+      "bounds": [
+        -4920,
+        5280,
+        -4680,
+        5520
+      ],
+      "coreBounds": [
+        -4900,
+        5300,
+        -4700,
+        5500
+      ],
+      "groundArea": 19641.25,
+      "nonGroundArea": 16540.5,
+      "unknownArea": 3818.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4900-5500",
+      "bounds": [
+        -4920,
+        5480,
+        -4680,
+        5720
+      ],
+      "coreBounds": [
+        -4900,
+        5500,
+        -4700,
+        5700
+      ],
+      "groundArea": 27458.25,
+      "nonGroundArea": 7981.0,
+      "unknownArea": 4560.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4900-5700",
+      "bounds": [
+        -4920,
+        5680,
+        -4680,
+        5920
+      ],
+      "coreBounds": [
+        -4900,
+        5700,
+        -4700,
+        5900
+      ],
+      "groundArea": 19997.75,
+      "nonGroundArea": 16259.25,
+      "unknownArea": 3743.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4900-5900",
+      "bounds": [
+        -4920,
+        5880,
+        -4680,
+        6120
+      ],
+      "coreBounds": [
+        -4900,
+        5900,
+        -4700,
+        6100
+      ],
+      "groundArea": 25741.25,
+      "nonGroundArea": 10063.75,
+      "unknownArea": 4195.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4900-6100",
+      "bounds": [
+        -4920,
+        6080,
+        -4680,
+        6320
+      ],
+      "coreBounds": [
+        -4900,
+        6100,
+        -4700,
+        6300
+      ],
+      "groundArea": 25258.75,
+      "nonGroundArea": 10832.5,
+      "unknownArea": 3908.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4900-6300",
+      "bounds": [
+        -4920,
+        6280,
+        -4680,
+        6520
+      ],
+      "coreBounds": [
+        -4900,
+        6300,
+        -4700,
+        6500
+      ],
+      "groundArea": 26386.0,
+      "nonGroundArea": 8673.0,
+      "unknownArea": 4941.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4900-6500",
+      "bounds": [
+        -4920,
+        6480,
+        -4680,
+        6720
+      ],
+      "coreBounds": [
+        -4900,
+        6500,
+        -4700,
+        6700
+      ],
+      "groundArea": 14398.25,
+      "nonGroundArea": 15495.75,
+      "unknownArea": 10106.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4900-6700",
+      "bounds": [
+        -4920,
+        6680,
+        -4680,
+        6920
+      ],
+      "coreBounds": [
+        -4900,
+        6700,
+        -4700,
+        6900
+      ],
+      "groundArea": 20606.75,
+      "nonGroundArea": 12446.5,
+      "unknownArea": 6946.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4900-6900",
+      "bounds": [
+        -4920,
+        6880,
+        -4680,
+        7020
+      ],
+      "coreBounds": [
+        -4900,
+        6900,
+        -4700,
+        7000
+      ],
+      "groundArea": 10396.0,
+      "nonGroundArea": 6386.5,
+      "unknownArea": 3217.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4700-4900",
+      "bounds": [
+        -4720,
+        4880,
+        -4480,
+        5120
+      ],
+      "coreBounds": [
+        -4700,
+        4900,
+        -4500,
+        5100
+      ],
+      "groundArea": 35037.75,
+      "nonGroundArea": 4318.0,
+      "unknownArea": 644.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4700-5100",
+      "bounds": [
+        -4720,
+        5080,
+        -4480,
+        5320
+      ],
+      "coreBounds": [
+        -4700,
+        5100,
+        -4500,
+        5300
+      ],
+      "groundArea": 22964.0,
+      "nonGroundArea": 14472.75,
+      "unknownArea": 2563.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4700-5300",
+      "bounds": [
+        -4720,
+        5280,
+        -4480,
+        5520
+      ],
+      "coreBounds": [
+        -4700,
+        5300,
+        -4500,
+        5500
+      ],
+      "groundArea": 23101.0,
+      "nonGroundArea": 14017.75,
+      "unknownArea": 2881.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4700-5500",
+      "bounds": [
+        -4720,
+        5480,
+        -4480,
+        5720
+      ],
+      "coreBounds": [
+        -4700,
+        5500,
+        -4500,
+        5700
+      ],
+      "groundArea": 31905.75,
+      "nonGroundArea": 5011.25,
+      "unknownArea": 3083.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4700-5700",
+      "bounds": [
+        -4720,
+        5680,
+        -4480,
+        5920
+      ],
+      "coreBounds": [
+        -4700,
+        5700,
+        -4500,
+        5900
+      ],
+      "groundArea": 13658.5,
+      "nonGroundArea": 21334.25,
+      "unknownArea": 5007.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4700-5900",
+      "bounds": [
+        -4720,
+        5880,
+        -4480,
+        6120
+      ],
+      "coreBounds": [
+        -4700,
+        5900,
+        -4500,
+        6100
+      ],
+      "groundArea": 18728.0,
+      "nonGroundArea": 16709.0,
+      "unknownArea": 4563.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4700-6100",
+      "bounds": [
+        -4720,
+        6080,
+        -4480,
+        6320
+      ],
+      "coreBounds": [
+        -4700,
+        6100,
+        -4500,
+        6300
+      ],
+      "groundArea": 20525.75,
+      "nonGroundArea": 14730.0,
+      "unknownArea": 4744.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4700-6300",
+      "bounds": [
+        -4720,
+        6280,
+        -4480,
+        6520
+      ],
+      "coreBounds": [
+        -4700,
+        6300,
+        -4500,
+        6500
+      ],
+      "groundArea": 27476.0,
+      "nonGroundArea": 7636.5,
+      "unknownArea": 4887.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4700-6500",
+      "bounds": [
+        -4720,
+        6480,
+        -4480,
+        6720
+      ],
+      "coreBounds": [
+        -4700,
+        6500,
+        -4500,
+        6700
+      ],
+      "groundArea": 20029.0,
+      "nonGroundArea": 15107.5,
+      "unknownArea": 4863.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4700-6700",
+      "bounds": [
+        -4720,
+        6680,
+        -4480,
+        6920
+      ],
+      "coreBounds": [
+        -4700,
+        6700,
+        -4500,
+        6900
+      ],
+      "groundArea": 26593.75,
+      "nonGroundArea": 8470.75,
+      "unknownArea": 4935.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4700-6900",
+      "bounds": [
+        -4720,
+        6880,
+        -4480,
+        7020
+      ],
+      "coreBounds": [
+        -4700,
+        6900,
+        -4500,
+        7000
+      ],
+      "groundArea": 8828.0,
+      "nonGroundArea": 8840.0,
+      "unknownArea": 2332.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4500-4900",
+      "bounds": [
+        -4520,
+        4880,
+        -4280,
+        5120
+      ],
+      "coreBounds": [
+        -4500,
+        4900,
+        -4300,
+        5100
+      ],
+      "groundArea": 32533.0,
+      "nonGroundArea": 6929.25,
+      "unknownArea": 537.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4500-5100",
+      "bounds": [
+        -4520,
+        5080,
+        -4280,
+        5320
+      ],
+      "coreBounds": [
+        -4500,
+        5100,
+        -4300,
+        5300
+      ],
+      "groundArea": 28761.25,
+      "nonGroundArea": 10084.5,
+      "unknownArea": 1154.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4500-5300",
+      "bounds": [
+        -4520,
+        5280,
+        -4280,
+        5520
+      ],
+      "coreBounds": [
+        -4500,
+        5300,
+        -4300,
+        5500
+      ],
+      "groundArea": 33295.5,
+      "nonGroundArea": 5350.5,
+      "unknownArea": 1354.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4500-5500",
+      "bounds": [
+        -4520,
+        5480,
+        -4280,
+        5720
+      ],
+      "coreBounds": [
+        -4500,
+        5500,
+        -4300,
+        5700
+      ],
+      "groundArea": 26859.5,
+      "nonGroundArea": 9320.5,
+      "unknownArea": 3820.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4500-5700",
+      "bounds": [
+        -4520,
+        5680,
+        -4280,
+        5920
+      ],
+      "coreBounds": [
+        -4500,
+        5700,
+        -4300,
+        5900
+      ],
+      "groundArea": 1329.5,
+      "nonGroundArea": 33986.5,
+      "unknownArea": 4684.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4500-5900",
+      "bounds": [
+        -4520,
+        5880,
+        -4280,
+        6120
+      ],
+      "coreBounds": [
+        -4500,
+        5900,
+        -4300,
+        6100
+      ],
+      "groundArea": 18770.25,
+      "nonGroundArea": 15756.75,
+      "unknownArea": 5473.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4500-6100",
+      "bounds": [
+        -4520,
+        6080,
+        -4280,
+        6320
+      ],
+      "coreBounds": [
+        -4500,
+        6100,
+        -4300,
+        6300
+      ],
+      "groundArea": 25796.75,
+      "nonGroundArea": 9403.25,
+      "unknownArea": 4800.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4500-6300",
+      "bounds": [
+        -4520,
+        6280,
+        -4280,
+        6520
+      ],
+      "coreBounds": [
+        -4500,
+        6300,
+        -4300,
+        6500
+      ],
+      "groundArea": 23522.5,
+      "nonGroundArea": 11314.5,
+      "unknownArea": 5163.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4500-6500",
+      "bounds": [
+        -4520,
+        6480,
+        -4280,
+        6720
+      ],
+      "coreBounds": [
+        -4500,
+        6500,
+        -4300,
+        6700
+      ],
+      "groundArea": 20485.75,
+      "nonGroundArea": 14979.5,
+      "unknownArea": 4534.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4500-6700",
+      "bounds": [
+        -4520,
+        6680,
+        -4280,
+        6920
+      ],
+      "coreBounds": [
+        -4500,
+        6700,
+        -4300,
+        6900
+      ],
+      "groundArea": 21857.5,
+      "nonGroundArea": 13352.0,
+      "unknownArea": 4790.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4500-6900",
+      "bounds": [
+        -4520,
+        6880,
+        -4280,
+        7020
+      ],
+      "coreBounds": [
+        -4500,
+        6900,
+        -4300,
+        7000
+      ],
+      "groundArea": 11584.75,
+      "nonGroundArea": 6297.5,
+      "unknownArea": 2117.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4300-4900",
+      "bounds": [
+        -4320,
+        4880,
+        -4080,
+        5120
+      ],
+      "coreBounds": [
+        -4300,
+        4900,
+        -4100,
+        5100
+      ],
+      "groundArea": 25548.75,
+      "nonGroundArea": 11975.0,
+      "unknownArea": 2476.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4300-5100",
+      "bounds": [
+        -4320,
+        5080,
+        -4080,
+        5320
+      ],
+      "coreBounds": [
+        -4300,
+        5100,
+        -4100,
+        5300
+      ],
+      "groundArea": 24274.25,
+      "nonGroundArea": 14909.75,
+      "unknownArea": 816.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4300-5300",
+      "bounds": [
+        -4320,
+        5280,
+        -4080,
+        5520
+      ],
+      "coreBounds": [
+        -4300,
+        5300,
+        -4100,
+        5500
+      ],
+      "groundArea": 24127.0,
+      "nonGroundArea": 14080.25,
+      "unknownArea": 1792.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4300-5500",
+      "bounds": [
+        -4320,
+        5480,
+        -4080,
+        5720
+      ],
+      "coreBounds": [
+        -4300,
+        5500,
+        -4100,
+        5700
+      ],
+      "groundArea": 24817.25,
+      "nonGroundArea": 12179.25,
+      "unknownArea": 3003.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4300-5700",
+      "bounds": [
+        -4320,
+        5680,
+        -4080,
+        5920
+      ],
+      "coreBounds": [
+        -4300,
+        5700,
+        -4100,
+        5900
+      ],
+      "groundArea": 15513.5,
+      "nonGroundArea": 21297.25,
+      "unknownArea": 3189.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4300-5900",
+      "bounds": [
+        -4320,
+        5880,
+        -4080,
+        6120
+      ],
+      "coreBounds": [
+        -4300,
+        5900,
+        -4100,
+        6100
+      ],
+      "groundArea": 21581.0,
+      "nonGroundArea": 13589.25,
+      "unknownArea": 4829.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4300-6100",
+      "bounds": [
+        -4320,
+        6080,
+        -4080,
+        6320
+      ],
+      "coreBounds": [
+        -4300,
+        6100,
+        -4100,
+        6300
+      ],
+      "groundArea": 22035.25,
+      "nonGroundArea": 12645.0,
+      "unknownArea": 5319.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4300-6300",
+      "bounds": [
+        -4320,
+        6280,
+        -4080,
+        6520
+      ],
+      "coreBounds": [
+        -4300,
+        6300,
+        -4100,
+        6500
+      ],
+      "groundArea": 21328.25,
+      "nonGroundArea": 13746.0,
+      "unknownArea": 4925.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4300-6500",
+      "bounds": [
+        -4320,
+        6480,
+        -4080,
+        6720
+      ],
+      "coreBounds": [
+        -4300,
+        6500,
+        -4100,
+        6700
+      ],
+      "groundArea": 21068.0,
+      "nonGroundArea": 13278.0,
+      "unknownArea": 5654.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4300-6700",
+      "bounds": [
+        -4320,
+        6680,
+        -4080,
+        6920
+      ],
+      "coreBounds": [
+        -4300,
+        6700,
+        -4100,
+        6900
+      ],
+      "groundArea": 22670.75,
+      "nonGroundArea": 12673.75,
+      "unknownArea": 4655.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4300-6900",
+      "bounds": [
+        -4320,
+        6880,
+        -4080,
+        7020
+      ],
+      "coreBounds": [
+        -4300,
+        6900,
+        -4100,
+        7000
+      ],
+      "groundArea": 10584.75,
+      "nonGroundArea": 7219.75,
+      "unknownArea": 2195.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4100-4900",
+      "bounds": [
+        -4120,
+        4880,
+        -3880,
+        5120
+      ],
+      "coreBounds": [
+        -4100,
+        4900,
+        -3900,
+        5100
+      ],
+      "groundArea": 26092.0,
+      "nonGroundArea": 12232.75,
+      "unknownArea": 1675.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4100-5100",
+      "bounds": [
+        -4120,
+        5080,
+        -3880,
+        5320
+      ],
+      "coreBounds": [
+        -4100,
+        5100,
+        -3900,
+        5300
+      ],
+      "groundArea": 24171.0,
+      "nonGroundArea": 12413.5,
+      "unknownArea": 3415.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4100-5300",
+      "bounds": [
+        -4120,
+        5280,
+        -3880,
+        5520
+      ],
+      "coreBounds": [
+        -4100,
+        5300,
+        -3900,
+        5500
+      ],
+      "groundArea": 23962.5,
+      "nonGroundArea": 14197.0,
+      "unknownArea": 1840.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4100-5500",
+      "bounds": [
+        -4120,
+        5480,
+        -3880,
+        5720
+      ],
+      "coreBounds": [
+        -4100,
+        5500,
+        -3900,
+        5700
+      ],
+      "groundArea": 20733.5,
+      "nonGroundArea": 15128.25,
+      "unknownArea": 4138.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--4100-5700",
+      "bounds": [
+        -4120,
+        5680,
+        -3880,
+        5920
+      ],
+      "coreBounds": [
+        -4100,
+        5700,
+        -3900,
+        5900
+      ],
+      "groundArea": 8755.5,
+      "nonGroundArea": 24765.0,
+      "unknownArea": 6479.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4100-5900",
+      "bounds": [
+        -4120,
+        5880,
+        -3880,
+        6120
+      ],
+      "coreBounds": [
+        -4100,
+        5900,
+        -3900,
+        6100
+      ],
+      "groundArea": 14787.5,
+      "nonGroundArea": 18208.75,
+      "unknownArea": 7003.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4100-6100",
+      "bounds": [
+        -4120,
+        6080,
+        -3880,
+        6320
+      ],
+      "coreBounds": [
+        -4100,
+        6100,
+        -3900,
+        6300
+      ],
+      "groundArea": 12512.0,
+      "nonGroundArea": 20169.0,
+      "unknownArea": 7319.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4100-6300",
+      "bounds": [
+        -4120,
+        6280,
+        -3880,
+        6520
+      ],
+      "coreBounds": [
+        -4100,
+        6300,
+        -3900,
+        6500
+      ],
+      "groundArea": 24299.0,
+      "nonGroundArea": 10885.75,
+      "unknownArea": 4815.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4100-6500",
+      "bounds": [
+        -4120,
+        6480,
+        -3880,
+        6720
+      ],
+      "coreBounds": [
+        -4100,
+        6500,
+        -3900,
+        6700
+      ],
+      "groundArea": 15082.5,
+      "nonGroundArea": 19807.25,
+      "unknownArea": 5110.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4100-6700",
+      "bounds": [
+        -4120,
+        6680,
+        -3880,
+        6920
+      ],
+      "coreBounds": [
+        -4100,
+        6700,
+        -3900,
+        6900
+      ],
+      "groundArea": 20420.0,
+      "nonGroundArea": 13823.5,
+      "unknownArea": 5756.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--4100-6900",
+      "bounds": [
+        -4120,
+        6880,
+        -3880,
+        7020
+      ],
+      "coreBounds": [
+        -4100,
+        6900,
+        -3900,
+        7000
+      ],
+      "groundArea": 11492.75,
+      "nonGroundArea": 5802.25,
+      "unknownArea": 2705.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3900-4900",
+      "bounds": [
+        -3920,
+        4880,
+        -3680,
+        5120
+      ],
+      "coreBounds": [
+        -3900,
+        4900,
+        -3700,
+        5100
+      ],
+      "groundArea": 29666.5,
+      "nonGroundArea": 8704.5,
+      "unknownArea": 1629.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3900-5100",
+      "bounds": [
+        -3920,
+        5080,
+        -3680,
+        5320
+      ],
+      "coreBounds": [
+        -3900,
+        5100,
+        -3700,
+        5300
+      ],
+      "groundArea": 26711.0,
+      "nonGroundArea": 11507.75,
+      "unknownArea": 1781.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3900-5300",
+      "bounds": [
+        -3920,
+        5280,
+        -3680,
+        5520
+      ],
+      "coreBounds": [
+        -3900,
+        5300,
+        -3700,
+        5500
+      ],
+      "groundArea": 25175.0,
+      "nonGroundArea": 12801.25,
+      "unknownArea": 2023.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3900-5500",
+      "bounds": [
+        -3920,
+        5480,
+        -3680,
+        5720
+      ],
+      "coreBounds": [
+        -3900,
+        5500,
+        -3700,
+        5700
+      ],
+      "groundArea": 21028.75,
+      "nonGroundArea": 15294.75,
+      "unknownArea": 3676.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3900-5700",
+      "bounds": [
+        -3920,
+        5680,
+        -3680,
+        5920
+      ],
+      "coreBounds": [
+        -3900,
+        5700,
+        -3700,
+        5900
+      ],
+      "groundArea": 7385.75,
+      "nonGroundArea": 27405.0,
+      "unknownArea": 5209.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3900-5900",
+      "bounds": [
+        -3920,
+        5880,
+        -3680,
+        6120
+      ],
+      "coreBounds": [
+        -3900,
+        5900,
+        -3700,
+        6100
+      ],
+      "groundArea": 11022.25,
+      "nonGroundArea": 16577.75,
+      "unknownArea": 12400.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3900-6100",
+      "bounds": [
+        -3920,
+        6080,
+        -3680,
+        6320
+      ],
+      "coreBounds": [
+        -3900,
+        6100,
+        -3700,
+        6300
+      ],
+      "groundArea": 13463.0,
+      "nonGroundArea": 19534.75,
+      "unknownArea": 7002.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3900-6300",
+      "bounds": [
+        -3920,
+        6280,
+        -3680,
+        6520
+      ],
+      "coreBounds": [
+        -3900,
+        6300,
+        -3700,
+        6500
+      ],
+      "groundArea": 14233.5,
+      "nonGroundArea": 20970.0,
+      "unknownArea": 4796.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3900-6500",
+      "bounds": [
+        -3920,
+        6480,
+        -3680,
+        6720
+      ],
+      "coreBounds": [
+        -3900,
+        6500,
+        -3700,
+        6700
+      ],
+      "groundArea": 23386.0,
+      "nonGroundArea": 12941.0,
+      "unknownArea": 3673.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3900-6700",
+      "bounds": [
+        -3920,
+        6680,
+        -3680,
+        6920
+      ],
+      "coreBounds": [
+        -3900,
+        6700,
+        -3700,
+        6900
+      ],
+      "groundArea": 22349.25,
+      "nonGroundArea": 12424.5,
+      "unknownArea": 5226.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3900-6900",
+      "bounds": [
+        -3920,
+        6880,
+        -3680,
+        7020
+      ],
+      "coreBounds": [
+        -3900,
+        6900,
+        -3700,
+        7000
+      ],
+      "groundArea": 12374.0,
+      "nonGroundArea": 6060.25,
+      "unknownArea": 1565.75,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3700-4900",
+      "bounds": [
+        -3720,
+        4880,
+        -3480,
+        5120
+      ],
+      "coreBounds": [
+        -3700,
+        4900,
+        -3500,
+        5100
+      ],
+      "groundArea": 31797.0,
+      "nonGroundArea": 7759.75,
+      "unknownArea": 443.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3700-5100",
+      "bounds": [
+        -3720,
+        5080,
+        -3480,
+        5320
+      ],
+      "coreBounds": [
+        -3700,
+        5100,
+        -3500,
+        5300
+      ],
+      "groundArea": 17818.0,
+      "nonGroundArea": 7369.0,
+      "unknownArea": 14813.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3700-5300",
+      "bounds": [
+        -3720,
+        5280,
+        -3480,
+        5520
+      ],
+      "coreBounds": [
+        -3700,
+        5300,
+        -3500,
+        5500
+      ],
+      "groundArea": 12969.5,
+      "nonGroundArea": 11918.0,
+      "unknownArea": 15112.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3700-5500",
+      "bounds": [
+        -3720,
+        5480,
+        -3480,
+        5720
+      ],
+      "coreBounds": [
+        -3700,
+        5500,
+        -3500,
+        5700
+      ],
+      "groundArea": 21118.25,
+      "nonGroundArea": 17271.5,
+      "unknownArea": 1610.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3700-5700",
+      "bounds": [
+        -3720,
+        5680,
+        -3480,
+        5920
+      ],
+      "coreBounds": [
+        -3700,
+        5700,
+        -3500,
+        5900
+      ],
+      "groundArea": 11647.75,
+      "nonGroundArea": 22337.25,
+      "unknownArea": 6015.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3700-5900",
+      "bounds": [
+        -3720,
+        5880,
+        -3480,
+        6120
+      ],
+      "coreBounds": [
+        -3700,
+        5900,
+        -3500,
+        6100
+      ],
+      "groundArea": 12915.75,
+      "nonGroundArea": 16519.75,
+      "unknownArea": 10564.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3700-6100",
+      "bounds": [
+        -3720,
+        6080,
+        -3480,
+        6320
+      ],
+      "coreBounds": [
+        -3700,
+        6100,
+        -3500,
+        6300
+      ],
+      "groundArea": 16130.75,
+      "nonGroundArea": 15908.0,
+      "unknownArea": 7961.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3700-6300",
+      "bounds": [
+        -3720,
+        6280,
+        -3480,
+        6520
+      ],
+      "coreBounds": [
+        -3700,
+        6300,
+        -3500,
+        6500
+      ],
+      "groundArea": 13798.25,
+      "nonGroundArea": 20175.75,
+      "unknownArea": 6026.0,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3700-6500",
+      "bounds": [
+        -3720,
+        6480,
+        -3480,
+        6720
+      ],
+      "coreBounds": [
+        -3700,
+        6500,
+        -3500,
+        6700
+      ],
+      "groundArea": 20552.25,
+      "nonGroundArea": 15393.5,
+      "unknownArea": 4054.25,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3700-6700",
+      "bounds": [
+        -3720,
+        6680,
+        -3480,
+        6920
+      ],
+      "coreBounds": [
+        -3700,
+        6700,
+        -3500,
+        6900
+      ],
+      "groundArea": 19606.0,
+      "nonGroundArea": 15550.5,
+      "unknownArea": 4843.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3700-6900",
+      "bounds": [
+        -3720,
+        6880,
+        -3480,
+        7020
+      ],
+      "coreBounds": [
+        -3700,
+        6900,
+        -3500,
+        7000
+      ],
+      "groundArea": 13980.5,
+      "nonGroundArea": 4153.0,
+      "unknownArea": 1866.5,
+      "regionalFloor": 1.0
+    },
+    {
+      "id": "district01--3500-4900",
+      "bounds": [
+        -3520,
+        4880,
+        -3280,
+        5120
+      ],
+      "coreBounds": [
+        -3500,
+        4900,
+        -3300,
+        5100
+      ],
+      "groundArea": 35177.25,
+      "nonGroundArea": 3257.25,
+      "unknownArea": 1565.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-5100",
+      "bounds": [
+        -3520,
+        5080,
+        -3280,
+        5320
+      ],
+      "coreBounds": [
+        -3500,
+        5100,
+        -3300,
+        5300
+      ],
+      "groundArea": 37612.75,
+      "nonGroundArea": 748.5,
+      "unknownArea": 1638.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-5300",
+      "bounds": [
+        -3520,
+        5280,
+        -3280,
+        5520
+      ],
+      "coreBounds": [
+        -3500,
+        5300,
+        -3300,
+        5500
+      ],
+      "groundArea": 29311.5,
+      "nonGroundArea": 9643.75,
+      "unknownArea": 1044.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-5500",
+      "bounds": [
+        -3520,
+        5480,
+        -3280,
+        5720
+      ],
+      "coreBounds": [
+        -3500,
+        5500,
+        -3300,
+        5700
+      ],
+      "groundArea": 16599.25,
+      "nonGroundArea": 22561.75,
+      "unknownArea": 839.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-5700",
+      "bounds": [
+        -3520,
+        5680,
+        -3280,
+        5920
+      ],
+      "coreBounds": [
+        -3500,
+        5700,
+        -3300,
+        5900
+      ],
+      "groundArea": 20042.0,
+      "nonGroundArea": 17237.5,
+      "unknownArea": 2720.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-5900",
+      "bounds": [
+        -3520,
+        5880,
+        -3280,
+        6120
+      ],
+      "coreBounds": [
+        -3500,
+        5900,
+        -3300,
+        6100
+      ],
+      "groundArea": 32343.75,
+      "nonGroundArea": 5583.5,
+      "unknownArea": 2072.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-6100",
+      "bounds": [
+        -3520,
+        6080,
+        -3280,
+        6320
+      ],
+      "coreBounds": [
+        -3500,
+        6100,
+        -3300,
+        6300
+      ],
+      "groundArea": 29341.75,
+      "nonGroundArea": 8544.5,
+      "unknownArea": 2113.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-6300",
+      "bounds": [
+        -3520,
+        6280,
+        -3280,
+        6520
+      ],
+      "coreBounds": [
+        -3500,
+        6300,
+        -3300,
+        6500
+      ],
+      "groundArea": 35910.0,
+      "nonGroundArea": 2532.75,
+      "unknownArea": 1557.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-6500",
+      "bounds": [
+        -3520,
+        6480,
+        -3280,
+        6720
+      ],
+      "coreBounds": [
+        -3500,
+        6500,
+        -3300,
+        6700
+      ],
+      "groundArea": 33209.75,
+      "nonGroundArea": 4083.5,
+      "unknownArea": 2706.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-6700",
+      "bounds": [
+        -3520,
+        6680,
+        -3280,
+        6920
+      ],
+      "coreBounds": [
+        -3500,
+        6700,
+        -3300,
+        6900
+      ],
+      "groundArea": 32140.75,
+      "nonGroundArea": 5833.75,
+      "unknownArea": 2025.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3500-6900",
+      "bounds": [
+        -3520,
+        6880,
+        -3280,
+        7020
+      ],
+      "coreBounds": [
+        -3500,
+        6900,
+        -3300,
+        7000
+      ],
+      "groundArea": 15245.75,
+      "nonGroundArea": 3284.25,
+      "unknownArea": 1470.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-4900",
+      "bounds": [
+        -3320,
+        4880,
+        -3080,
+        5120
+      ],
+      "coreBounds": [
+        -3300,
+        4900,
+        -3100,
+        5100
+      ],
+      "groundArea": 34572.5,
+      "nonGroundArea": 5003.0,
+      "unknownArea": 424.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-5100",
+      "bounds": [
+        -3320,
+        5080,
+        -3080,
+        5320
+      ],
+      "coreBounds": [
+        -3300,
+        5100,
+        -3100,
+        5300
+      ],
+      "groundArea": 26442.0,
+      "nonGroundArea": 11049.5,
+      "unknownArea": 2508.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-5300",
+      "bounds": [
+        -3320,
+        5280,
+        -3080,
+        5520
+      ],
+      "coreBounds": [
+        -3300,
+        5300,
+        -3100,
+        5500
+      ],
+      "groundArea": 24979.75,
+      "nonGroundArea": 12880.0,
+      "unknownArea": 2140.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-5500",
+      "bounds": [
+        -3320,
+        5480,
+        -3080,
+        5720
+      ],
+      "coreBounds": [
+        -3300,
+        5500,
+        -3100,
+        5700
+      ],
+      "groundArea": 23119.0,
+      "nonGroundArea": 15565.5,
+      "unknownArea": 1315.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-5700",
+      "bounds": [
+        -3320,
+        5680,
+        -3080,
+        5920
+      ],
+      "coreBounds": [
+        -3300,
+        5700,
+        -3100,
+        5900
+      ],
+      "groundArea": 26053.25,
+      "nonGroundArea": 13009.75,
+      "unknownArea": 937.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-5900",
+      "bounds": [
+        -3320,
+        5880,
+        -3080,
+        6120
+      ],
+      "coreBounds": [
+        -3300,
+        5900,
+        -3100,
+        6100
+      ],
+      "groundArea": 24061.25,
+      "nonGroundArea": 14564.0,
+      "unknownArea": 1374.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-6100",
+      "bounds": [
+        -3320,
+        6080,
+        -3080,
+        6320
+      ],
+      "coreBounds": [
+        -3300,
+        6100,
+        -3100,
+        6300
+      ],
+      "groundArea": 23788.5,
+      "nonGroundArea": 15024.25,
+      "unknownArea": 1187.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-6300",
+      "bounds": [
+        -3320,
+        6280,
+        -3080,
+        6520
+      ],
+      "coreBounds": [
+        -3300,
+        6300,
+        -3100,
+        6500
+      ],
+      "groundArea": 29189.25,
+      "nonGroundArea": 10194.0,
+      "unknownArea": 616.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-6500",
+      "bounds": [
+        -3320,
+        6480,
+        -3080,
+        6720
+      ],
+      "coreBounds": [
+        -3300,
+        6500,
+        -3100,
+        6700
+      ],
+      "groundArea": 23937.25,
+      "nonGroundArea": 14682.0,
+      "unknownArea": 1380.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-6700",
+      "bounds": [
+        -3320,
+        6680,
+        -3080,
+        6920
+      ],
+      "coreBounds": [
+        -3300,
+        6700,
+        -3100,
+        6900
+      ],
+      "groundArea": 26501.0,
+      "nonGroundArea": 12451.5,
+      "unknownArea": 1047.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3300-6900",
+      "bounds": [
+        -3320,
+        6880,
+        -3080,
+        7020
+      ],
+      "coreBounds": [
+        -3300,
+        6900,
+        -3100,
+        7000
+      ],
+      "groundArea": 8851.0,
+      "nonGroundArea": 10398.5,
+      "unknownArea": 750.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-4900",
+      "bounds": [
+        -3120,
+        4880,
+        -2880,
+        5120
+      ],
+      "coreBounds": [
+        -3100,
+        4900,
+        -2900,
+        5100
+      ],
+      "groundArea": 35084.75,
+      "nonGroundArea": 4464.0,
+      "unknownArea": 451.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-5100",
+      "bounds": [
+        -3120,
+        5080,
+        -2880,
+        5320
+      ],
+      "coreBounds": [
+        -3100,
+        5100,
+        -2900,
+        5300
+      ],
+      "groundArea": 26084.5,
+      "nonGroundArea": 12813.75,
+      "unknownArea": 1101.75,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-5300",
+      "bounds": [
+        -3120,
+        5280,
+        -2880,
+        5520
+      ],
+      "coreBounds": [
+        -3100,
+        5300,
+        -2900,
+        5500
+      ],
+      "groundArea": 26503.75,
+      "nonGroundArea": 11933.0,
+      "unknownArea": 1563.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-5500",
+      "bounds": [
+        -3120,
+        5480,
+        -2880,
+        5720
+      ],
+      "coreBounds": [
+        -3100,
+        5500,
+        -2900,
+        5700
+      ],
+      "groundArea": 29143.0,
+      "nonGroundArea": 10084.0,
+      "unknownArea": 773.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-5700",
+      "bounds": [
+        -3120,
+        5680,
+        -2880,
+        5920
+      ],
+      "coreBounds": [
+        -3100,
+        5700,
+        -2900,
+        5900
+      ],
+      "groundArea": 29769.75,
+      "nonGroundArea": 9424.75,
+      "unknownArea": 805.5,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-5900",
+      "bounds": [
+        -3120,
+        5880,
+        -2880,
+        6120
+      ],
+      "coreBounds": [
+        -3100,
+        5900,
+        -2900,
+        6100
+      ],
+      "groundArea": 33626.25,
+      "nonGroundArea": 5622.75,
+      "unknownArea": 751.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-6100",
+      "bounds": [
+        -3120,
+        6080,
+        -2880,
+        6320
+      ],
+      "coreBounds": [
+        -3100,
+        6100,
+        -2900,
+        6300
+      ],
+      "groundArea": 25292.75,
+      "nonGroundArea": 13716.25,
+      "unknownArea": 991.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-6300",
+      "bounds": [
+        -3120,
+        6280,
+        -2880,
+        6520
+      ],
+      "coreBounds": [
+        -3100,
+        6300,
+        -2900,
+        6500
+      ],
+      "groundArea": 35169.0,
+      "nonGroundArea": 4375.0,
+      "unknownArea": 456.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-6500",
+      "bounds": [
+        -3120,
+        6480,
+        -2880,
+        6720
+      ],
+      "coreBounds": [
+        -3100,
+        6500,
+        -2900,
+        6700
+      ],
+      "groundArea": 33316.0,
+      "nonGroundArea": 6014.0,
+      "unknownArea": 670.0,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-6700",
+      "bounds": [
+        -3120,
+        6680,
+        -2880,
+        6920
+      ],
+      "coreBounds": [
+        -3100,
+        6700,
+        -2900,
+        6900
+      ],
+      "groundArea": 33449.0,
+      "nonGroundArea": 6024.75,
+      "unknownArea": 526.25,
+      "regionalFloor": 2.2737367544323206e-13
+    },
+    {
+      "id": "district01--3100-6900",
+      "bounds": [
+        -3120,
+        6880,
+        -2880,
+        7020
+      ],
+      "coreBounds": [
+        -3100,
+        6900,
+        -2900,
+        7000
+      ],
+      "groundArea": 16155.5,
+      "nonGroundArea": 3584.0,
+      "unknownArea": 260.5,
+      "regionalFloor": 2.2737367544323206e-13
+    }
+  ],
+  "status": "calibrated-geometric",
+  "groundArea": 4217702.75,
+  "nonGroundArea": 1961141.75,
+  "unknownArea": 541155.5,
+  "elevatedGroundQuarantineArea": 34038.5,
+  "targetArea": 4758858.25,
+  "createdAt": "2026-11-07T11:37:45",
+  "seconds": 2.5
+}

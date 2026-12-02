@@ -1,0 +1,1 @@
+{"name":"embodiedcity-map-sidecar","private":true,"type":"module","scripts":{"start":"node server.mjs","test":"node --test tests/*.test.mjs coverage_mission/web/*.test.mjs","coverage":"powershell.exe -NoProfile -ExecutionPolicy Bypass -File Start-Coverage.ps1"}}

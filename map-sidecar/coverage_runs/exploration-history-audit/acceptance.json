@@ -1,0 +1,1817 @@
+{
+  "scenes": {
+    "Scene1": {
+      "runs": [
+        {
+          "runId": "6e31bfdf2c154144bc0d8d2b97937767",
+          "sessionId": "0b4f317545124c519866ae5fdf7eaa25",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\0b4f317545124c519866ae5fdf7eaa25\\6e31bfdf2c154144bc0d8d2b97937767\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "execution-error",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 33,
+          "totalFrames": 107,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261125-152508-4d12ddae",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "cdc96ae61f83ddff38cfbc5325fe18e52f0af3149088ea2f45ae7e6c86fb63f1",
+            "engineFingerprint": "03f0ec81c9a2d8bb509eb901ca4de1c128e3a8227eaa57698a76a23b2e126387"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 6074.0,
+          "knownGroundArea": 7157.75,
+          "coverage": 0.8352298119564097,
+          "acceptedFrames": 157,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 1198.25,
+            "componentCount": 246,
+            "largestUnseenArea": 534.25
+          },
+          "receipts": {
+            "savedRouteOutcome": "interrupted",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 36.009549278440716,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 141.59636446834116,
+              "requiredExecutionSeconds": 886,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 226.90599999995902,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "3dd17a91e81140718f42952502ebe40b",
+          "sessionId": "259b28ee417245e6b52b54a34737890b",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\259b28ee417245e6b52b54a34737890b\\3dd17a91e81140718f42952502ebe40b\\session.json",
+          "status": "error",
+          "reason": "aborted_by_simulator_reset",
+          "stopReason": "user-stop",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 15,
+          "totalFrames": 48,
+          "landedAndReleased": false,
+          "sourcePreview": {
+            "id": "20261124-234235-3587545c",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "cdc96ae61f83ddff38cfbc5325fe18e52f0af3149088ea2f45ae7e6c86fb63f1",
+            "engineFingerprint": "3c4ced926f4abdd5979ee756bc435dc7e32f844d082a30951ac65caf7a016754"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 3526.5,
+          "knownGroundArea": 7157.75,
+          "coverage": 0.4849255732407439,
+          "acceptedFrames": 78,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 3745.75,
+            "componentCount": 348,
+            "largestUnseenArea": 3247.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "interrupted",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": true,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 53.3313708498985,
+              "requiredExecutionSeconds": 433,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 114.92200000025332,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "3d075c5ffa974012af67dbd582a0ce6e",
+          "sessionId": "2edc9d709ca54d878498d5b87f52e772",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\2edc9d709ca54d878498d5b87f52e772\\3d075c5ffa974012af67dbd582a0ce6e\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 20.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 6206.0,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "4d535bfc81ec4a788a65198a9706104a",
+          "sessionId": "2edc9d709ca54d878498d5b87f52e772",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\2edc9d709ca54d878498d5b87f52e772\\4d535bfc81ec4a788a65198a9706104a\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 20.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 6206.0,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "1283001a37a1476382d42467cd5c62db",
+          "sessionId": "8a401b96b3e14f5783efc0c4e220c353",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\8a401b96b3e14f5783efc0c4e220c353\\1283001a37a1476382d42467cd5c62db\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "observation",
+          "executionMode": "saved-route",
+          "height": null,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 7157.75,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": null,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "57909b1abb604065b729d0e2ee39fd82",
+          "sessionId": "b3a71e9afa7f4ecc8a2e3487c40da0d9",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\b3a71e9afa7f4ecc8a2e3487c40da0d9\\57909b1abb604065b729d0e2ee39fd82\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 6206.0,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "6df7a526e718455c8bd8d024fd1288e0",
+          "sessionId": "b3a71e9afa7f4ecc8a2e3487c40da0d9",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\b3a71e9afa7f4ecc8a2e3487c40da0d9\\6df7a526e718455c8bd8d024fd1288e0\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 6206.0,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "9045125c8c7649ee938e6df8a7a29988",
+          "sessionId": "b3a71e9afa7f4ecc8a2e3487c40da0d9",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\b3a71e9afa7f4ecc8a2e3487c40da0d9\\9045125c8c7649ee938e6df8a7a29988\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 20.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 6206.0,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "e5c4dca775934146b1657c5525cba821",
+          "sessionId": "b3a71e9afa7f4ecc8a2e3487c40da0d9",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\b3a71e9afa7f4ecc8a2e3487c40da0d9\\e5c4dca775934146b1657c5525cba821\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 6206.0,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "55f1d33946b142b98a5644eebe5fc25c",
+          "sessionId": "fe2ecf0e42a641e6bc86a4da71614b39",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\fe2ecf0e42a641e6bc86a4da71614b39\\55f1d33946b142b98a5644eebe5fc25c\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "observation",
+          "executionMode": "saved-route",
+          "height": null,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 7272.25,
+          "coveredArea": 0.0,
+          "knownGroundArea": 7157.75,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": null,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        }
+      ],
+      "flightEvidenceCount": 2
+    },
+    "Scene2": {
+      "runs": [
+        {
+          "runId": "99d1c4af558b48a78a832f4b8f1bc429",
+          "sessionId": "48f34868a8504761b3711c690c3aa25d",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\48f34868a8504761b3711c690c3aa25d\\99d1c4af558b48a78a832f4b8f1bc429\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "return-reserve",
+          "mode": "exploration",
+          "executionMode": null,
+          "height": 30.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": true,
+          "sourcePreview": null,
+          "qualityThresholds": null,
+          "nativeResolution": 0.5,
+          "targetArea": 27862.75,
+          "coveredArea": 9619.5,
+          "knownGroundArea": 24603.5,
+          "coverage": 0.34524589281388235,
+          "acceptedFrames": 85,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 18243.25,
+            "componentCount": 1422,
+            "largestUnseenArea": 17221.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "not-saved-route",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.462412913603455,
+            "budget": {
+              "configuredSeconds": 120.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": 98.6410000002943,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "c43197ae6e084c2aa131abf045ae0896",
+          "sessionId": "9f659b0459104237aad8ffa33fd9cf76",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\9f659b0459104237aad8ffa33fd9cf76\\c43197ae6e084c2aa131abf045ae0896\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": null,
+          "height": 30.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": true,
+          "sourcePreview": null,
+          "qualityThresholds": null,
+          "nativeResolution": 0.5,
+          "targetArea": 27862.75,
+          "coveredArea": 7748.75,
+          "knownGroundArea": 24603.5,
+          "coverage": 0.2781042790105069,
+          "acceptedFrames": 83,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 20114.0,
+            "componentCount": 1411,
+            "largestUnseenArea": 19344.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "not-saved-route",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.25667482842023226,
+            "budget": {
+              "configuredSeconds": 120.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": 100.75,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "36daa4a072b44d2192d225700daef3e1",
+          "sessionId": "a464556515e0419ba8c65324021d141b",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\a464556515e0419ba8c65324021d141b\\36daa4a072b44d2192d225700daef3e1\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "execution-error",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 38,
+          "totalFrames": 105,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261120-132421-5c33bdb7",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "6ce4f7fa8216970c3fb28dccb8dd1e11e6b616889428180388d73b9ede3f7990",
+            "engineFingerprint": "ec0c94879ffdd07dc6996c1b590156b49edaa8115596716fe854b4ec3b701251"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 27862.75,
+          "coveredArea": 16971.5,
+          "knownGroundArea": 24603.5,
+          "coverage": 0.6091107302760854,
+          "acceptedFrames": 347,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": false
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 10891.25,
+            "componentCount": 1433,
+            "largestUnseenArea": 9306.75
+          },
+          "receipts": {
+            "savedRouteOutcome": "interrupted",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.34251111200503237,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 140.91947575159975,
+              "requiredExecutionSeconds": 920,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 577.344000000041,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": null,
+          "sessionId": "d5ca0d59eadc473187b0eaa5ac1d350c",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\d5ca0d59eadc473187b0eaa5ac1d350c\\observation\\session.json",
+          "status": "disconnected",
+          "reason": null,
+          "stopReason": null,
+          "mode": "observation",
+          "executionMode": "dynamic",
+          "height": null,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": null,
+          "nativeResolution": null,
+          "targetArea": null,
+          "coveredArea": null,
+          "knownGroundArea": null,
+          "coverage": null,
+          "acceptedFrames": null,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "not-saved-route",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": true,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": null,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "36366278f9064dc6ad571f290bb6bcf1",
+          "sessionId": "dcfccae0b6f54454951d954a149a839e",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\dcfccae0b6f54454951d954a149a839e\\36366278f9064dc6ad571f290bb6bcf1\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "user-stop",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 50.0,
+          "completedFrames": 11,
+          "totalFrames": 110,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261120-113536-97b221d8",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "6ce4f7fa8216970c3fb28dccb8dd1e11e6b616889428180388d73b9ede3f7990",
+            "engineFingerprint": "ec0c94879ffdd07dc6996c1b590156b49edaa8115596716fe854b4ec3b701251"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 27862.75,
+          "coveredArea": 14744.0,
+          "knownGroundArea": 24603.5,
+          "coverage": 0.5291652833980852,
+          "acceptedFrames": 114,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": false
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 13118.75,
+            "componentCount": 1445,
+            "largestUnseenArea": 10560.5
+          },
+          "receipts": {
+            "savedRouteOutcome": "interrupted",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.06707249935008672,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 138.5656854249492,
+              "requiredExecutionSeconds": 906,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 174.53099999995902,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        }
+      ],
+      "flightEvidenceCount": 4
+    },
+    "Scene3": {
+      "runs": [
+        {
+          "runId": "3bd6e71a24a641f6888850aa4f811253",
+          "sessionId": "009547e8551648e0a82031666cc29df8",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\009547e8551648e0a82031666cc29df8\\3bd6e71a24a641f6888850aa4f811253\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "execution-error",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 66,
+          "totalFrames": 119,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261120-100914-89087f27",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "48d927eed765d8adae0b780e25d5adb83543914b969bca73f776436a7c45ac94",
+            "engineFingerprint": "ec0c94879ffdd07dc6996c1b590156b49edaa8115596716fe854b4ec3b701251"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 1.0,
+          "targetArea": 84843.0,
+          "coveredArea": 14839.0,
+          "knownGroundArea": 41157.0,
+          "coverage": 0.17489952029041878,
+          "acceptedFrames": 464,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": false,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": false
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 70004.0,
+            "componentCount": 642,
+            "largestUnseenArea": 68257.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "interrupted",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.49469999836153855,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 223.50861420710783,
+              "requiredExecutionSeconds": 1028,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 705.405999999959,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "d36e3c5a80e74453a4f443c947784fa3",
+          "sessionId": "033cdde6cc0942f6b8cef83fe6c65a07",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\033cdde6cc0942f6b8cef83fe6c65a07\\d36e3c5a80e74453a4f443c947784fa3\\session.json",
+          "status": "complete",
+          "reason": "return-reserve",
+          "stopReason": "return-reserve",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 76,
+          "totalFrames": 108,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261126-125508-ca782496",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "b0c9d130409ffd1c5802db695a22323c5d97686ee0c000815b19134a42dbd189",
+            "engineFingerprint": "03f0ec81c9a2d8bb509eb901ca4de1c128e3a8227eaa57698a76a23b2e126387"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 23269.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.2742595146329102,
+          "acceptedFrames": 691,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 61574.0,
+            "componentCount": 1737,
+            "largestUnseenArea": 40472.75
+          },
+          "receipts": {
+            "savedRouteOutcome": "interrupted",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": true,
+            "landingOffsetFromHomeMeters": 0.4222405580602155,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 183.52432920212968,
+              "requiredExecutionSeconds": 1175,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 1854.4840000001714,
+              "measuredWithinLimit": false
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "12044ddcd338434d9b7e662e24cfeb9d",
+          "sessionId": "13e4af0d914b4b97913d86a42f23ad51",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\13e4af0d914b4b97913d86a42f23ad51\\12044ddcd338434d9b7e662e24cfeb9d\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "observation",
+          "executionMode": "saved-route",
+          "height": null,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": null,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "efac8d1beee147ac9660defc44d4c920",
+          "sessionId": "13e4af0d914b4b97913d86a42f23ad51",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\13e4af0d914b4b97913d86a42f23ad51\\efac8d1beee147ac9660defc44d4c920\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "observation",
+          "executionMode": "saved-route",
+          "height": null,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": null,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "f33db048a9c94e8a85c6d11732f6caea",
+          "sessionId": "13fe1e65f49e4de586ed336f0c17d288",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\13fe1e65f49e4de586ed336f0c17d288\\f33db048a9c94e8a85c6d11732f6caea\\session.json",
+          "status": "complete",
+          "reason": "saved-route-complete",
+          "stopReason": "saved-route-complete",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 102,
+          "totalFrames": 102,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261115-212456-beb3f0f7",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "48d927eed765d8adae0b780e25d5adb83543914b969bca73f776436a7c45ac94",
+            "engineFingerprint": "798b00af5ed8b713e7f510a4e36b56721d361e06917c90902975b19e29b7081f"
+          },
+          "qualityThresholds": null,
+          "nativeResolution": 1.0,
+          "targetArea": 84843.0,
+          "coveredArea": 25312.0,
+          "knownGroundArea": 41157.0,
+          "coverage": 0.29833928550381295,
+          "acceptedFrames": 1006,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": false,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": false
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 59531.0,
+            "componentCount": 646,
+            "largestUnseenArea": 53097.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "completed",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.20288732268209528,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 253.61380875293534,
+              "requiredExecutionSeconds": 1529,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 1663.936999999918,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "e80c240e1120494c96115dcdbb72178f",
+          "sessionId": "368188e646594826bc3354c26a236dc8",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\368188e646594826bc3354c26a236dc8\\e80c240e1120494c96115dcdbb72178f\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "saved-route-complete",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 119,
+          "totalFrames": 119,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261120-100914-89087f27",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "48d927eed765d8adae0b780e25d5adb83543914b969bca73f776436a7c45ac94",
+            "engineFingerprint": "ec0c94879ffdd07dc6996c1b590156b49edaa8115596716fe854b4ec3b701251"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 1.0,
+          "targetArea": 84843.0,
+          "coveredArea": 22626.0,
+          "knownGroundArea": 41157.0,
+          "coverage": 0.2666808104381033,
+          "acceptedFrames": 909,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": false,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": false
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 62217.0,
+            "componentCount": 651,
+            "largestUnseenArea": 59945.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "completed",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.12293541113393222,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 223.50861420710783,
+              "requiredExecutionSeconds": 1365,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 1253.469000000041,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "f4ffd803e44a4542b97e3bd80401304a",
+          "sessionId": "587686eddc9e42ee8cb16295c85992c4",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\587686eddc9e42ee8cb16295c85992c4\\f4ffd803e44a4542b97e3bd80401304a\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "observation",
+          "executionMode": "saved-route",
+          "height": null,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": false,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": null,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "05359ffce60a4034a9ffa08553301d38",
+          "sessionId": "9fe8213046b84b6b80b7255229a07028",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\9fe8213046b84b6b80b7255229a07028\\05359ffce60a4034a9ffa08553301d38\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 0,
+          "totalFrames": 112,
+          "landedAndReleased": false,
+          "sourcePreview": {
+            "id": "20261126-122125-96518e9d",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "b0c9d130409ffd1c5802db695a22323c5d97686ee0c000815b19134a42dbd189",
+            "engineFingerprint": "03f0ec81c9a2d8bb509eb901ca4de1c128e3a8227eaa57698a76a23b2e126387"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 2,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 180.0,
+              "staticPreviewSeconds": 212.3783918562318,
+              "requiredExecutionSeconds": 1328,
+              "requiredWithinLimit": false,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "4195daf0c05845d79f9099b23df7c42b",
+          "sessionId": "9fe8213046b84b6b80b7255229a07028",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\9fe8213046b84b6b80b7255229a07028\\4195daf0c05845d79f9099b23df7c42b\\session.json",
+          "status": "complete",
+          "reason": "return-reserve",
+          "stopReason": "return-reserve",
+          "mode": "exploration",
+          "executionMode": "dynamic",
+          "height": 30.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": true,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 5376.75,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.06337293589335596,
+          "acceptedFrames": 100,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 79466.25,
+            "componentCount": 736,
+            "largestUnseenArea": 77753.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "not-saved-route",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": true,
+            "landingOffsetFromHomeMeters": 0.36267202833597345,
+            "budget": {
+              "configuredSeconds": 180.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": 165.54699999978766,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "c77988a4fc92488a97e6857c8e85c4dd",
+          "sessionId": "9fe8213046b84b6b80b7255229a07028",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\9fe8213046b84b6b80b7255229a07028\\c77988a4fc92488a97e6857c8e85c4dd\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 0,
+          "totalFrames": 112,
+          "landedAndReleased": false,
+          "sourcePreview": {
+            "id": "20261126-122125-96518e9d",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "b0c9d130409ffd1c5802db695a22323c5d97686ee0c000815b19134a42dbd189",
+            "engineFingerprint": "03f0ec81c9a2d8bb509eb901ca4de1c128e3a8227eaa57698a76a23b2e126387"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 180.0,
+              "staticPreviewSeconds": 212.3783918562318,
+              "requiredExecutionSeconds": 1328,
+              "requiredWithinLimit": false,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "7c51995908634081b70315e21a151a66",
+          "sessionId": "a54a2f18d510401c9c53f991c11eb4b1",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\a54a2f18d510401c9c53f991c11eb4b1\\7c51995908634081b70315e21a151a66\\session.json",
+          "status": "complete",
+          "reason": "saved-route-complete",
+          "stopReason": "saved-route-complete",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 50.0,
+          "completedFrames": 105,
+          "totalFrames": 105,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261122-200510-a8dbb976",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "48d927eed765d8adae0b780e25d5adb83543914b969bca73f776436a7c45ac94",
+            "engineFingerprint": "ec0c94879ffdd07dc6996c1b590156b49edaa8115596716fe854b4ec3b701251"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 1.0,
+          "targetArea": 84843.0,
+          "coveredArea": 28071.0,
+          "knownGroundArea": 41157.0,
+          "coverage": 0.33085817333191897,
+          "acceptedFrames": 903,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": false,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": false
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 56772.0,
+            "componentCount": 664,
+            "largestUnseenArea": 51608.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "completed",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.22462741945181153,
+            "budget": {
+              "configuredSeconds": 1800.0,
+              "staticPreviewSeconds": 237.13930439603513,
+              "requiredExecutionSeconds": 1396,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 1523.438000000082,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "41566e5dab6248c694f7c4c68131b639",
+          "sessionId": "dd4868c9061a48c0ab31b076973cae86",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\dd4868c9061a48c0ab31b076973cae86\\41566e5dab6248c694f7c4c68131b639\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 0,
+          "totalFrames": 112,
+          "landedAndReleased": false,
+          "sourcePreview": {
+            "id": "20261125-132810-a35cb425",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "b0c9d130409ffd1c5802db695a22323c5d97686ee0c000815b19134a42dbd189",
+            "engineFingerprint": "03f0ec81c9a2d8bb509eb901ca4de1c128e3a8227eaa57698a76a23b2e126387"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 2,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1200.0,
+              "staticPreviewSeconds": 212.3783918562318,
+              "requiredExecutionSeconds": 1316,
+              "requiredWithinLimit": false,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "468e2ffb5cad48a3bbc2f1f2a9a63385",
+          "sessionId": "dd4868c9061a48c0ab31b076973cae86",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\dd4868c9061a48c0ab31b076973cae86\\468e2ffb5cad48a3bbc2f1f2a9a63385\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 0,
+          "totalFrames": 112,
+          "landedAndReleased": false,
+          "sourcePreview": {
+            "id": "20261125-132810-a35cb425",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "b0c9d130409ffd1c5802db695a22323c5d97686ee0c000815b19134a42dbd189",
+            "engineFingerprint": "03f0ec81c9a2d8bb509eb901ca4de1c128e3a8227eaa57698a76a23b2e126387"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 180.0,
+              "staticPreviewSeconds": 212.3783918562318,
+              "requiredExecutionSeconds": 1316,
+              "requiredWithinLimit": false,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "560ed15bf8244aec91527e432602a405",
+          "sessionId": "dd4868c9061a48c0ab31b076973cae86",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\dd4868c9061a48c0ab31b076973cae86\\560ed15bf8244aec91527e432602a405\\session.json",
+          "status": "error",
+          "reason": null,
+          "stopReason": null,
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 0,
+          "totalFrames": 112,
+          "landedAndReleased": false,
+          "sourcePreview": {
+            "id": "20261125-132810-a35cb425",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "b0c9d130409ffd1c5802db695a22323c5d97686ee0c000815b19134a42dbd189",
+            "engineFingerprint": "03f0ec81c9a2d8bb509eb901ca4de1c128e3a8227eaa57698a76a23b2e126387"
+          },
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 0.0,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.0,
+          "acceptedFrames": 1,
+          "validatedFlightEvidence": false,
+          "currentComparison": {
+            "nativeGridMatch": null,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": true
+          },
+          "spatial": null,
+          "receipts": {
+            "savedRouteOutcome": "no-flight-evidence",
+            "landedAndReleased": null,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": null,
+            "budget": {
+              "configuredSeconds": 1200.0,
+              "staticPreviewSeconds": 212.3783918562318,
+              "requiredExecutionSeconds": 1316,
+              "requiredWithinLimit": false,
+              "elapsedUntilLandingSeconds": null,
+              "measuredWithinLimit": null
+            }
+          },
+          "classification": "no-flight-evidence"
+        },
+        {
+          "runId": "ef117b02370a4f6f877df6477cef49ce",
+          "sessionId": "dd4868c9061a48c0ab31b076973cae86",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\dd4868c9061a48c0ab31b076973cae86\\ef117b02370a4f6f877df6477cef49ce\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "execution-error",
+          "mode": "exploration",
+          "executionMode": "dynamic",
+          "height": 30.0,
+          "completedFrames": null,
+          "totalFrames": null,
+          "landedAndReleased": true,
+          "sourcePreview": null,
+          "qualityThresholds": {
+            "maxGsdMetersPerPixel": 0.6,
+            "minIncidenceCosine": 0.18,
+            "maxRangeMeters": 180.0,
+            "depthToleranceMeters": 0.25,
+            "subcellSamples": 5,
+            "neighboursPerSample": 4,
+            "referenceSurface": "horizontal native ground hypothesis"
+          },
+          "nativeResolution": 0.5,
+          "targetArea": 84843.0,
+          "coveredArea": 5355.75,
+          "knownGroundArea": 78707.5,
+          "coverage": 0.06312541989321453,
+          "acceptedFrames": 81,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": true,
+            "candidateMaskMatch": true,
+            "sourceGeometryFingerprintMatch": null
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 79487.25,
+            "componentCount": 765,
+            "largestUnseenArea": 77712.25
+          },
+          "receipts": {
+            "savedRouteOutcome": "not-saved-route",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.09722806519404235,
+            "budget": {
+              "configuredSeconds": 1200.0,
+              "staticPreviewSeconds": null,
+              "requiredExecutionSeconds": null,
+              "requiredWithinLimit": null,
+              "elapsedUntilLandingSeconds": 137.42200000025332,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        },
+        {
+          "runId": "fb40d2037cb54ac6ac859a03f4d1307c",
+          "sessionId": "f402a812a21b4b56b2969407d3e351d8",
+          "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\f402a812a21b4b56b2969407d3e351d8\\fb40d2037cb54ac6ac859a03f4d1307c\\session.json",
+          "status": "disconnected",
+          "reason": "user-disconnect",
+          "stopReason": "saved-route-complete",
+          "mode": "exploration",
+          "executionMode": "saved-route",
+          "height": 30.0,
+          "completedFrames": 105,
+          "totalFrames": 105,
+          "landedAndReleased": true,
+          "sourcePreview": {
+            "id": "20261115-181118-cc2bdb60",
+            "status": "route-hash-verified",
+            "geometryFingerprint": "48d927eed765d8adae0b780e25d5adb83543914b969bca73f776436a7c45ac94",
+            "engineFingerprint": "798b00af5ed8b713e7f510a4e36b56721d361e06917c90902975b19e29b7081f"
+          },
+          "qualityThresholds": null,
+          "nativeResolution": 1.0,
+          "targetArea": 84843.0,
+          "coveredArea": 26446.0,
+          "knownGroundArea": 41157.0,
+          "coverage": 0.31170514951145056,
+          "acceptedFrames": 865,
+          "validatedFlightEvidence": true,
+          "currentComparison": {
+            "nativeGridMatch": false,
+            "candidateMaskMatch": null,
+            "sourceGeometryFingerprintMatch": false
+          },
+          "spatial": {
+            "connectivity": 4,
+            "unseenArea": 58397.0,
+            "componentCount": 646,
+            "largestUnseenArea": 52360.0
+          },
+          "receipts": {
+            "savedRouteOutcome": "completed",
+            "landedAndReleased": true,
+            "cameraAndWorkerClosed": false,
+            "landingOffsetFromHomeMeters": 0.05916268384539396,
+            "budget": {
+              "configuredSeconds": 1500.0,
+              "staticPreviewSeconds": 276.69281962696704,
+              "requiredExecutionSeconds": 1203,
+              "requiredWithinLimit": true,
+              "elapsedUntilLandingSeconds": 1442.1400000001304,
+              "measuredWithinLimit": true
+            }
+          },
+          "classification": "measured-flight"
+        }
+      ],
+      "flightEvidenceCount": 8
+    },
+    "Scene4": {
+      "runs": [],
+      "flightEvidenceCount": 0
+    },
+    "Scene5": {
+      "runs": [],
+      "flightEvidenceCount": 0
+    },
+    "Scene6": {
+      "runs": [],
+      "flightEvidenceCount": 0
+    }
+  },
+  "sceneSummary": {
+    "Scene1": {
+      "records": 10,
+      "nativeDepthRuns": 2,
+      "completedSavedRoutesWithDepth": 0,
+      "completedWithinBudgetAndReleased": 0,
+      "completedWithinBudgetReleasedAndClosed": 0,
+      "requiredAboveConfigured": 0,
+      "elapsedAboveConfigured": 0,
+      "completedWithVerifiedSourceOnCurrentMap": 0
+    },
+    "Scene2": {
+      "records": 5,
+      "nativeDepthRuns": 4,
+      "completedSavedRoutesWithDepth": 0,
+      "completedWithinBudgetAndReleased": 0,
+      "completedWithinBudgetReleasedAndClosed": 0,
+      "requiredAboveConfigured": 0,
+      "elapsedAboveConfigured": 0,
+      "completedWithVerifiedSourceOnCurrentMap": 0
+    },
+    "Scene3": {
+      "records": 16,
+      "nativeDepthRuns": 8,
+      "completedSavedRoutesWithDepth": 4,
+      "completedWithinBudgetAndReleased": 4,
+      "completedWithinBudgetReleasedAndClosed": 0,
+      "requiredAboveConfigured": 5,
+      "elapsedAboveConfigured": 1,
+      "completedWithVerifiedSourceOnCurrentMap": 0
+    },
+    "Scene4": {
+      "records": 0,
+      "nativeDepthRuns": 0,
+      "completedSavedRoutesWithDepth": 0,
+      "completedWithinBudgetAndReleased": 0,
+      "completedWithinBudgetReleasedAndClosed": 0,
+      "requiredAboveConfigured": 0,
+      "elapsedAboveConfigured": 0,
+      "completedWithVerifiedSourceOnCurrentMap": 0
+    },
+    "Scene5": {
+      "records": 0,
+      "nativeDepthRuns": 0,
+      "completedSavedRoutesWithDepth": 0,
+      "completedWithinBudgetAndReleased": 0,
+      "completedWithinBudgetReleasedAndClosed": 0,
+      "requiredAboveConfigured": 0,
+      "elapsedAboveConfigured": 0,
+      "completedWithVerifiedSourceOnCurrentMap": 0
+    },
+    "Scene6": {
+      "records": 0,
+      "nativeDepthRuns": 0,
+      "completedSavedRoutesWithDepth": 0,
+      "completedWithinBudgetAndReleased": 0,
+      "completedWithinBudgetReleasedAndClosed": 0,
+      "requiredAboveConfigured": 0,
+      "elapsedAboveConfigured": 0,
+      "completedWithVerifiedSourceOnCurrentMap": 0
+    }
+  },
+  "readIssues": [],
+  "newFlight": false,
+  "budgetClock": "takeoff/offline preflight/landing excluded; survey, pause, online planning and return included",
+  "receiptScope": "Final available snapshot for each run. Null means insufficient evidence. Camera/worker closure at that moment does not identify what triggered it. Landing offset is horizontal distance from the recorded home.",
+  "domain": "8771 exploration/session.json, individually audited native candidate ground",
+  "comparability": "Candidate masks require identical registration and cell membership. Preview geometry requires a matching route hash. Equal area alone does not establish either. Historical measurements keep their own grid and quality rules.",
+  "currentMapIssues": []
+}

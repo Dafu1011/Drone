@@ -1,0 +1,654 @@
+{
+  "schema": 2,
+  "scene": "Scene4",
+  "status": "complete",
+  "createdAt": 1795440963.681264,
+  "coordinateSystem": "ENU_METERS",
+  "bounds": [
+    -3708.5,
+    7690.5,
+    -3497.0,
+    7858.5
+  ],
+  "width": 423,
+  "height": 336,
+  "resolution": 0.5,
+  "nativeResolution": 0.5,
+  "numericRowOrder": "south-to-north",
+  "imageRowOrder": "north-to-south",
+  "pixelCentreENU": "E=xmin+(column+0.5)*resolution; N=ymin+(row+0.5)*resolution for NPZ",
+  "groundDatum": 0.1734398901462555,
+  "clearance": 3.0,
+  "heightReference": "median finite ground datum; not per-cell AGL",
+  "sourceGeometryFingerprint": "9214228d018ec836eeb626e3915115104608271cb72e1480b54c9963bc638c07",
+  "predictionEngineFingerprint": "e897c05821ad81997b166fd53fa0ed44b3f78e4d909bf84506e73ed5be4829d3",
+  "sourceMetadata": {
+    "source": "atlas",
+    "atlasVersion": "atlas-7ddafcd9dbd1-v9",
+    "sceneId": "embodiedcity-local-ned-v1",
+    "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+    "groundVerified": false,
+    "groundAssumption": 0,
+    "coordinateSystem": "ENU_METERS",
+    "warning": "绿色记录实际看到的场景表面；黄色纹理标记当前遮挡。未观测区域保留，目标识别单独确认。",
+    "calibrated": true,
+    "groundResolution": 0.5,
+    "nativeImageResolution": 0.025,
+    "region": "Scene4",
+    "parentRegion": "District02",
+    "referenceBounds": [
+      -3708.4,
+      7690.95,
+      -3507,
+      7848.07
+    ],
+    "startupBoundsExpanded": true,
+    "boundaryMeaning": "task start/goal bounding rectangle from user reference, not semantic area or verified search mask; expanded only at public dataset start edges, with 10 m setup margin",
+    "heightCalibration": {
+      "status": "measured",
+      "resolution": 0.5,
+      "previousGrid": {
+        "status": "measured",
+        "groundCells": 52416,
+        "eligibleGroundCells": 61935,
+        "holdoutP95": 0.03124135732650757,
+        "createdAt": "2026-11-08T16:28:21",
+        "source": "C:\\hjy\\environment\\map-sidecar\\data\\scene-height-calibration\\Scene4.npz",
+        "scope": "measured ground patches only; roofs, hidden terrain and semantic truth are not inferred"
+      },
+      "previousResolution": 0.5,
+      "newlyMeasuredGroundCells": 25368,
+      "eligibleGroundCells": 87303,
+      "holdoutP95": 0.054474890232086084,
+      "scope": "Independently measured new ground; previous grid support is reported separately"
+    },
+    "groundReview": {
+      "previousPendingArea": 10053.25,
+      "testedArea": 10053.25,
+      "newlyVerifiedGroundArea": 6342.0,
+      "remainingPendingArea": 3711.25,
+      "candidateArea": 25537.0,
+      "knownGroundArea": 21825.75,
+      "heldoutP95Meters": 0.054474890232086084,
+      "underRaisedSurfaceNewArea": 138.25,
+      "groundAnchorCells": 38203,
+      "reasonArea": {
+        "previous_ground": 15483.75,
+        "previous_exclusion": 9995.0,
+        "overhead_ground": 96.0,
+        "exterior_ground": 5762.5,
+        "exterior_and_overhead_ground": 394.5,
+        "raised_top_lower_ground_unresolved": 460.0,
+        "depth_or_local_floor_disagreement": 2411.0,
+        "insufficient_independent_ground_returns": 840.25,
+        "registered_open_ground": 89.0
+      },
+      "overheadFrames": 24,
+      "exteriorFrames": 472,
+      "refinementFrames": 168,
+      "exteriorStations": [
+        84,
+        76
+      ],
+      "resolution": 0.5,
+      "inheritedUpperBoundArea": 0.0,
+      "exteriorDatumAlignment": {
+        "acceptedPatches": 61,
+        "validationCells": 17257,
+        "medianShiftMeters": 0.15316221117973328,
+        "validationP95Meters": 0.04413986504077913
+      },
+      "newOverheadAlignment": {
+        "perspective": {
+          "acceptedPatches": 40,
+          "validationCells": 13002,
+          "medianShiftMeters": 0.049995750188827515,
+          "validationP95Meters": 0.07498855888843536
+        },
+        "orthographic": {
+          "acceptedPatches": 61,
+          "validationCells": 18045,
+          "medianShiftMeters": 0.13750560581684113,
+          "validationP95Meters": 0.062491461634635925
+        }
+      },
+      "orthophotoResolution": 0.025,
+      "imagery": {
+        "validPixels": 56851200,
+        "totalPixels": 56851200,
+        "orthographicAddedPixels": 3618041,
+        "tiles": [
+          "north-0-3",
+          "north-1-3",
+          "north-2-3",
+          "north-3-3",
+          "north-0-4",
+          "north-1-4",
+          "north-2-4",
+          "north-3-4",
+          "north-0-5",
+          "north-1-5",
+          "north-2-5",
+          "north-3-5"
+        ],
+        "pixelSizeMeters": 0.025,
+        "width": 8460,
+        "height": 6720,
+        "validFraction": 1.0
+      },
+      "missionCoverageCredited": false
+    },
+    "groundMaskRevision": "20261123-213240-f1f9ad"
+  },
+  "numericFile": "maps.npz",
+  "layers": [
+    {
+      "heightAboveDatum": 20.0,
+      "altitudeENU": 20.173439890146255,
+      "freeCells": 101040,
+      "freeArea": 25260.0,
+      "image": "F-20m.png",
+      "numericKey": "F_20m",
+      "reasonKey": "FReason_20m",
+      "flyabilityClasses": [
+        {
+          "id": 0,
+          "key": "unknownHeight",
+          "label": "本格障碍高度未知",
+          "color": "#9199a0",
+          "alpha": 190,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 1,
+          "key": "safe",
+          "label": "满足该高度的地图安全间距",
+          "color": "#24a985",
+          "alpha": 155,
+          "cells": 101040,
+          "area": 25260.0
+        },
+        {
+          "id": 2,
+          "key": "insideObstacle",
+          "label": "飞行高度落入障碍本体",
+          "color": "#c54c54",
+          "alpha": 200,
+          "cells": 18172,
+          "area": 4543.0
+        },
+        {
+          "id": 3,
+          "key": "verticalClearance",
+          "label": "顶部垂直净空不足",
+          "color": "#d98245",
+          "alpha": 180,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 4,
+          "key": "lateralClearance",
+          "label": "邻近障碍的安全间距不足",
+          "color": "#e4af40",
+          "alpha": 155,
+          "cells": 13952,
+          "area": 3488.0
+        },
+        {
+          "id": 5,
+          "key": "unknownNeighbour",
+          "label": "安全范围内存在未知高度",
+          "color": "#827b9d",
+          "alpha": 170,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 6,
+          "key": "roiBoundary",
+          "label": "安全范围越出地图边界",
+          "color": "#626f7c",
+          "alpha": 155,
+          "cells": 8964,
+          "area": 2241.0
+        }
+      ]
+    },
+    {
+      "heightAboveDatum": 30.0,
+      "altitudeENU": 30.173439890146255,
+      "freeCells": 101040,
+      "freeArea": 25260.0,
+      "image": "F-30m.png",
+      "numericKey": "F_30m",
+      "reasonKey": "FReason_30m",
+      "flyabilityClasses": [
+        {
+          "id": 0,
+          "key": "unknownHeight",
+          "label": "本格障碍高度未知",
+          "color": "#9199a0",
+          "alpha": 190,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 1,
+          "key": "safe",
+          "label": "满足该高度的地图安全间距",
+          "color": "#24a985",
+          "alpha": 155,
+          "cells": 101040,
+          "area": 25260.0
+        },
+        {
+          "id": 2,
+          "key": "insideObstacle",
+          "label": "飞行高度落入障碍本体",
+          "color": "#c54c54",
+          "alpha": 200,
+          "cells": 18172,
+          "area": 4543.0
+        },
+        {
+          "id": 3,
+          "key": "verticalClearance",
+          "label": "顶部垂直净空不足",
+          "color": "#d98245",
+          "alpha": 180,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 4,
+          "key": "lateralClearance",
+          "label": "邻近障碍的安全间距不足",
+          "color": "#e4af40",
+          "alpha": 155,
+          "cells": 13952,
+          "area": 3488.0
+        },
+        {
+          "id": 5,
+          "key": "unknownNeighbour",
+          "label": "安全范围内存在未知高度",
+          "color": "#827b9d",
+          "alpha": 170,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 6,
+          "key": "roiBoundary",
+          "label": "安全范围越出地图边界",
+          "color": "#626f7c",
+          "alpha": 155,
+          "cells": 8964,
+          "area": 2241.0
+        }
+      ]
+    },
+    {
+      "heightAboveDatum": 50.0,
+      "altitudeENU": 50.173439890146255,
+      "freeCells": 101040,
+      "freeArea": 25260.0,
+      "image": "F-50m.png",
+      "numericKey": "F_50m",
+      "reasonKey": "FReason_50m",
+      "flyabilityClasses": [
+        {
+          "id": 0,
+          "key": "unknownHeight",
+          "label": "本格障碍高度未知",
+          "color": "#9199a0",
+          "alpha": 190,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 1,
+          "key": "safe",
+          "label": "满足该高度的地图安全间距",
+          "color": "#24a985",
+          "alpha": 155,
+          "cells": 101040,
+          "area": 25260.0
+        },
+        {
+          "id": 2,
+          "key": "insideObstacle",
+          "label": "飞行高度落入障碍本体",
+          "color": "#c54c54",
+          "alpha": 200,
+          "cells": 18172,
+          "area": 4543.0
+        },
+        {
+          "id": 3,
+          "key": "verticalClearance",
+          "label": "顶部垂直净空不足",
+          "color": "#d98245",
+          "alpha": 180,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 4,
+          "key": "lateralClearance",
+          "label": "邻近障碍的安全间距不足",
+          "color": "#e4af40",
+          "alpha": 155,
+          "cells": 13952,
+          "area": 3488.0
+        },
+        {
+          "id": 5,
+          "key": "unknownNeighbour",
+          "label": "安全范围内存在未知高度",
+          "color": "#827b9d",
+          "alpha": 170,
+          "cells": 0,
+          "area": 0.0
+        },
+        {
+          "id": 6,
+          "key": "roiBoundary",
+          "label": "安全范围越出地图边界",
+          "color": "#626f7c",
+          "alpha": 155,
+          "cells": 8964,
+          "area": 2241.0
+        }
+      ]
+    }
+  ],
+  "rasters": {
+    "G": {
+      "description": "Calibrated candidate ground elevation. GConfirmed is NaN outside confirmed candidate ground. Legacy G also contains terrain estimates at unconfirmed locations.",
+      "units": "ENU vertical metres",
+      "image": "G.png",
+      "colorRange": [
+        2.2737367544323206e-13,
+        2.9374897480010986
+      ],
+      "knownMask": "groundKnown",
+      "numericKey": "GConfirmed",
+      "rawNumericKey": "G",
+      "domainMask": "target",
+      "noData": "NaN"
+    },
+    "H": {
+      "description": "Measured upper-surface elevation, not building-relative height",
+      "units": "ENU vertical metres",
+      "image": "H.png",
+      "colorRange": [
+        0.0,
+        108.0
+      ],
+      "knownMask": "obstacleKnown"
+    },
+    "GDomain": {
+      "description": "Candidate ground domain and calibration state; not observations",
+      "units": "class",
+      "image": "G-domain.png",
+      "numericKey": "GDomain",
+      "classes": [
+        {
+          "id": 1,
+          "key": "knownGround",
+          "label": "已校准候选地面",
+          "color": "#54b5cb",
+          "alpha": 130,
+          "cells": 87303,
+          "area": 21825.75
+        },
+        {
+          "id": 2,
+          "key": "unknownGround",
+          "label": "待校准候选地面",
+          "color": "#9199a0",
+          "alpha": 175,
+          "cells": 14845,
+          "area": 3711.25
+        },
+        {
+          "id": 3,
+          "key": "outsideGroundMask",
+          "label": "地面候选掩膜外表面",
+          "color": "#bcaa8d",
+          "alpha": 140,
+          "cells": 39980,
+          "area": 9995.0
+        }
+      ]
+    },
+    "HRelative": {
+      "description": "Upper surface minus calibrated ground at same XY; unknown reference remains unknown",
+      "units": "metres above local calibrated ground",
+      "image": "H-relative.png",
+      "numericKey": "HRelative",
+      "colorRange": [
+        0.0,
+        107.99999999999977
+      ],
+      "knownMask": "relativeHeightKnown"
+    },
+    "F": {
+      "description": "Fixed-height clearance mask from prediction._safe_mask",
+      "units": "boolean"
+    },
+    "labels": {
+      "description": "Geometric class, not semantic truth",
+      "values": {
+        "0": "unknown",
+        "1": "supported ground candidate",
+        "2": "raised/non-ground"
+      }
+    },
+    "GReview": {
+      "description": "Survey ground adjudication by independent camera evidence",
+      "image": "G-review.png",
+      "numericKey": "GReview",
+      "units": "class",
+      "classes": [
+        {
+          "id": 0,
+          "key": "existingGround",
+          "label": "原已确认地面",
+          "color": "#83aab2",
+          "alpha": 130,
+          "cells": 61935,
+          "area": 15483.75
+        },
+        {
+          "id": 1,
+          "key": "outside",
+          "label": "原掩膜外表面",
+          "color": "#b6a78e",
+          "alpha": 110,
+          "cells": 39980,
+          "area": 9995.0
+        },
+        {
+          "id": 2,
+          "key": "overhead",
+          "label": "新增地面 · 俯拍交叉验证",
+          "color": "#168d80",
+          "alpha": 215,
+          "cells": 384,
+          "area": 96.0
+        },
+        {
+          "id": 3,
+          "key": "side",
+          "label": "新增地面 · 两组斜视验证",
+          "color": "#22a462",
+          "alpha": 215,
+          "cells": 23050,
+          "area": 5762.5
+        },
+        {
+          "id": 4,
+          "key": "combined",
+          "label": "新增地面 · 俯拍和斜视验证",
+          "color": "#6ba830",
+          "alpha": 215,
+          "cells": 1578,
+          "area": 394.5
+        },
+        {
+          "id": 5,
+          "key": "above",
+          "label": "测到了上方表面，下方地面待确认",
+          "color": "#e4ad42",
+          "alpha": 205,
+          "cells": 1840,
+          "area": 460.0
+        },
+        {
+          "id": 6,
+          "key": "conflict",
+          "label": "有高度记录，仍无法确认是地面",
+          "color": "#9376ad",
+          "alpha": 180,
+          "cells": 9644,
+          "area": 2411.0
+        },
+        {
+          "id": 7,
+          "key": "missing",
+          "label": "可核对的地面高度记录不足",
+          "color": "#838e98",
+          "alpha": 180,
+          "cells": 3361,
+          "area": 840.25
+        },
+        {
+          "id": 8,
+          "key": "registered",
+          "label": "新增地面 · 双俯视验证并与地面连通",
+          "color": "#2a9767",
+          "alpha": 215,
+          "cells": 356,
+          "area": 89.0
+        }
+      ]
+    }
+  },
+  "area": {
+    "roi": 35532.0,
+    "candidateGround": 25537.0,
+    "knownCandidateGround": 21825.75,
+    "unknownCandidateGround": 3711.25,
+    "knownObstacle": 35532.0,
+    "unknownObstacle": 0.0
+  },
+  "checks": {
+    "sharedNativeShape": true,
+    "boundsMatchGrid": true,
+    "obstacleKnownExact": true,
+    "unknownNeverFlyable": true,
+    "altitudeReference": true,
+    "heightsMonotone": true,
+    "allSafetyMasksVerified": true,
+    "reasonsPreserveSafetyMask": true,
+    "reasonClassesExhaustive": true,
+    "groundDomainPreservesDenominator": true,
+    "unknownRelativeHeightNotInvented": true,
+    "reviewPreservesPendingGround": true,
+    "reviewImageMatchesNativeCells": true,
+    "sourceArraysUnchanged": true,
+    "northUpImagesVerified": true,
+    "confirmedGroundElevationMatchesDomain": true
+  },
+  "actualObservedArea": 0.0,
+  "predictionOnly": true,
+  "flyabilityReasonPriority": [
+    "unknownHeight",
+    "roiBoundary",
+    "unknownNeighbour",
+    "insideObstacle",
+    "verticalClearance",
+    "lateralClearance"
+  ],
+  "limitations": [
+    "Geometry retains native calibrated .5/1 m grid; high-resolution RGB is a separate source.",
+    "Unknown geometry stays unknown; finite inferred ground does not certify ground semantics.",
+    "H is a 2.5D upper-surface field and cannot represent every facade, underpass or tree understory.",
+    "F is a geometric prediction with clearance, not a flight clearance certificate or observed coverage."
+  ],
+  "files": {
+    "F-20m.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "F-20m.png": {
+      "bytes": 3164,
+      "sha256": "bd79fce1006f48c660ffdc455dd9f6bc43e4ec105b52d015a06ec53ef9c5570b"
+    },
+    "F-30m.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "F-30m.png": {
+      "bytes": 3164,
+      "sha256": "bd79fce1006f48c660ffdc455dd9f6bc43e4ec105b52d015a06ec53ef9c5570b"
+    },
+    "F-50m.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "F-50m.png": {
+      "bytes": 3164,
+      "sha256": "bd79fce1006f48c660ffdc455dd9f6bc43e4ec105b52d015a06ec53ef9c5570b"
+    },
+    "G-domain.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "G-domain.png": {
+      "bytes": 15262,
+      "sha256": "9a33c3bd7042e9b0ee2bcc438c4117d7317e0062f94e0c3f7585f67c0bfb684a"
+    },
+    "G-review.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "G-review.png": {
+      "bytes": 36826,
+      "sha256": "8d8c1a72655456e487ee5528651d8d0199ff80808b03da89727d8b20bf5db07b"
+    },
+    "G.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "G.png": {
+      "bytes": 62966,
+      "sha256": "806c3552c18e88cdbedf03a11c4b0052e8efb5650eb4b223c260baca030cd954"
+    },
+    "H-relative.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "H-relative.png": {
+      "bytes": 36982,
+      "sha256": "abeb99eecd7b3fbe9f1b4f26dc76453e0b1b606358c93c7628c166ef9eac5847"
+    },
+    "H.pgw": {
+      "bytes": 40,
+      "sha256": "67f0a9f8c21b1f983816a66a7ae5d5d4097ec98db667039e1bffab366cd9c7be"
+    },
+    "H.png": {
+      "bytes": 25285,
+      "sha256": "3cb4c7a803c5d62b465393e381d167e447aabc6d2fd74578ddff81daa14f965a"
+    },
+    "maps.npz": {
+      "bytes": 531772,
+      "sha256": "25eeb2ad0d18002a2f15207da5086a43c1b083c8f8676d2f131f1a4b8dede546"
+    }
+  },
+  "geometryFingerprint": "9214228d018ec836eeb626e3915115104608271cb72e1480b54c9963bc638c07"
+}

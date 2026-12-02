@@ -1,0 +1,12 @@
+import airsim,time
+c=airsim.MultirotorClient(timeout_value=20)
+print('ping',c.ping(),flush=True)
+c.enableApiControl(True)
+print('arm',c.armDisarm(True),flush=True)
+c.takeoffAsync(timeout_sec=15)
+c.simPause(False)
+time.sleep(3)
+print('state1',c.getMultirotorState().kinematics_estimated.position,flush=True)
+c.moveByVelocityZAsync(0,0,-100,8).join()
+print('state2',c.getMultirotorState().kinematics_estimated.position,flush=True)
+c.hoverAsync()

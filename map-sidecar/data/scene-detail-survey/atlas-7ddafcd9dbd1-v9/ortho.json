@@ -1,0 +1,1247 @@
+{
+  "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+  "tiles": [
+    {
+      "id": "south1-0-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439538414715200,
+      "depthStamp": 1795439538434362500,
+      "depthAgreement": 0.9607661216137359,
+      "rgbAgreement": 0.9435677086264981,
+      "accepted": true,
+      "additionalPixels": 322155,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6356.75,
+        -4195.0,
+        -80.0
+      ]
+    },
+    {
+      "id": "south1-1-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439547678708700,
+      "depthStamp": 1795439547684479400,
+      "depthAgreement": 0.9660893133977991,
+      "rgbAgreement": 0.7766729167113754,
+      "accepted": true,
+      "additionalPixels": 152569,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6356.75,
+        -4135.25,
+        -123.44998168945312
+      ]
+    },
+    {
+      "id": "south1-0-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439556599995100,
+      "depthStamp": 1795439556608328900,
+      "depthAgreement": 0.9334411142662762,
+      "rgbAgreement": 0.9302191721870205,
+      "accepted": true,
+      "additionalPixels": 424704,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6406.25,
+        -4195.0,
+        -80.0
+      ]
+    },
+    {
+      "id": "south1-1-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439565579293300,
+      "depthStamp": 1795439565587448800,
+      "depthAgreement": 0.9854943869851266,
+      "rgbAgreement": 0.7903874737579637,
+      "accepted": true,
+      "additionalPixels": 150235,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6406.25,
+        -4135.25,
+        -123.44998168945312
+      ]
+    },
+    {
+      "id": "south2-0-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439574502797100,
+      "depthStamp": 1795439574508359900,
+      "depthAgreement": 0.9519174740677364,
+      "rgbAgreement": 0.8594420808121732,
+      "accepted": true,
+      "additionalPixels": 424465,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6730.0,
+        -5390.0,
+        -77.22500610351562
+      ]
+    },
+    {
+      "id": "south2-1-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439583077448100,
+      "depthStamp": 1795439583082914100,
+      "depthAgreement": 0.9681089736872655,
+      "rgbAgreement": 0.8450383631032333,
+      "accepted": true,
+      "additionalPixels": 272657,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6730.0,
+        -5330.0,
+        -76.55000305175781
+      ]
+    },
+    {
+      "id": "south2-2-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439591457932400,
+      "depthStamp": 1795439591463284600,
+      "depthAgreement": 0.9605483435150376,
+      "rgbAgreement": 0.8412034440389251,
+      "accepted": true,
+      "additionalPixels": 312320,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6730.0,
+        -5270.0,
+        -76.97500610351562
+      ]
+    },
+    {
+      "id": "south2-0-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439600232498900,
+      "depthStamp": 1795439600238248700,
+      "depthAgreement": 0.9720368380183483,
+      "rgbAgreement": 0.9115069028859979,
+      "accepted": true,
+      "additionalPixels": 219854,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6790.0,
+        -5390.0,
+        -77.39999389648438
+      ]
+    },
+    {
+      "id": "south2-1-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439608563875000,
+      "depthStamp": 1795439608571300600,
+      "depthAgreement": 1.0,
+      "rgbAgreement": 0.9818050467941005,
+      "accepted": true,
+      "additionalPixels": 0,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6790.0,
+        -5330.0,
+        -75.0
+      ]
+    },
+    {
+      "id": "south2-2-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439616879898600,
+      "depthStamp": 1795439616885855900,
+      "depthAgreement": 0.9378423197912049,
+      "rgbAgreement": 0.8180560617973426,
+      "accepted": true,
+      "additionalPixels": 407001,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6790.0,
+        -5270.0,
+        -76.97500610351562
+      ]
+    },
+    {
+      "id": "south2-0-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439625741137200,
+      "depthStamp": 1795439625746987700,
+      "depthAgreement": 0.9617508432136632,
+      "rgbAgreement": 0.8603828034406218,
+      "accepted": true,
+      "additionalPixels": 420013,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6850.0,
+        -5390.0,
+        -77.14999389648438
+      ]
+    },
+    {
+      "id": "south2-1-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439634371956300,
+      "depthStamp": 1795439634380313700,
+      "depthAgreement": 0.9339651464946815,
+      "rgbAgreement": 0.8161145595989162,
+      "accepted": true,
+      "additionalPixels": 601724,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6850.0,
+        -5330.0,
+        -77.27499389648438
+      ]
+    },
+    {
+      "id": "south2-2-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439643016697700,
+      "depthStamp": 1795439643022191500,
+      "depthAgreement": 0.932932775530195,
+      "rgbAgreement": 0.7777362140998134,
+      "accepted": true,
+      "additionalPixels": 494343,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6850.0,
+        -5270.0,
+        -77.14999389648438
+      ]
+    },
+    {
+      "id": "south3-0-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439651754408800,
+      "depthStamp": 1795439651760778700,
+      "depthAgreement": 0.9993481485098358,
+      "rgbAgreement": 0.6329667108956971,
+      "accepted": true,
+      "additionalPixels": 508770,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        5946.25,
+        -3844.0,
+        -329.5
+      ]
+    },
+    {
+      "id": "south3-1-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439660274405400,
+      "depthStamp": 1795439660280037900,
+      "depthAgreement": 0.9987603305785124,
+      "rgbAgreement": 0.880583742764537,
+      "accepted": true,
+      "additionalPixels": 0,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        5946.25,
+        -3783.75,
+        -75.9000244140625
+      ]
+    },
+    {
+      "id": "south3-2-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439668694270000,
+      "depthStamp": 1795439668702344700,
+      "depthAgreement": 0.9994402865601453,
+      "rgbAgreement": 0.9080910168357879,
+      "accepted": true,
+      "additionalPixels": 551864,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        5946.25,
+        -3723.5,
+        -527.5999755859375
+      ]
+    },
+    {
+      "id": "south3-3-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439677296841100,
+      "depthStamp": 1795439677308108900,
+      "depthAgreement": 0.9705682252127615,
+      "rgbAgreement": 0.8357724820568426,
+      "accepted": true,
+      "additionalPixels": 244258,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        5946.25,
+        -3663.5,
+        -527.5999755859375
+      ]
+    },
+    {
+      "id": "south3-4-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439685671830800,
+      "depthStamp": 1795439685677307000,
+      "depthAgreement": 0.9724273424990048,
+      "rgbAgreement": 0.9403841396105829,
+      "accepted": true,
+      "additionalPixels": 141567,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        5946.25,
+        -3603.25,
+        -377.9000244140625
+      ]
+    },
+    {
+      "id": "south3-5-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440285653772000,
+      "depthStamp": 1795440285660093600,
+      "depthAgreement": 0.9999615103641043,
+      "rgbAgreement": 0.9856244081996876,
+      "accepted": true,
+      "additionalPixels": 227796,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        5950.25,
+        -3537.0,
+        -389.9000244140625
+      ],
+      "criterion": "independent first-return heights and aligned optical features"
+    },
+    {
+      "id": "south3-0-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439701641155400,
+      "depthStamp": 1795439701653814900,
+      "depthAgreement": 0.9100901284367344,
+      "rgbAgreement": 0.9813196596684607,
+      "accepted": true,
+      "additionalPixels": 324875,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6002.5,
+        -3844.0,
+        -329.5
+      ]
+    },
+    {
+      "id": "south3-1-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439710459155800,
+      "depthStamp": 1795439710471338200,
+      "depthAgreement": 0.9263398872504852,
+      "rgbAgreement": 0.8984500545757682,
+      "accepted": true,
+      "additionalPixels": 645081,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6002.5,
+        -3783.75,
+        -83.32499694824219
+      ]
+    },
+    {
+      "id": "south3-2-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439719477474100,
+      "depthStamp": 1795439719489902700,
+      "depthAgreement": 0.9352168629894688,
+      "rgbAgreement": 0.9749711858225575,
+      "accepted": true,
+      "additionalPixels": 210273,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6002.5,
+        -3723.5,
+        -527.5999755859375
+      ]
+    },
+    {
+      "id": "south3-3-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439728238114700,
+      "depthStamp": 1795439728247467500,
+      "depthAgreement": 0.9425350174582954,
+      "rgbAgreement": 0.9473364394054248,
+      "accepted": true,
+      "additionalPixels": 195941,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6002.5,
+        -3663.5,
+        -80.5999755859375
+      ]
+    },
+    {
+      "id": "south3-4-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439737039878500,
+      "depthStamp": 1795439737045323100,
+      "depthAgreement": 0.9359902463092604,
+      "rgbAgreement": 0.9560870417959635,
+      "accepted": true,
+      "additionalPixels": 240402,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6002.5,
+        -3603.25,
+        -377.9000244140625
+      ]
+    },
+    {
+      "id": "south3-5-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439745548350500,
+      "depthStamp": 1795439745559482100,
+      "depthAgreement": 0.9238525046686106,
+      "rgbAgreement": 0.9360821129585307,
+      "accepted": true,
+      "additionalPixels": 248136,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6002.5,
+        -3543.0,
+        -377.9000244140625
+      ]
+    },
+    {
+      "id": "south3-0-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439754152844800,
+      "depthStamp": 1795439754158395800,
+      "depthAgreement": 0.9677629859836733,
+      "rgbAgreement": 0.8371111949019804,
+      "accepted": true,
+      "additionalPixels": 399217,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6058.75,
+        -3844.0,
+        -76.77499389648438
+      ]
+    },
+    {
+      "id": "south3-1-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439763002199200,
+      "depthStamp": 1795439763013209700,
+      "depthAgreement": 0.992477169381515,
+      "rgbAgreement": 0.5606258989533988,
+      "accepted": true,
+      "additionalPixels": 313295,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6058.75,
+        -3783.75,
+        -79.07499694824219
+      ]
+    },
+    {
+      "id": "south3-2-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439771825013000,
+      "depthStamp": 1795439771830665600,
+      "depthAgreement": 0.9656383023660429,
+      "rgbAgreement": 0.782405334658594,
+      "accepted": true,
+      "additionalPixels": 405156,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6058.75,
+        -3723.5,
+        -80.05000305175781
+      ]
+    },
+    {
+      "id": "south3-3-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439780681634400,
+      "depthStamp": 1795439780691461800,
+      "depthAgreement": 0.9531013726308677,
+      "rgbAgreement": 0.8143773908918659,
+      "accepted": true,
+      "additionalPixels": 498568,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6058.75,
+        -3663.5,
+        -76.85000610351562
+      ]
+    },
+    {
+      "id": "south3-4-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439789495183600,
+      "depthStamp": 1795439789506186800,
+      "depthAgreement": 0.9663582154873491,
+      "rgbAgreement": 0.830049659156595,
+      "accepted": true,
+      "additionalPixels": 456089,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6058.75,
+        -3603.25,
+        -80.17500305175781
+      ]
+    },
+    {
+      "id": "south3-5-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439797995068800,
+      "depthStamp": 1795439798000535200,
+      "depthAgreement": 0.9845019464287834,
+      "rgbAgreement": 0.9047408553755666,
+      "accepted": true,
+      "additionalPixels": 286129,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6058.75,
+        -3543.0,
+        -78.94999694824219
+      ]
+    },
+    {
+      "id": "south3-0-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439806722914400,
+      "depthStamp": 1795439806737181100,
+      "depthAgreement": 0.890895667126846,
+      "rgbAgreement": 0.8502011127320318,
+      "accepted": true,
+      "additionalPixels": 740318,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6115.25,
+        -3844.0,
+        -75.0
+      ]
+    },
+    {
+      "id": "south3-1-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439816066878900,
+      "depthStamp": 1795439816078031700,
+      "depthAgreement": 0.9016838424356308,
+      "rgbAgreement": 0.8760035141917846,
+      "accepted": true,
+      "additionalPixels": 585964,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6115.25,
+        -3783.75,
+        -75.0
+      ]
+    },
+    {
+      "id": "south3-2-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439825355551700,
+      "depthStamp": 1795439825366942100,
+      "depthAgreement": 0.8866796389559115,
+      "rgbAgreement": 0.9407985769655994,
+      "accepted": true,
+      "additionalPixels": 537173,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6115.25,
+        -3723.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "south3-3-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439834589723400,
+      "depthStamp": 1795439834595193400,
+      "depthAgreement": 0.8660350040258156,
+      "rgbAgreement": 0.9103914426297173,
+      "accepted": true,
+      "additionalPixels": 659748,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6115.25,
+        -3663.5,
+        -75.17500305175781
+      ]
+    },
+    {
+      "id": "south3-4-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439843665915800,
+      "depthStamp": 1795439843671570100,
+      "depthAgreement": 0.9572004708976918,
+      "rgbAgreement": 0.847325101803454,
+      "accepted": true,
+      "additionalPixels": 365756,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6115.25,
+        -3603.25,
+        -76.47500610351562
+      ]
+    },
+    {
+      "id": "south3-5-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439852117749400,
+      "depthStamp": 1795439852128809600,
+      "depthAgreement": 0.9390062402042431,
+      "rgbAgreement": 0.9525883007185616,
+      "accepted": true,
+      "additionalPixels": 437785,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6115.25,
+        -3543.0,
+        -75.0
+      ]
+    },
+    {
+      "id": "south3-0-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439860896784800,
+      "depthStamp": 1795439860902331100,
+      "depthAgreement": 0.8793527806694635,
+      "rgbAgreement": 0.8556374524704149,
+      "accepted": true,
+      "additionalPixels": 685349,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6171.5,
+        -3844.0,
+        -77.10000610351562
+      ]
+    },
+    {
+      "id": "south3-1-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439870160389200,
+      "depthStamp": 1795439870165731100,
+      "depthAgreement": 0.9264677977745058,
+      "rgbAgreement": 0.8670984710970484,
+      "accepted": true,
+      "additionalPixels": 646130,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6171.5,
+        -3783.75,
+        -76.60000610351562
+      ]
+    },
+    {
+      "id": "south3-2-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439879346466400,
+      "depthStamp": 1795439879351846800,
+      "depthAgreement": 0.8939406713518107,
+      "rgbAgreement": 0.9615877576649849,
+      "accepted": true,
+      "additionalPixels": 584116,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6171.5,
+        -3723.5,
+        -76.97500610351562
+      ]
+    },
+    {
+      "id": "south3-3-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439888666623000,
+      "depthStamp": 1795439888677660700,
+      "depthAgreement": 0.8722182384103004,
+      "rgbAgreement": 0.9245710988189485,
+      "accepted": true,
+      "additionalPixels": 626222,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6171.5,
+        -3663.5,
+        -76.85000610351562
+      ]
+    },
+    {
+      "id": "south3-4-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439897692934700,
+      "depthStamp": 1795439897705071100,
+      "depthAgreement": 0.9518646219490172,
+      "rgbAgreement": 0.925532166764659,
+      "accepted": true,
+      "additionalPixels": 420403,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6171.5,
+        -3603.25,
+        -76.85000610351562
+      ]
+    },
+    {
+      "id": "south3-5-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439906162813000,
+      "depthStamp": 1795439906174181600,
+      "depthAgreement": 0.9703334523783397,
+      "rgbAgreement": 0.8069388003030886,
+      "accepted": true,
+      "additionalPixels": 363890,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6171.5,
+        -3543.0,
+        -75.0
+      ]
+    },
+    {
+      "id": "south3-0-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439914734414100,
+      "depthStamp": 1795439914747518400,
+      "depthAgreement": 0.9546878218528227,
+      "rgbAgreement": 0.9067502040714868,
+      "accepted": true,
+      "additionalPixels": 316852,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6227.75,
+        -3844.0,
+        -294.5
+      ]
+    },
+    {
+      "id": "south3-1-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439923283882900,
+      "depthStamp": 1795439923289467200,
+      "depthAgreement": 0.9622538292187884,
+      "rgbAgreement": 0.8325106147002405,
+      "accepted": true,
+      "additionalPixels": 151601,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6227.75,
+        -3783.75,
+        -84.0
+      ]
+    },
+    {
+      "id": "south3-2-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439931895740400,
+      "depthStamp": 1795439931903662900,
+      "depthAgreement": 0.9568882556005518,
+      "rgbAgreement": 0.9449634765421501,
+      "accepted": true,
+      "additionalPixels": 135905,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6227.75,
+        -3723.5,
+        -442.4000244140625
+      ]
+    },
+    {
+      "id": "south3-3-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439940292097900,
+      "depthStamp": 1795439940297732500,
+      "depthAgreement": 0.9425189553091672,
+      "rgbAgreement": 0.9717315965729243,
+      "accepted": true,
+      "additionalPixels": 217675,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6227.75,
+        -3663.5,
+        -442.4000244140625
+      ]
+    },
+    {
+      "id": "south3-4-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439948983356200,
+      "depthStamp": 1795439948993885000,
+      "depthAgreement": 0.943675209027591,
+      "rgbAgreement": 0.9065993554724082,
+      "accepted": true,
+      "additionalPixels": 154471,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6227.75,
+        -3603.25,
+        -84.4000244140625
+      ]
+    },
+    {
+      "id": "south3-5-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439957641711100,
+      "depthStamp": 1795439957648508400,
+      "depthAgreement": 0.9637447181896828,
+      "rgbAgreement": 0.8085143158052075,
+      "accepted": true,
+      "additionalPixels": 487009,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        6227.75,
+        -3543.0,
+        -403.4000244140625
+      ]
+    },
+    {
+      "id": "north-0-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439965885232900,
+      "depthStamp": 1795439965891320700,
+      "depthAgreement": 1.0,
+      "rgbAgreement": null,
+      "accepted": false,
+      "additionalPixels": 0,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7521.75,
+        -3682.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-1-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439973309978100,
+      "depthStamp": 1795439973315227500,
+      "depthAgreement": 1.0,
+      "rgbAgreement": null,
+      "accepted": false,
+      "additionalPixels": 0,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7521.75,
+        -3629.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-2-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439981175143000,
+      "depthStamp": 1795439981180467600,
+      "depthAgreement": 0.8701560436164697,
+      "rgbAgreement": 0.6555579211339788,
+      "accepted": true,
+      "additionalPixels": 50362,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7521.75,
+        -3576.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-3-0",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439989609747900,
+      "depthStamp": 1795439989620824500,
+      "depthAgreement": 0.9392617582985148,
+      "rgbAgreement": 0.847012315815229,
+      "accepted": true,
+      "additionalPixels": 382528,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7521.75,
+        -3523.5,
+        -149.69998168945312
+      ]
+    },
+    {
+      "id": "north-0-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795439997707096500,
+      "depthStamp": 1795439997717640800,
+      "depthAgreement": 1.0,
+      "rgbAgreement": 0.00013968836087245503,
+      "accepted": false,
+      "additionalPixels": 0,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7583.0,
+        -3682.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-1-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440005113706500,
+      "depthStamp": 1795440005126287200,
+      "depthAgreement": 1.0,
+      "rgbAgreement": 0.0009235566836041813,
+      "accepted": false,
+      "additionalPixels": 0,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7583.0,
+        -3629.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-2-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440013005212700,
+      "depthStamp": 1795440013010452900,
+      "depthAgreement": 0.9211868480175134,
+      "rgbAgreement": 0.8245297601488032,
+      "accepted": true,
+      "additionalPixels": 40281,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7583.0,
+        -3576.5,
+        -149.44998168945312
+      ]
+    },
+    {
+      "id": "north-3-1",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440021570506900,
+      "depthStamp": 1795440021575978100,
+      "depthAgreement": 0.91701567475145,
+      "rgbAgreement": 0.7108746077842443,
+      "accepted": true,
+      "additionalPixels": 256486,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7583.0,
+        -3523.5,
+        -149.69998168945312
+      ]
+    },
+    {
+      "id": "north-0-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440029890401800,
+      "depthStamp": 1795440029901253800,
+      "depthAgreement": 1.0,
+      "rgbAgreement": null,
+      "accepted": false,
+      "additionalPixels": 0,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7644.25,
+        -3682.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-1-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440037460594600,
+      "depthStamp": 1795440037466245200,
+      "depthAgreement": 0.9995430908478709,
+      "rgbAgreement": 0.789003499302575,
+      "accepted": true,
+      "additionalPixels": 23796,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7644.25,
+        -3629.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-2-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440045835168400,
+      "depthStamp": 1795440045840520900,
+      "depthAgreement": 0.9033501092707034,
+      "rgbAgreement": 0.809038344885229,
+      "accepted": true,
+      "additionalPixels": 364403,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7644.25,
+        -3576.5,
+        -164.89999389648438
+      ]
+    },
+    {
+      "id": "north-3-2",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440054591463100,
+      "depthStamp": 1795440054598256100,
+      "depthAgreement": 0.9137305632235877,
+      "rgbAgreement": 0.7484233627846694,
+      "accepted": true,
+      "additionalPixels": 245433,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7644.25,
+        -3523.5,
+        -150.44998168945312
+      ]
+    },
+    {
+      "id": "north-0-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440063123921100,
+      "depthStamp": 1795440063129415000,
+      "depthAgreement": 0.9356666735546386,
+      "rgbAgreement": 0.8554268492433784,
+      "accepted": true,
+      "additionalPixels": 182272,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7705.75,
+        -3682.5,
+        -162.54998779296875
+      ]
+    },
+    {
+      "id": "north-1-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440071722013000,
+      "depthStamp": 1795440071727834900,
+      "depthAgreement": 0.9737895613145936,
+      "rgbAgreement": 0.7936574967548395,
+      "accepted": true,
+      "additionalPixels": 313031,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7705.75,
+        -3629.5,
+        -75.0
+      ]
+    },
+    {
+      "id": "north-2-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440080861974000,
+      "depthStamp": 1795440080875730300,
+      "depthAgreement": 0.8359799379134208,
+      "rgbAgreement": 0.7130139554559888,
+      "accepted": true,
+      "additionalPixels": 432846,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7705.75,
+        -3576.5,
+        -150.69998168945312
+      ]
+    },
+    {
+      "id": "north-3-3",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440089742543400,
+      "depthStamp": 1795440089754233800,
+      "depthAgreement": 0.9416616421625466,
+      "rgbAgreement": 0.719399856601397,
+      "accepted": true,
+      "additionalPixels": 299292,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7705.75,
+        -3523.5,
+        -149.5
+      ]
+    },
+    {
+      "id": "north-0-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440098794626600,
+      "depthStamp": 1795440098808272200,
+      "depthAgreement": 0.8710662412696573,
+      "rgbAgreement": 0.8962577314814583,
+      "accepted": true,
+      "additionalPixels": 238429,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7767.0,
+        -3682.5,
+        -161.54998779296875
+      ]
+    },
+    {
+      "id": "north-1-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440108135739200,
+      "depthStamp": 1795440108144525500,
+      "depthAgreement": 0.9016414637846903,
+      "rgbAgreement": 0.7914221780757308,
+      "accepted": true,
+      "additionalPixels": 269128,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7767.0,
+        -3629.5,
+        -150.69998168945312
+      ]
+    },
+    {
+      "id": "north-2-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440117553464000,
+      "depthStamp": 1795440117559661800,
+      "depthAgreement": 0.8491959508050615,
+      "rgbAgreement": 0.6901084731465466,
+      "accepted": true,
+      "additionalPixels": 36174,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7767.0,
+        -3576.5,
+        -149.69998168945312
+      ]
+    },
+    {
+      "id": "north-3-4",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440126760682600,
+      "depthStamp": 1795440126766190600,
+      "depthAgreement": 0.933550313751706,
+      "rgbAgreement": 0.6823705403382565,
+      "accepted": true,
+      "additionalPixels": 321671,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7767.0,
+        -3523.5,
+        -149.94998168945312
+      ]
+    },
+    {
+      "id": "north-0-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440135771723600,
+      "depthStamp": 1795440135787250800,
+      "depthAgreement": 0.9122327465193205,
+      "rgbAgreement": 0.7802518418551933,
+      "accepted": true,
+      "additionalPixels": 435889,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7828.25,
+        -3682.5,
+        -166.89999389648438
+      ]
+    },
+    {
+      "id": "north-1-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440144748581900,
+      "depthStamp": 1795440144754697100,
+      "depthAgreement": 0.936471173575246,
+      "rgbAgreement": 0.751852980683839,
+      "accepted": true,
+      "additionalPixels": 431655,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7828.25,
+        -3629.5,
+        -167.29998779296875
+      ]
+    },
+    {
+      "id": "north-2-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440153827090200,
+      "depthStamp": 1795440153832692900,
+      "depthAgreement": 0.962877279404004,
+      "rgbAgreement": 0.818385271136138,
+      "accepted": true,
+      "additionalPixels": 421074,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7828.25,
+        -3576.5,
+        -165.29998779296875
+      ]
+    },
+    {
+      "id": "north-3-5",
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "stamp": 1795440162690870700,
+      "depthStamp": 1795440162696456400,
+      "depthAgreement": 0.9514490440284474,
+      "rgbAgreement": 0.7521917648445157,
+      "accepted": true,
+      "additionalPixels": 359930,
+      "rgbPixelMeters": 0.025,
+      "depthPixelMeters": 0.1,
+      "cameraNED": [
+        7828.25,
+        -3523.5,
+        -164.19998168945312
+      ]
+    }
+  ]
+}

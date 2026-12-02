@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('map-sidecar/build_scene_atlas.py');s=p.read_text(encoding='utf-8-sig').replace("if fingerprint!=a.expected_fingerprint:raise RuntimeError('Scene fingerprint mismatch')", "if fingerprint!=a.expected_fingerprint:raise RuntimeError('Scene fingerprint mismatch')\n initial_fov=float(c.simGetCameraInfo('0').fov)\n c.simSetCameraFov('0',math.degrees(2*math.atan(200/1500)))\n if abs(float(c.simGetCameraInfo('0').fov)-math.degrees(2*math.atan(200/1500)))>.01:raise RuntimeError('Camera FOV command was not applied')")
+s=s.replace('  c.simSetVehiclePose(initial,True)',"  c.simSetVehiclePose(initial,True)\n  c.simSetCameraFov('0',initial_fov)");p.write_text(s,encoding='utf8')
+p=Path('map-sidecar/public/app.mjs');s=p.read_text(encoding='utf8').replace('if(info.archiveReady){','if(info.archiveReady&&info.atlas.status===\'surveyed\'){');p.write_text(s,encoding='utf8')

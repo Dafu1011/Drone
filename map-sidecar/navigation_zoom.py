@@ -1,0 +1,12 @@
+from pathlib import Path
+p=Path('map-sidecar/public/app.mjs');s=p.read_text(encoding='utf8');s=s.replace('const viewport=new MapViewport();','const viewport=new MapViewport(),navViewport=new MapViewport();let navManual=false;')
+s=s.replace("if(d&&($('follow').checked||id==='navigation'))", "if(id==='navigation'&&navManual)bounds=navViewport.bounds;if(d&&((id!=='navigation'&&$('follow').checked)||(id==='navigation'&&!navManual)))")
+s=s.replace("const b=atlasInitialized?viewport.bounds:(state.scene?.bounds||[-250,-250,250,250]);","const b=maps.get('overview')?.bounds||viewport.bounds;")
+s=s.replace("for(const id of ['follow','range','showTrail'])$(id).oninput=draw;", "for(const id of ['follow','range','showTrail'])$(id).oninput=()=>{if(id==='follow'&&$('follow').checked)navManual=false;draw();};")
+s=s.replace("e.preventDefault();if(id==='navigation')return;", "e.preventDefault();const target=id==='navigation'?navViewport:viewport;")
+s=s.replace('viewport.fit(maps.get(id).bounds);viewport.zoom(', 'target.fit(maps.get(id).bounds);target.zoom(')
+s=s.replace("anchor);atlasInitialized=true;", "anchor);if(id==='navigation')navManual=true;atlasInitialized=true;")
+s=s.replace("e=>{if(id==='navigation')return;canvas.setPointerCapture", "e=>{canvas.setPointerCapture")
+s=s.replace("viewport.fit(maps.get(id).bounds);atlasInitialized=true;viewport.pan(-dx/maps.get(id).scale,dy/maps.get(id).scale);", "const target=id==='navigation'?navViewport:viewport;target.fit(maps.get(id).bounds);atlasInitialized=true;if(id==='navigation')navManual=true;target.pan(-dx/maps.get(id).scale,dy/maps.get(id).scale);")
+p.write_text(s,encoding='utf8')
+p=Path('map-sidecar/public/style.css');s=p.read_text(encoding='utf8');s+='\na{color:#8bdad1;overflow-wrap:anywhere}canvas{cursor:grab}canvas:active{cursor:grabbing}a:not([href]){opacity:.5;pointer-events:none}\n';p.write_text(s,encoding='utf8')

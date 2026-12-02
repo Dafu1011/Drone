@@ -1,0 +1,3 @@
+[submodule "CityAVOS/GroundSAM"]
+	path = CityAVOS/GroundSAM
+	url = https://github.com/IDEA-Research/Grounded-Segment-Anything.git

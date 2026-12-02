@@ -1,0 +1,126 @@
+{
+  "sessionId": "48f34868a8504761b3711c690c3aa25d",
+  "runId": "99d1c4af558b48a78a832f4b8f1bc429",
+  "scene": "Scene2",
+  "status": "complete",
+  "budget": 120.0,
+  "elapsed": 98.6410000002943,
+  "searchStoppedAt": 71.875,
+  "stopReason": "return-reserve",
+  "metrics": {
+    "coveredArea": 9619.5,
+    "targetArea": 27862.75,
+    "remainingArea": 18243.25,
+    "coverage": 0.34524589281388235,
+    "frames": 85,
+    "knownGroundArea": 24603.5,
+    "blueArea": 5.0,
+    "coverageDomain": "depth_confirmed_native_target_ground",
+    "geometryComplete": false
+  },
+  "planningRevisions": 2,
+  "obstacleRevisions": 10,
+  "horizontalFlightDistance": 65.33826601094522,
+  "camera": {
+    "width": 640,
+    "height": 480,
+    "hfov": 89.90362548828125,
+    "vfov": 73.64729754077433,
+    "aspect": 1.3333333333333333,
+    "K": [
+      [
+        320.5387100105245,
+        0.0,
+        319.5
+      ],
+      [
+        0.0,
+        320.5387100105245,
+        239.5
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maxRange": 180.0,
+    "source": "actual AirSim capture and camera info"
+  },
+  "settings": {
+    "height": 30.0,
+    "budget": 120.0,
+    "speed": 2.0,
+    "maxAltitude": 60.0,
+    "clearance": 2.5,
+    "replanInterval": 30.0,
+    "planningTimeout": 90.0,
+    "reserve": 20.0,
+    "returnFactor": 2.0,
+    "obstacleHeightMargin": 6.0,
+    "datum": 0.18749994784593582,
+    "targetAltitude": 30.187499947845936
+  },
+  "landing": {
+    "groundContact": true,
+    "disarmed": true,
+    "landedState": 0,
+    "positionENU": [
+      -5333.17041015625,
+      6819.9873046875,
+      0.3448821008205414
+    ],
+    "timestamp": 1794736396183359488,
+    "apiControl": false,
+    "afterMissionOnly": true,
+    "landingGround": 0.14770469188382573,
+    "groundMeasurement": {
+      "source": "downward AirSim DepthPlanar",
+      "ground": 0.14770469188382573,
+      "mapGround": 0.15399149452594685,
+      "offset": -0.006286802642121114,
+      "samples": 1089,
+      "heightSpread": 0.00015173936080628558,
+      "maximumHeight": 0.147783874302177,
+      "fullFootprint": false,
+      "scope": "landing footprint only",
+      "frames": 3,
+      "positionENU": [
+        -5333.17041015625,
+        6819.98779296875,
+        0.009520495310425758
+      ]
+    },
+    "recovery": [],
+    "diagnostics": [
+      {
+        "reason": "near_ground_remeasurement",
+        "previousGround": 0.15399149452594685,
+        "ground": 0.14770469188382573,
+        "positionENU": [
+          -5333.17041015625,
+          6819.98779296875,
+          0.009520495310425758
+        ]
+      }
+    ]
+  },
+  "record": "C:\\hjy\\environment\\map-sidecar\\coverage_runs\\exploration\\48f34868a8504761b3711c690c3aa25d\\99d1c4af558b48a78a832f4b8f1bc429\\session.json",
+  "recordingErrors": [],
+  "independentPostFlight": {
+    "apiControl": false,
+    "landedState": 0,
+    "positionENU": [
+      -5333.17041015625,
+      6819.9873046875,
+      0.3448821008205414
+    ]
+  }
+}

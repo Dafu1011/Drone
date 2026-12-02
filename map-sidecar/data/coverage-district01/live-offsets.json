@@ -1,0 +1,14 @@
+{
+  "atlasVersion": "atlas-7ddafcd9dbd1-v9",
+  "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+  "tiles": {
+    "district01--4300-6300": {
+      "offset": -0.8163930358239,
+      "fitSamples": 7782,
+      "holdoutSamples": 7782,
+      "p95": 0.034901398514492143
+    }
+  },
+  "source": "airborne",
+  "simTimestamp": 1794019406884357632
+}

@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('map-sidecar/pack_atlas.py');s=p.read_text(encoding='utf8').replace("    temporary=folder/'atlas.zip.tmp'", "    if scene_files:\n        scene_tmp=folder/'scenes.zip.tmp'\n        with zipfile.ZipFile(scene_tmp,'w',zipfile.ZIP_DEFLATED) as z:\n            for p in scene_files:z.write(p,p.relative_to(folder).as_posix())\n        os.replace(scene_tmp,folder/'scenes.zip')\n    temporary=folder/'atlas.zip.tmp'");p.write_text(s,encoding='utf8')

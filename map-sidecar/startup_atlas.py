@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('map-sidecar/Start-Live.ps1');s=p.read_text(encoding='utf-8-sig');s=s.replace(' [switch]$AttachOnly,',' [switch]$AttachOnly,\n [switch]$SkipAtlasBuild,');s=s.replace("Write-Host '地图地址", "if(-not $SkipAtlasBuild -and -not(Test-TcpPort 8768) -and -not(Test-TcpPort 8767)){\n Start-Process -FilePath $Python -ArgumentList '-u',(Join-Path $root 'ensure_atlas.py'),'--port',$Port -WorkingDirectory $root -WindowStyle Hidden -RedirectStandardOutput (Join-Path $root 'data\\atlas.log') -RedirectStandardError (Join-Path $root 'data\\atlas-error.log') | Out-Null\n}\nWrite-Host '全局地图会按场景指纹自动复用；首次启动需要独立预采集，请查看网页建图状态。'\nWrite-Host '地图地址")
+p.write_text(s,encoding='utf-8-sig')
+p=Path('map-sidecar/scene_identity.py');s=p.read_text(encoding='utf-8-sig');s=s.replace('    import json','    if len(anchors)<3:raise RuntimeError("Insufficient stable scene anchors for map identity")\n    import json');p.write_text(s,encoding='utf8')

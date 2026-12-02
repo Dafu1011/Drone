@@ -1,0 +1,12 @@
+{
+  "SettingsVersion": 1.2,
+  "SimMode": "ComputerVision",
+  "ApiServerPort": 41456,
+  "RpcEnabled": true,
+  "CameraDefaults": {
+    "CaptureSettings": [
+      {"ImageType": 0, "Width": 4096, "Height": 4096, "ProjectionMode": "orthographic", "OrthoWidth": 102.4, "MotionBlurAmount": 0},
+      {"ImageType": 1, "Width": 1024, "Height": 1024, "ProjectionMode": "orthographic", "OrthoWidth": 102.4}
+    ]
+  }
+}

@@ -1,0 +1,2976 @@
+{
+  "schema": 1,
+  "atlas": "atlas-7ddafcd9dbd1-v9",
+  "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+  "resolution": 0.025,
+  "regions": {
+    "Scene1": [
+      -4225.0,
+      6332.0,
+      -4105.5,
+      6431.0
+    ],
+    "Scene2": [
+      -5420.0,
+      6700.0,
+      -5240.0,
+      6880.0
+    ],
+    "Scene3": [
+      -3874.0,
+      5918.0,
+      -3513.0,
+      6256.0
+    ],
+    "Scene4": [
+      -3708.5,
+      7690.5,
+      -3497.0,
+      7858.5
+    ],
+    "Scene5": [
+      -3586.0,
+      7491.0,
+      -3527.0,
+      7676.5
+    ],
+    "Scene6": [
+      -3709.0,
+      7491.0,
+      -3497.0,
+      7859.0
+    ]
+  },
+  "tiles": [
+    {
+      "id": "south1-0-0",
+      "bounds": [
+        -4225.0,
+        6332.0,
+        -4165.0,
+        6381.5
+      ],
+      "scenes": [
+        "Scene1"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022739954709178237,
+      "imagePixels": [
+        2400,
+        1980
+      ],
+      "validPixels": 4429845,
+      "totalPixels": 4752000,
+      "cameraNED": [
+        6356.75,
+        -4195.0,
+        -161.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 31.890790939331055,
+      "imageTimestamp": 1795438310416481700,
+      "depthTimestamp": 1795438310506479500
+    },
+    {
+      "id": "south1-1-0",
+      "bounds": [
+        -4165.0,
+        6332.0,
+        -4105.5,
+        6381.5
+      ],
+      "scenes": [
+        "Scene1"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022597808591965793,
+      "imagePixels": [
+        2380,
+        1980
+      ],
+      "validPixels": 4559831,
+      "totalPixels": 4712400,
+      "cameraNED": [
+        6356.75,
+        -4135.25,
+        -328.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 15.957026481628418,
+      "imageTimestamp": 1795438321939498400,
+      "depthTimestamp": 1795438322016510100
+    },
+    {
+      "id": "south1-0-1",
+      "bounds": [
+        -4225.0,
+        6381.5,
+        -4165.0,
+        6431.0
+      ],
+      "scenes": [
+        "Scene1"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022739954709178237,
+      "imagePixels": [
+        2400,
+        1980
+      ],
+      "validPixels": 4327296,
+      "totalPixels": 4752000,
+      "cameraNED": [
+        6406.25,
+        -4195.0,
+        -161.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 31.890790939331055,
+      "imageTimestamp": 1795438333342700700,
+      "depthTimestamp": 1795438333419512800
+    },
+    {
+      "id": "south1-1-1",
+      "bounds": [
+        -4165.0,
+        6381.5,
+        -4105.5,
+        6431.0
+      ],
+      "scenes": [
+        "Scene1"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022597808591965793,
+      "imagePixels": [
+        2380,
+        1980
+      ],
+      "validPixels": 4562165,
+      "totalPixels": 4712400,
+      "cameraNED": [
+        6406.25,
+        -4135.25,
+        -328.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 15.957026481628418,
+      "imageTimestamp": 1795438344983436600,
+      "depthTimestamp": 1795438345067708300
+    },
+    {
+      "id": "south2-0-0",
+      "bounds": [
+        -5420.0,
+        6700.0,
+        -5360.0,
+        6760.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5335535,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6730.0,
+        -5390.0,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438356475322400,
+      "depthTimestamp": 1795438356560500200
+    },
+    {
+      "id": "south2-1-0",
+      "bounds": [
+        -5360.0,
+        6700.0,
+        -5300.0,
+        6760.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02276904106469228,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5487343,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6730.0,
+        -5330.0,
+        -145.8000030517578
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.02103805541992,
+      "imageTimestamp": 1795438368058660400,
+      "depthTimestamp": 1795438368137394500
+    },
+    {
+      "id": "south2-2-0",
+      "bounds": [
+        -5300.0,
+        6700.0,
+        -5240.0,
+        6760.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5447680,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6730.0,
+        -5270.0,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438379542460700,
+      "depthTimestamp": 1795438379625581800
+    },
+    {
+      "id": "south2-0-1",
+      "bounds": [
+        -5420.0,
+        6760.0,
+        -5360.0,
+        6820.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022753774948875784,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5540146,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6790.0,
+        -5390.0,
+        -153.39999389648438
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 33.3847770690918,
+      "imageTimestamp": 1795438391238905900,
+      "depthTimestamp": 1795438391315472100
+    },
+    {
+      "id": "south2-1-1",
+      "bounds": [
+        -5360.0,
+        6760.0,
+        -5300.0,
+        6820.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5760000,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6790.0,
+        -5330.0,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438402806489000,
+      "depthTimestamp": 1795438402889431200
+    },
+    {
+      "id": "south2-2-1",
+      "bounds": [
+        -5300.0,
+        6760.0,
+        -5240.0,
+        6820.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5352999,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6790.0,
+        -5270.0,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438414284808900,
+      "depthTimestamp": 1795438414364098700
+    },
+    {
+      "id": "south2-0-2",
+      "bounds": [
+        -5420.0,
+        6820.0,
+        -5360.0,
+        6880.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022753774948875784,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5339987,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6850.0,
+        -5390.0,
+        -153.39999389648438
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 33.3847770690918,
+      "imageTimestamp": 1795438425979041600,
+      "depthTimestamp": 1795438426055941100
+    },
+    {
+      "id": "south2-1-2",
+      "bounds": [
+        -5360.0,
+        6820.0,
+        -5300.0,
+        6880.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022753774948875784,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5158276,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6850.0,
+        -5330.0,
+        -153.39999389648438
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 33.3847770690918,
+      "imageTimestamp": 1795438437763643900,
+      "depthTimestamp": 1795438437845230900
+    },
+    {
+      "id": "south2-2-2",
+      "bounds": [
+        -5300.0,
+        6820.0,
+        -5240.0,
+        6880.0
+      ],
+      "scenes": [
+        "Scene2"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022753774948875784,
+      "imagePixels": [
+        2400,
+        2400
+      ],
+      "validPixels": 5265657,
+      "totalPixels": 5760000,
+      "cameraNED": [
+        6850.0,
+        -5270.0,
+        -153.39999389648438
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 33.3847770690918,
+      "imageTimestamp": 1795438449584397000,
+      "depthTimestamp": 1795438449669070700
+    },
+    {
+      "id": "south3-0-0",
+      "bounds": [
+        -3874.0,
+        5918.0,
+        -3814.0,
+        5974.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022501368949565566,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4915230,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        5946.25,
+        -3844.0,
+        -1111.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 4.741856098175049,
+      "imageTimestamp": 1795438461370009100,
+      "depthTimestamp": 1795438461453359800
+    },
+    {
+      "id": "south3-1-0",
+      "bounds": [
+        -3814.0,
+        5918.0,
+        -3753.5,
+        5974.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022504662251541494,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 5469200,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        5946.25,
+        -3783.75,
+        -1027.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 5.127208232879639,
+      "imageTimestamp": 1795438473250538900,
+      "depthTimestamp": 1795438473344407200
+    },
+    {
+      "id": "south3-2-0",
+      "bounds": [
+        -3753.5,
+        5918.0,
+        -3693.5,
+        5974.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02248509114248739,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4872136,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        5946.25,
+        -3723.5,
+        -1859.5999755859375
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 2.8340160846710205,
+      "imageTimestamp": 1795438484667036800,
+      "depthTimestamp": 1795438484754638000
+    },
+    {
+      "id": "south3-3-0",
+      "bounds": [
+        -3693.5,
+        5918.0,
+        -3633.5,
+        5974.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02248509114248739,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5179742,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        5946.25,
+        -3663.5,
+        -1859.5999755859375
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 2.8340160846710205,
+      "imageTimestamp": 1795438496137627400,
+      "depthTimestamp": 1795438496219766400
+    },
+    {
+      "id": "south3-4-0",
+      "bounds": [
+        -3633.5,
+        5918.0,
+        -3573.0,
+        5974.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022495668806640612,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 5327633,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        5946.25,
+        -3603.25,
+        -1293.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 4.073751926422119,
+      "imageTimestamp": 1795438507521185100,
+      "depthTimestamp": 1795438507601162000
+    },
+    {
+      "id": "south3-5-0",
+      "bounds": [
+        -3573.0,
+        5918.0,
+        -3513.0,
+        5974.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022495668806640612,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5196204,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        5946.25,
+        -3543.0,
+        -1293.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 4.073751926422119,
+      "imageTimestamp": 1795438518913114900,
+      "depthTimestamp": 1795438518989829600
+    },
+    {
+      "id": "south3-0-1",
+      "bounds": [
+        -3874.0,
+        5974.5,
+        -3814.0,
+        6030.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022501368949565566,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 5051125,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6002.5,
+        -3844.0,
+        -1111.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 4.741856098175049,
+      "imageTimestamp": 1795438530206395500,
+      "depthTimestamp": 1795438530283269400
+    },
+    {
+      "id": "south3-1-1",
+      "bounds": [
+        -3814.0,
+        5974.5,
+        -3753.5,
+        6030.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022715881926292193,
+      "imagePixels": [
+        2420,
+        2240
+      ],
+      "validPixels": 4775719,
+      "totalPixels": 5420800,
+      "cameraNED": [
+        6002.5,
+        -3783.75,
+        -176.1999969482422
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 29.262922286987305,
+      "imageTimestamp": 1795438541930379200,
+      "depthTimestamp": 1795438542008336900
+    },
+    {
+      "id": "south3-2-1",
+      "bounds": [
+        -3753.5,
+        5974.5,
+        -3693.5,
+        6030.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02248509114248739,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 5165727,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6002.5,
+        -3723.5,
+        -1859.5999755859375
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 2.8340160846710205,
+      "imageTimestamp": 1795438553678941100,
+      "depthTimestamp": 1795438553760866000
+    },
+    {
+      "id": "south3-3-1",
+      "bounds": [
+        -3693.5,
+        5974.5,
+        -3633.5,
+        6030.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02248509114248739,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 5180059,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6002.5,
+        -3663.5,
+        -1859.5999755859375
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 2.8340160846710205,
+      "imageTimestamp": 1795438565177177200,
+      "depthTimestamp": 1795438565254364200
+    },
+    {
+      "id": "south3-4-1",
+      "bounds": [
+        -3633.5,
+        5974.5,
+        -3573.0,
+        6030.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022495668806640612,
+      "imagePixels": [
+        2420,
+        2240
+      ],
+      "validPixels": 5180398,
+      "totalPixels": 5420800,
+      "cameraNED": [
+        6002.5,
+        -3603.25,
+        -1293.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 4.073751926422119,
+      "imageTimestamp": 1795438576616997800,
+      "depthTimestamp": 1795438576697871300
+    },
+    {
+      "id": "south3-5-1",
+      "bounds": [
+        -3573.0,
+        5974.5,
+        -3513.0,
+        6030.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022495668806640612,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 5127864,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6002.5,
+        -3543.0,
+        -1293.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 4.073751926422119,
+      "imageTimestamp": 1795438588129890700,
+      "depthTimestamp": 1795438588206853700
+    },
+    {
+      "id": "south3-0-2",
+      "bounds": [
+        -3874.0,
+        6030.5,
+        -3814.0,
+        6087.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022753774948875784,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5024783,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6058.75,
+        -3844.0,
+        -153.39999389648438
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 33.3847770690918,
+      "imageTimestamp": 1795438599672647100,
+      "depthTimestamp": 1795438599754694200
+    },
+    {
+      "id": "south3-1-2",
+      "bounds": [
+        -3814.0,
+        6030.5,
+        -3753.5,
+        6087.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022746697291052175,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 5155905,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        6058.75,
+        -3783.75,
+        -157.1999969482422
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 32.621150970458984,
+      "imageTimestamp": 1795438610919431900,
+      "depthTimestamp": 1795438611000130700
+    },
+    {
+      "id": "south3-2-2",
+      "bounds": [
+        -3753.5,
+        6030.5,
+        -3693.5,
+        6087.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022733521409492623,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5018844,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6058.75,
+        -3723.5,
+        -164.8000030517578
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 31.191621780395508,
+      "imageTimestamp": 1795438622306863700,
+      "depthTimestamp": 1795438622389195500
+    },
+    {
+      "id": "south3-3-2",
+      "bounds": [
+        -3693.5,
+        6030.5,
+        -3633.5,
+        6087.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4925432,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6058.75,
+        -3663.5,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438633495725500,
+      "depthTimestamp": 1795438633581686900
+    },
+    {
+      "id": "south3-4-2",
+      "bounds": [
+        -3633.5,
+        6030.5,
+        -3573.0,
+        6087.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022733521409492623,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 5013111,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        6058.75,
+        -3603.25,
+        -164.8000030517578
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 31.191621780395508,
+      "imageTimestamp": 1795438644860895800,
+      "depthTimestamp": 1795438644946032600
+    },
+    {
+      "id": "south3-5-2",
+      "bounds": [
+        -3573.0,
+        6030.5,
+        -3513.0,
+        6087.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022746697291052175,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5137871,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6058.75,
+        -3543.0,
+        -157.1999969482422
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 32.621150970458984,
+      "imageTimestamp": 1795438656217234000,
+      "depthTimestamp": 1795438656300990500
+    },
+    {
+      "id": "south3-0-3",
+      "bounds": [
+        -3874.0,
+        6087.0,
+        -3814.0,
+        6143.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4683682,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6115.25,
+        -3844.0,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795438667554301400,
+      "depthTimestamp": 1795438667638779500
+    },
+    {
+      "id": "south3-1-3",
+      "bounds": [
+        -3814.0,
+        6087.0,
+        -3753.5,
+        6143.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 4883236,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        6115.25,
+        -3783.75,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795438679799788600,
+      "depthTimestamp": 1795438679884093800
+    },
+    {
+      "id": "south3-2-3",
+      "bounds": [
+        -3753.5,
+        6087.0,
+        -3693.5,
+        6143.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4886827,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6115.25,
+        -3723.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795438691952895800,
+      "depthTimestamp": 1795438692033626300
+    },
+    {
+      "id": "south3-3-3",
+      "bounds": [
+        -3693.5,
+        6087.0,
+        -3633.5,
+        6143.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02276904106469228,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4764252,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6115.25,
+        -3663.5,
+        -145.8000030517578
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.02103805541992,
+      "imageTimestamp": 1795438704133758100,
+      "depthTimestamp": 1795438704214566000
+    },
+    {
+      "id": "south3-4-3",
+      "bounds": [
+        -3633.5,
+        6087.0,
+        -3573.0,
+        6143.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 5103444,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        6115.25,
+        -3603.25,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438716083926100,
+      "depthTimestamp": 1795438716162598100
+    },
+    {
+      "id": "south3-5-3",
+      "bounds": [
+        -3573.0,
+        6087.0,
+        -3513.0,
+        6143.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4986215,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6115.25,
+        -3543.0,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795438727220385600,
+      "depthTimestamp": 1795438727298367600
+    },
+    {
+      "id": "south3-0-4",
+      "bounds": [
+        -3874.0,
+        6143.5,
+        -3814.0,
+        6199.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 4690651,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6171.5,
+        -3844.0,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438738807388800,
+      "depthTimestamp": 1795438738891041900
+    },
+    {
+      "id": "south3-1-4",
+      "bounds": [
+        -3814.0,
+        6143.5,
+        -3753.5,
+        6199.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2420,
+        2240
+      ],
+      "validPixels": 4774670,
+      "totalPixels": 5420800,
+      "cameraNED": [
+        6171.5,
+        -3783.75,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438751004627600,
+      "depthTimestamp": 1795438751088031900
+    },
+    {
+      "id": "south3-2-4",
+      "bounds": [
+        -3753.5,
+        6143.5,
+        -3693.5,
+        6199.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 4791884,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6171.5,
+        -3723.5,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795438763074319200,
+      "depthTimestamp": 1795438763155004100
+    },
+    {
+      "id": "south3-3-4",
+      "bounds": [
+        -3693.5,
+        6143.5,
+        -3633.5,
+        6199.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 4749778,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6171.5,
+        -3663.5,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795439000193314800,
+      "depthTimestamp": 1795439000278816300,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-4-4",
+      "bounds": [
+        -3633.5,
+        6143.5,
+        -3573.0,
+        6199.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022761217878684126,
+      "imagePixels": [
+        2420,
+        2240
+      ],
+      "validPixels": 5000397,
+      "totalPixels": 5420800,
+      "cameraNED": [
+        6171.5,
+        -3603.25,
+        -149.60000610351562
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 34.18392562866211,
+      "imageTimestamp": 1795439012603617600,
+      "depthTimestamp": 1795439012693793200,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-5-4",
+      "bounds": [
+        -3573.0,
+        6143.5,
+        -3513.0,
+        6199.5
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02276904106469228,
+      "imagePixels": [
+        2400,
+        2240
+      ],
+      "validPixels": 5012110,
+      "totalPixels": 5376000,
+      "cameraNED": [
+        6171.5,
+        -3543.0,
+        -145.8000030517578
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.02103805541992,
+      "imageTimestamp": 1795439024187300400,
+      "depthTimestamp": 1795439024273541300,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-0-5",
+      "bounds": [
+        -3874.0,
+        6199.5,
+        -3814.0,
+        6256.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022506868982163152,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5107148,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6227.75,
+        -3844.0,
+        -978.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 5.385817527770996,
+      "imageTimestamp": 1795439035923357300,
+      "depthTimestamp": 1795439036002970900,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-1-5",
+      "bounds": [
+        -3814.0,
+        6199.5,
+        -3753.5,
+        6256.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022512928868891804,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 5317599,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        6227.75,
+        -3783.75,
+        -864.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 6.095184326171875,
+      "imageTimestamp": 1795439048004222000,
+      "depthTimestamp": 1795439048087986100,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-2-5",
+      "bounds": [
+        -3753.5,
+        6199.5,
+        -3693.5,
+        6256.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.0224900969328071,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5288095,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6227.75,
+        -3723.5,
+        -1540.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 3.4209587574005127,
+      "imageTimestamp": 1795439059751817600,
+      "depthTimestamp": 1795439059833074300,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-3-5",
+      "bounds": [
+        -3693.5,
+        6199.5,
+        -3633.5,
+        6256.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.0224900969328071,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 5206325,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6227.75,
+        -3663.5,
+        -1540.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 3.4209587574005127,
+      "imageTimestamp": 1795439071482057200,
+      "depthTimestamp": 1795439071562858300,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-4-5",
+      "bounds": [
+        -3633.5,
+        6199.5,
+        -3573.0,
+        6256.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02249329189320282,
+      "imagePixels": [
+        2420,
+        2260
+      ],
+      "validPixels": 5314729,
+      "totalPixels": 5469200,
+      "cameraNED": [
+        6227.75,
+        -3603.25,
+        -1388.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 3.795220375061035,
+      "imageTimestamp": 1795439083304879600,
+      "depthTimestamp": 1795439083397114300,
+      "frozenPair": true
+    },
+    {
+      "id": "south3-5-5",
+      "bounds": [
+        -3573.0,
+        6199.5,
+        -3513.0,
+        6256.0
+      ],
+      "scenes": [
+        "Scene3"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02249329189320282,
+      "imagePixels": [
+        2400,
+        2260
+      ],
+      "validPixels": 4936991,
+      "totalPixels": 5424000,
+      "cameraNED": [
+        6227.75,
+        -3543.0,
+        -1388.4000244140625
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 3.795220375061035,
+      "imageTimestamp": 1795439095070058200,
+      "depthTimestamp": 1795439095157930400,
+      "frozenPair": true
+    },
+    {
+      "id": "north-0-0",
+      "bounds": [
+        -3709.0,
+        7491.0,
+        -3656.0,
+        7552.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 5215200,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7521.75,
+        -3682.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795439106807222700,
+      "depthTimestamp": 1795439106888536900,
+      "frozenPair": true
+    },
+    {
+      "id": "north-1-0",
+      "bounds": [
+        -3656.0,
+        7491.0,
+        -3603.0,
+        7552.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 5215200,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7521.75,
+        -3629.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795439117394021800,
+      "depthTimestamp": 1795439117474544100,
+      "frozenPair": true
+    },
+    {
+      "id": "north-2-0",
+      "bounds": [
+        -3603.0,
+        7491.0,
+        -3550.0,
+        7552.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022567080825368294,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 5164838,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7521.75,
+        -3576.5,
+        -423.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 12.406893730163574,
+      "imageTimestamp": 1795439128075993600,
+      "depthTimestamp": 1795439128159665900,
+      "frozenPair": true
+    },
+    {
+      "id": "north-3-0",
+      "bounds": [
+        -3550.0,
+        7491.0,
+        -3497.0,
+        7552.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022552668526910673,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4832672,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7521.75,
+        -3523.5,
+        -489.6999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.732670783996582,
+      "imageTimestamp": 1795439139456825500,
+      "depthTimestamp": 1795439139548701700,
+      "frozenPair": true
+    },
+    {
+      "id": "north-0-1",
+      "bounds": [
+        -3709.0,
+        7552.5,
+        -3656.0,
+        7613.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 5172800,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7583.0,
+        -3682.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795439150739115200,
+      "depthTimestamp": 1795439150833720200,
+      "frozenPair": true
+    },
+    {
+      "id": "north-1-1",
+      "bounds": [
+        -3656.0,
+        7552.5,
+        -3603.0,
+        7613.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 5172800,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7583.0,
+        -3629.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795439161250320000,
+      "depthTimestamp": 1795439161337881600,
+      "frozenPair": true
+    },
+    {
+      "id": "north-2-1",
+      "bounds": [
+        -3603.0,
+        7552.5,
+        -3550.0,
+        7613.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022552668526910673,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 5132519,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7583.0,
+        -3576.5,
+        -489.6999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.732670783996582,
+      "imageTimestamp": 1795439172284195300,
+      "depthTimestamp": 1795439172365243100,
+      "frozenPair": true
+    },
+    {
+      "id": "north-3-1",
+      "bounds": [
+        -3550.0,
+        7552.5,
+        -3497.0,
+        7613.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022552668526910673,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 4916314,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7583.0,
+        -3523.5,
+        -489.6999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.732670783996582,
+      "imageTimestamp": 1795439183766808200,
+      "depthTimestamp": 1795439183850401700,
+      "frozenPair": true
+    },
+    {
+      "id": "north-0-2",
+      "bounds": [
+        -3709.0,
+        7613.5,
+        -3656.0,
+        7675.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 5215200,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7644.25,
+        -3682.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795439195061645400,
+      "depthTimestamp": 1795439195143918400,
+      "frozenPair": true
+    },
+    {
+      "id": "north-1-2",
+      "bounds": [
+        -3656.0,
+        7613.5,
+        -3603.0,
+        7675.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 5191404,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7644.25,
+        -3629.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795439205762753300,
+      "depthTimestamp": 1795439205844597900,
+      "frozenPair": true
+    },
+    {
+      "id": "north-2-2",
+      "bounds": [
+        -3603.0,
+        7613.5,
+        -3550.0,
+        7675.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022551613810830137,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4850797,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7644.25,
+        -3576.5,
+        -495.3999938964844
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.609890937805176,
+      "imageTimestamp": 1795439216825113600,
+      "depthTimestamp": 1795439216906538200,
+      "frozenPair": true
+    },
+    {
+      "id": "north-3-2",
+      "bounds": [
+        -3550.0,
+        7613.5,
+        -3497.0,
+        7675.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022552668526910673,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4969767,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7644.25,
+        -3523.5,
+        -489.6999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.732670783996582,
+      "imageTimestamp": 1795439228408611400,
+      "depthTimestamp": 1795439228498759500,
+      "frozenPair": true
+    },
+    {
+      "id": "north-0-3",
+      "bounds": [
+        -3709.0,
+        7675.0,
+        -3656.0,
+        7736.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02254957299481187,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 5032928,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7705.75,
+        -3682.5,
+        -506.79998779296875
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.372547149658203,
+      "imageTimestamp": 1795439239774249800,
+      "depthTimestamp": 1795439239855990300,
+      "frozenPair": true
+    },
+    {
+      "id": "north-1-3",
+      "bounds": [
+        -3656.0,
+        7675.0,
+        -3603.0,
+        7736.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022770740439200368,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4902169,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7705.75,
+        -3629.5,
+        -145.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 35.20235824584961,
+      "imageTimestamp": 1795439251197895700,
+      "depthTimestamp": 1795439251284105700,
+      "frozenPair": true
+    },
+    {
+      "id": "north-2-3",
+      "bounds": [
+        -3603.0,
+        7675.0,
+        -3550.0,
+        7736.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022554483805266097,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4782354,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7705.75,
+        -3576.5,
+        -480.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.943723678588867,
+      "imageTimestamp": 1795439262973918400,
+      "depthTimestamp": 1795439263052771200,
+      "frozenPair": true
+    },
+    {
+      "id": "north-3-3",
+      "bounds": [
+        -3550.0,
+        7675.0,
+        -3497.0,
+        7736.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022553748380693166,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4915908,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7705.75,
+        -3523.5,
+        -484.0
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.858316421508789,
+      "imageTimestamp": 1795439274547250600,
+      "depthTimestamp": 1795439274634858900,
+      "frozenPair": true
+    },
+    {
+      "id": "north-0-4",
+      "bounds": [
+        -3709.0,
+        7736.5,
+        -3656.0,
+        7797.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.02254957299481187,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 4934371,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7767.0,
+        -3682.5,
+        -506.79998779296875
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.372547149658203,
+      "imageTimestamp": 1795439286210931800,
+      "depthTimestamp": 1795439286299981700,
+      "frozenPair": true
+    },
+    {
+      "id": "north-1-4",
+      "bounds": [
+        -3656.0,
+        7736.5,
+        -3603.0,
+        7797.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022550924856306262,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 4903672,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7767.0,
+        -3629.5,
+        -499.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.529582977294922,
+      "imageTimestamp": 1795439297868635700,
+      "depthTimestamp": 1795439297947527400,
+      "frozenPair": true
+    },
+    {
+      "id": "north-2-4",
+      "bounds": [
+        -3603.0,
+        7736.5,
+        -3550.0,
+        7797.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022550924856306262,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 5136626,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7767.0,
+        -3576.5,
+        -499.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.529582977294922,
+      "imageTimestamp": 1795439309493616500,
+      "depthTimestamp": 1795439309579662400,
+      "frozenPair": true
+    },
+    {
+      "id": "north-3-4",
+      "bounds": [
+        -3550.0,
+        7736.5,
+        -3497.0,
+        7797.5
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022554483805266097,
+      "imagePixels": [
+        2120,
+        2440
+      ],
+      "validPixels": 4851129,
+      "totalPixels": 5172800,
+      "cameraNED": [
+        7767.0,
+        -3523.5,
+        -480.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.943723678588867,
+      "imageTimestamp": 1795439321219303900,
+      "depthTimestamp": 1795439321301611400,
+      "frozenPair": true
+    },
+    {
+      "id": "north-0-5",
+      "bounds": [
+        -3709.0,
+        7797.5,
+        -3656.0,
+        7859.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022551613810830137,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4779311,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7828.25,
+        -3682.5,
+        -495.3999938964844
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.609890937805176,
+      "imageTimestamp": 1795439332970186900,
+      "depthTimestamp": 1795439333059939600,
+      "frozenPair": true
+    },
+    {
+      "id": "north-1-5",
+      "bounds": [
+        -3656.0,
+        7797.5,
+        -3603.0,
+        7859.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022553023178514195,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4783545,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7828.25,
+        -3629.5,
+        -487.79998779296875
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.7742280960083,
+      "imageTimestamp": 1795439345019418100,
+      "depthTimestamp": 1795439345103944000,
+      "frozenPair": true
+    },
+    {
+      "id": "north-2-5",
+      "bounds": [
+        -3603.0,
+        7797.5,
+        -3550.0,
+        7859.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022553023178514195,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4794126,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7828.25,
+        -3576.5,
+        -487.79998779296875
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.7742280960083,
+      "imageTimestamp": 1795439356801161000,
+      "depthTimestamp": 1795439356879323500,
+      "frozenPair": true
+    },
+    {
+      "id": "north-3-5",
+      "bounds": [
+        -3550.0,
+        7797.5,
+        -3497.0,
+        7859.0
+      ],
+      "scenes": [
+        "Scene4",
+        "Scene5",
+        "Scene6"
+      ],
+      "resolution": 0.025,
+      "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "sourcePixels": [
+        4096,
+        4096
+      ],
+      "pixelMetersAtDatum": 0.022554483805266097,
+      "imagePixels": [
+        2120,
+        2460
+      ],
+      "validPixels": 4855270,
+      "totalPixels": 5215200,
+      "cameraNED": [
+        7828.25,
+        -3523.5,
+        -480.1999816894531
+      ],
+      "orientationXYZW": [
+        8.659560603426554e-17,
+        0.7071067690849304,
+        8.659560603426554e-17,
+        -0.7071067690849304
+      ],
+      "hfov": 10.943723678588867,
+      "imageTimestamp": 1795439368391288200,
+      "depthTimestamp": 1795439368482619000,
+      "frozenPair": true
+    }
+  ],
+  "cameraMode": "independent ComputerVision",
+  "missionCoverageCredited": false
+}

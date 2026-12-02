@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#087d79">
+  <title>飞行前预评估 · 城市覆盖实验室</title>
+  <link rel="stylesheet" href="/prediction.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">◈</span><div><span class="eyebrow">EMBODIED CITY / COVERAGE LAB</span><h1>飞行前 · 覆盖预评估</h1></div></div>
+    <div class="preview-pill" id="runtimeBadge"><i></i><span id="runtimeLabel">预测预览 · 未执行飞行</span></div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="section-heading"><span>01</span><h2>评估条件</h2></div>
+      <p class="sidebar-intro">先比较高度与可见机会，再查看预算内的预期航线。</p>
+      <label for="scene">场景<select id="scene"><option>Scene1</option><option>Scene2</option><option>Scene3</option><option>Scene4</option><option>Scene5</option><option>Scene6</option></select></label>
+      <label for="budget">预测航线时间预算<select id="budget"><option value="180">3 分钟 · 180 秒</option><option value="300" selected>5 分钟 · 300 秒</option><option value="600">10 分钟 · 600 秒</option><option value="1200">20 分钟 · 1,200 秒</option><option value="1800">30 分钟 · 1,800 秒</option><option value="3600">1 小时 · 3,600 秒</option><option value="7200">2 小时 · 7,200 秒</option><option value="unlimited">不限时</option></select></label>
+      <label for="cameraOcclusion">预测相机视线<select id="cameraOcclusion"><option value="on">计入遮挡</option><option value="off">忽略遮挡（对照）</option></select></label>
+      <div class="field-label">比较高度 <span>相对地面基准</span></div>
+      <div class="height-group" id="heightButtons" role="group" aria-label="选择预测高度"><button data-height="20">20 <small>m</small></button><button data-height="30" class="active" aria-pressed="true">30 <small>m</small></button><button data-height="50">50 <small>m</small></button></div>
+      <p id="heightHint" class="muted small">一次计算三个高度；切换高度无需重新计算。</p>
+      <details class="parameters"><summary>相机与采样参数 <span>调整</span></summary><div class="parameter-grid">
+        <label for="hfov">水平视场角 / °<input id="hfov" type="number" value="120" min="20" max="160" step="5"></label>
+        <label for="maxRange">可见距离 / m<input id="maxRange" type="number" value="200" min="20" max="350" step="10"></label>
+        <label for="spacing">视点间距 / m<input id="spacing" type="number" value="20" min="10" max="100" step="5"></label>
+        <label for="cellSize">覆盖网格 / m<input id="cellSize" type="number" value="2" min="1" max="10" step="1"></label>
+        <label for="speed">规划速度 / m/s<input id="speed" type="number" value="5" min="1" max="15" step="1"></label>
+        <label for="clearance">安全间距 / m<input id="clearance" type="number" value="3" min="1" max="15" step="1"></label>
+      </div></details>
+      <button class="primary full" id="build"><span aria-hidden="true">↻</span> 重新计算预测</button>
+      <p id="settingsNote" class="muted small">预测独立计算；实时连接与飞行需手动启动。</p>
+      <div id="jobStatus" class="job-status" role="status" aria-live="polite"><div><i id="statusDot"></i><span id="statusText">正在准备场景…</span></div><div class="progress-track"><i id="progressBar"></i></div></div>
+      <div class="sidebar-divider"></div>
+      <div class="section-heading"><span>02</span><h2>虚拟相机</h2></div>
+      <p class="muted small">点击候选视点，转动相机查看当前视角的预测范围。</p>
+      <div class="pose-summary"><span>当前视点</span><strong id="candidateLabel">等待预测</strong><small id="posePosition">—</small></div>
+      <label class="range-label" for="yaw">水平朝向 · 0° 北 / 90° 东 <output id="yawLabel">0°</output></label><input id="yaw" type="range" min="-180" max="180" step="5" value="0" disabled>
+      <label class="range-label" for="pitch">俯仰角 <output id="pitchLabel">−45°</output></label><input id="pitch" type="range" min="-90" max="-5" step="5" value="-45" disabled>
+      <p id="viewStatus" class="muted small">蓝绿色表示当前视场的预测可见区域。</p>
+      <button id="showView" class="secondary full" disabled>查看当前视场</button>
+      <button id="setStart" class="full start-button" disabled>设为规划起点并重新计算</button>
+      <p id="startNote" class="muted small">规划起点：自动选择安全候选点。</p>
+      <div class="sidebar-footer"><span class="read-only-icon" aria-hidden="true">◇</span><div><strong>预测与实测分开显示</strong><p>虚拟相机与预演不累计实测覆盖。</p></div></div>
+    </aside>
+    <section class="workspace">
+      <div class="workspace-heading"><div><span class="eyebrow">PRE-FLIGHT ASSESSMENT</span><h2 id="sceneTitle">Scene1 <span>／ 全域预测</span></h2></div><button id="export" class="text-button" disabled>导出预测 JSON <span aria-hidden="true">↗</span></button></div>
+      <div class="metrics">
+        <article class="metric"><div class="metric-label">候选地面潜在可见率 <span class="metric-tag">预测</span></div><strong id="potentialMetric">—<small>%</small></strong><p id="potentialDetail">采样视点的可见并集，非可观测上限</p><div class="metric-meter"><i id="potentialMeter"></i></div></article>
+        <article class="metric"><div class="metric-label">候选地面预期覆盖 <span class="metric-tag">预测</span></div><strong id="routeMetric">—<small>%</small></strong><p id="routeDetail">等待预算航线</p><div class="metric-meter purple"><i id="routeMeter"></i></div></article>
+        <article class="metric"><div class="metric-label">预计航线用时</div><strong id="durationMetric">—<small>s</small></strong><p id="durationDetail">包含返程段</p></article>
+        <article class="metric actual"><div class="metric-label">实测候选地面覆盖 <span id="actualTag" class="neutral-tag">未连接</span></div><strong id="actualMetric">—<small>%</small></strong><p id="actualDetail">仅统计实际相机观测；等待实时连接</p></article>
+      </div>
+      <p class="scope-note">按现有地面候选掩膜统计；屋顶、树冠等排除柱未计入分母，树下地面尚未完整建模。<span id="scopeArea"></span></p>
+      <article class="live-card" aria-labelledby="liveHeading">
+        <div class="live-main">
+          <div class="panel-heading"><div><span class="eyebrow">AIRSIM / LIVE OBSERVATION</span><h3 id="liveHeading">实时观测与动态探索</h3></div><span id="liveStatus" class="live-status" role="status" aria-live="polite">未连接</span></div>
+          <p class="live-intro">先连接真实相机。“执行当前紫色航线”保留所选预测路线的顺序；“启动动态探索”会重新选择路线。两种飞行都会更新真实观测，任务结束后可重新连接。</p>
+          <div class="live-fields"><label for="liveVehicle">飞行器<input id="liveVehicle" type="text" value="" placeholder="默认飞行器" autocomplete="off"></label><label for="liveCamera">相机<input id="liveCamera" type="text" value="0" autocomplete="off"></label><div class="live-selection"><span>探索条件</span><strong id="liveSelection">300 s · 30 m</strong></div></div>
+          <div class="live-budget-panel">
+            <div class="live-fields"><label for="liveBudget">实际执行预算 / 秒<input id="liveBudget" type="number" value="300" min="60" max="1800" step="1" aria-describedby="liveBudgetHint"></label><div class="live-budget-presets" role="group" aria-label="实际执行时限快捷选择"><button type="button" data-live-budget="180">3 分钟</button><button type="button" data-live-budget="300">5 分钟</button><button type="button" data-live-budget="600">10 分钟</button><button type="button" data-live-budget="1200">20 分钟</button><button type="button" data-live-budget="1800">30 分钟</button></div></div>
+            <p id="liveBudgetHint">设置本次飞行与返航的时间上限；保留当前紫色航线。支持 60～1,800 秒。</p>
+          </div>
+          <details class="live-advanced"><summary>高级飞行参数</summary><div class="live-fields"><label for="livePort">RPC 端口<input id="livePort" type="number" value="41451" min="1" max="65535"></label><label for="liveSpeed">速度 / m/s<input id="liveSpeed" type="number" value="2" min="1" max="3" step="0.5"></label><label for="liveClearance">安全间距 / m<input id="liveClearance" type="number" value="3" min="1" max="6" step="0.5"></label><label for="liveMaxAltitude">最大 ENU 高度 / m<input id="liveMaxAltitude" type="number" value="60" min="10" max="60"></label></div></details>
+          <p id="liveMessage" class="live-message" role="status" aria-live="polite">页面不会自动连接或启动飞行。此任务只探索覆盖，不搜索目标。</p>
+          <details id="liveErrorDetails" class="live-advanced" hidden><summary>原始错误信息</summary><p id="liveRawError" class="live-message"></p></details>
+          <div class="live-controls"><button id="liveConnect" class="secondary" disabled>连接 · 只读观测</button><button id="liveExecute" class="route-execute" aria-describedby="liveMessage" disabled>执行当前紫色航线</button><button id="liveStart" class="primary" disabled>启动动态探索</button><button id="livePause" disabled>暂停</button><button id="liveResume" disabled>继续</button><button id="liveStop" class="stop-button" disabled>停止 · 返航降落</button><button id="liveDisconnect" disabled>断开连接</button></div>
+          <div class="route-execution-note"><p id="routeExecutionSource">等待选择预测航线。</p><p id="routeExecutionEstimate">起飞前按实际速度核算接入、原航线与返航时间；预算不足时不会启动。</p><a href="http://127.0.0.1:8770/?follow=cli" target="_blank" rel="noopener">在 8770 地图查看同步航线与实测轨迹 ↗</a></div>
+          <div class="live-stats"><div><span>实际用时 / 预算</span><strong id="liveClock">—</strong></div><div><span>真实位姿 · ENU</span><strong id="livePose">—</strong></div><div><span>相机实参</span><strong id="liveCameraInfo">—</strong></div><div><span>观测时间 / 重规划</span><strong id="liveStamp">等待首帧</strong></div></div>
+          <p id="liveHeightNote" class="live-scope">实测取真实相机位姿；预测参考高度 30 m。覆盖率分母为原生候选地面（含几何未知），未建模地面仍需验证。</p>
+        </div>
+        <figure class="live-camera"><div class="live-camera-heading"><strong>真实相机画面</strong><span id="cameraStatus">未连接</span></div><div class="live-camera-frame"><img id="liveImage" alt="AirSim 当前相机实际画面" hidden><p id="cameraPlaceholder">连接后显示真实相机帧</p></div><figcaption id="cameraCaption">预测图层与预演时间轴不会改变实测结果。</figcaption></figure>
+      </article>
+      <article class="map-card">
+        <details class="workflow" id="workflow" open>
+          <summary>全流程检查 · 1—10 <span id="workflowStatus">等待场景计算</span></summary>
+          <nav id="workflowSteps" aria-label="十步探索流程"></nav>
+          <div class="workflow-heading"><h3 id="workflowTitle">01 · 三类基础地图</h3><span id="workflowSource">预测数据</span></div>
+          <p id="workflowExplanation"></p><div id="workflowFacts" class="workflow-facts"></div>
+          <div id="workflowTable" class="workflow-table" tabindex="0" aria-label="当前步骤计算明细"></div>
+          <p id="workflowNote" class="workflow-note"></p>
+        </details>
+        <div class="map-heading"><div><div class="map-title"><h3 id="mapTitle">全域可见机会</h3><span id="heightBadge">30 m</span></div><p id="mapDescription">颜色越深，可看见该区域的候选视点越多。</p></div><div class="map-tools"><button id="zoomOut" aria-label="缩小地图">−</button><button id="zoomIn" aria-label="放大地图">＋</button><button id="fit">全景</button></div></div>
+        <nav class="map-tabs" aria-label="预测与实时图层"><button data-mode="ground">G 地面高程</button><button data-mode="obstacle">H 障碍顶部高程</button><button data-mode="flyable">F 可飞区域</button><button data-mode="opportunity" class="active" aria-pressed="true">可见机会 · 预测</button><button data-mode="currentView">当前视场 · 预测</button><button data-mode="route">预算航线 · 预测</button><button data-mode="live">实时观测</button></nav>
+        <div class="map-assets"><p id="mapAssetInfo" role="status">正在读取影像与几何分辨率…</p><div><a id="downloadImagery" hidden>下载超清影像 PNG</a><a id="downloadMaps" hidden>下载三类地图 NPZ</a><a id="downloadMapLayer" hidden>下载当前地图 PNG</a></div><small>影像像素 ≠ 几何精度；G / H / F 为预测基础图，不计入已观测面积。</small></div>
+        <div class="map-display-controls" aria-label="地图显示细节">
+          <label id="mapVariantLabel" hidden>图层内容<select id="mapVariant"></select></label>
+          <label id="opportunitySourceLabel" hidden>机会口径<select id="opportunitySource"><option value="all">全部采样 P</option><option value="reachable">从起点可达的 P</option></select></label>
+          <label id="segmentSourceLabel" hidden>航段明细<select id="segmentSource"><option value="final">最终选用航段</option><option value="candidates">已评估候选航段</option></select></label>
+          <label>底图 <input id="imageOpacity" type="range" min="0" max="100" value="90" aria-label="底图透明度"><output id="imageOpacityLabel">90%</output></label>
+          <label>叠层 <input id="overlayOpacity" type="range" min="0" max="100" value="75" aria-label="叠层透明度"><output id="overlayOpacityLabel">75%</output></label>
+          <label class="check-label"><input id="showSamples" type="checkbox">A 点与单元边界</label>
+          <label class="check-label"><input id="showCandidates" type="checkbox" checked>P 候选视点</label>
+        </div>
+        <div class="map-stage" id="mapStage"><canvas id="map" tabindex="0" aria-label="城市覆盖预测地图；拖动平移，滚轮缩放，点击候选视点检查视场"></canvas><div class="north" aria-hidden="true">N<span>↑</span></div><div class="map-float"><span class="floating-dot"></span><span id="mapBadge">预测图层 · 30 m</span></div><div class="map-help">拖动平移 · 滚轮缩放 · 点击视点</div><div id="mapTooltip" class="map-tooltip" hidden></div><div id="emptyState" class="empty-state"><div class="empty-symbol">◈</div><strong id="emptyTitle">正在建立全域预评估</strong><p id="emptyDescription">加载地面、障碍与候选视点。计算完成后可比较三个高度。</p></div><div id="scale" class="map-scale"><span></span><small>100 m</small></div></div>
+        <div id="legend" class="legend"></div>
+        <div class="timeline"><button id="play" aria-label="播放预期航线" disabled>▶ 预演</button><input id="timeline" type="range" min="0" max="1" value="0" step="any" disabled aria-label="预期航线时间"><div><strong id="timeLabel">0 / 0 s</strong><small id="scrubCoverage">预期覆盖 0%</small></div></div>
+        <p id="routeStopNote" class="route-stop-note" hidden></p>
+      </article>
+      <div class="lower-grid">
+        <article class="panel comparison"><div class="panel-heading"><div><span class="eyebrow">HEIGHT COMPARISON</span><h3 id="comparisonHeading">同一预算，三个高度</h3></div><span id="comparisonBudget" class="quiet-chip">300 秒</span></div><div class="table-scroll"><table><thead><tr><th>高度</th><th>潜在可见</th><th>预期地面面积</th><th>预期覆盖</th><th>用时</th></tr></thead><tbody id="comparisonRows"><tr><td colspan="5" class="table-empty">预测完成后显示高度对比</td></tr></tbody></table></div><p id="comparisonNote" class="muted small">统一区域、相机与时间预算；点击一行切换高度。</p></article>
+        <article class="panel inspection"><div class="panel-heading"><div><span class="eyebrow">MAP INSPECTOR</span><h3>区域与视点检查</h3></div><span class="quiet-chip">预测</span></div><p id="inspectionText">点击地图查看单元信息，点击小圆点切换虚拟视点。</p><div class="view-stats"><div><span>当前可见</span><strong id="viewVisible">—</strong></div><div><span>视场内遮挡</span><strong id="viewBlocked">—</strong></div><div><span>未知几何</span><strong id="viewUnknown">—</strong></div></div><p class="muted small">开启遮挡判断时，黄色标记当前视场内被挡住的地面。</p></article>
+      </div>
+      <details class="limitations" open><summary>如何理解这份预测</summary><p>可见机会是离散候选视点与相机朝向的几何估计，不是可观测上限；航线途中的采样也可能增加预期覆盖。预算航线是启发式预览，并非最优路径保证。时间估计包含匀速航行、相机转动、观测与返程，不包含实际动力学、起降和离线计算。地面与高度图不能完整表达立面、悬挑、树冠下方或动态障碍，灰色未知区域需要进一步验证。预测覆盖不等于真实相机观测，也不能证明目标不存在。</p><p id="samplingNote">计算范围为所选场景；航线预演包含返程，实际起降与飞行能力需另行验证。</p></details>
+    </section>
+  </main>
+  <div id="toast" class="toast" role="alert" hidden></div>
+  <script type="module" src="/prediction.mjs"></script>
+</body>
+</html>

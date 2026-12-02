@@ -1,0 +1,423 @@
+{
+  "region": "Scene1",
+  "signature": "13079cba94cef2d1b920f769eb80f25beb97f0e55e63b23467b5580489d3e238",
+  "bounds": [
+    -4225.0,
+    6332.0,
+    -4105.5,
+    6431.0
+  ],
+  "resolution": 0.5,
+  "createdAt": "2026-11-08T16:26:20",
+  "fingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+  "holdoutP95": 5.707144737243652e-06,
+  "groundCells": 24801,
+  "eligibleGroundCells": 24824,
+  "patches": [
+    {
+      "patch": 1,
+      "offset": 0.003897830843925476,
+      "fitCells": 327,
+      "holdoutCells": 310,
+      "holdoutP95": 0.25000034272670746
+    },
+    {
+      "patch": 2,
+      "offset": 0.003897644579410553,
+      "fitCells": 1003,
+      "holdoutCells": 1003,
+      "holdoutP95": 0.09375014156103134
+    },
+    {
+      "patch": 3,
+      "offset": 0.003899708390235901,
+      "fitCells": 483,
+      "holdoutCells": 477,
+      "holdoutP95": 0.25000016391277313
+    },
+    {
+      "patch": 4,
+      "offset": 0.003896288573741913,
+      "fitCells": 423,
+      "holdoutCells": 422,
+      "holdoutP95": 0.24999742954969406
+    },
+    {
+      "patch": 5,
+      "offset": 0.0038958191871643066,
+      "fitCells": 601,
+      "holdoutCells": 601,
+      "holdoutP95": 2.7567148208618164e-06
+    },
+    {
+      "patch": 6,
+      "offset": 0.0038953647017478943,
+      "fitCells": 1014,
+      "holdoutCells": 1014,
+      "holdoutP95": 2.8908252716064453e-06
+    },
+    {
+      "patch": 7,
+      "offset": 0.003892168402671814,
+      "fitCells": 480,
+      "holdoutCells": 480,
+      "holdoutP95": 2.7567148208618164e-07
+    },
+    {
+      "patch": 9,
+      "offset": 0.0038979128003120422,
+      "fitCells": 391,
+      "holdoutCells": 387,
+      "holdoutP95": 0.24999748915433884
+    },
+    {
+      "patch": 10,
+      "offset": 0.003897629678249359,
+      "fitCells": 998,
+      "holdoutCells": 998,
+      "holdoutP95": 0.09375015646219254
+    },
+    {
+      "patch": 11,
+      "offset": 0.0038998275995254517,
+      "fitCells": 383,
+      "holdoutCells": 383,
+      "holdoutP95": 0.2499972715973854
+    },
+    {
+      "patch": 12,
+      "offset": 0.0038963928818702698,
+      "fitCells": 1002,
+      "holdoutCells": 1002,
+      "holdoutP95": 2.391636371612549e-06
+    },
+    {
+      "patch": 13,
+      "offset": 0.0038959309458732605,
+      "fitCells": 1024,
+      "holdoutCells": 1024,
+      "holdoutP95": 2.808868885040283e-06
+    },
+    {
+      "patch": 14,
+      "offset": 0.003895483911037445,
+      "fitCells": 986,
+      "holdoutCells": 986,
+      "holdoutP95": 3.0919909477233887e-06
+    },
+    {
+      "patch": 15,
+      "offset": 0.0038921721279621124,
+      "fitCells": 244,
+      "holdoutCells": 244,
+      "holdoutP95": 2.7194619178771973e-07
+    },
+    {
+      "patch": 16,
+      "offset": 0.003901436924934387,
+      "fitCells": 528,
+      "holdoutCells": 522,
+      "holdoutP95": 3.650784492492676e-07
+    },
+    {
+      "patch": 17,
+      "offset": 0.003898128867149353,
+      "fitCells": 375,
+      "holdoutCells": 373,
+      "holdoutP95": 0.2500000596046448
+    },
+    {
+      "patch": 18,
+      "offset": 0.003897629678249359,
+      "fitCells": 1017,
+      "holdoutCells": 1017,
+      "holdoutP95": 0.09375015646219254
+    },
+    {
+      "patch": 19,
+      "offset": 0.0038998275995254517,
+      "fitCells": 360,
+      "holdoutCells": 360,
+      "holdoutP95": 0.2499972589313984
+    },
+    {
+      "patch": 20,
+      "offset": 0.0038963928818702698,
+      "fitCells": 1019,
+      "holdoutCells": 1019,
+      "holdoutP95": 2.391636371612549e-06
+    },
+    {
+      "patch": 21,
+      "offset": 0.0038961172103881836,
+      "fitCells": 738,
+      "holdoutCells": 738,
+      "holdoutP95": 2.816319465637207e-06
+    },
+    {
+      "patch": 22,
+      "offset": 0.003898128867149353,
+      "fitCells": 343,
+      "holdoutCells": 343,
+      "holdoutP95": 5.640089511871338e-06
+    },
+    {
+      "patch": 23,
+      "offset": 0.0038950666785240173,
+      "fitCells": 35,
+      "holdoutCells": 35,
+      "holdoutP95": 2.7462840080261232e-06
+    },
+    {
+      "patch": 25,
+      "offset": 0.0038978084921836853,
+      "fitCells": 136,
+      "holdoutCells": 135,
+      "holdoutP95": 0.24999751299619674
+    },
+    {
+      "patch": 26,
+      "offset": 0.0038977116346359253,
+      "fitCells": 973,
+      "holdoutCells": 973,
+      "holdoutP95": 0.09375007450580597
+    },
+    {
+      "patch": 27,
+      "offset": 0.0038999617099761963,
+      "fitCells": 145,
+      "holdoutCells": 145,
+      "holdoutP95": 0.24999433159828185
+    },
+    {
+      "patch": 28,
+      "offset": 0.003896288573741913,
+      "fitCells": 889,
+      "holdoutCells": 889,
+      "holdoutP95": 2.682209014892578e-06
+    },
+    {
+      "patch": 29,
+      "offset": 0.0038960352540016174,
+      "fitCells": 495,
+      "holdoutCells": 495,
+      "holdoutP95": 2.9578804969787598e-06
+    },
+    {
+      "patch": 33,
+      "offset": 0.0038978904485702515,
+      "fitCells": 262,
+      "holdoutCells": 261,
+      "holdoutP95": 0.2500002831220627
+    },
+    {
+      "patch": 34,
+      "offset": 0.003897562623023987,
+      "fitCells": 1006,
+      "holdoutCells": 1006,
+      "holdoutP95": 0.09375022351741791
+    },
+    {
+      "patch": 35,
+      "offset": 0.003899887204170227,
+      "fitCells": 454,
+      "holdoutCells": 454,
+      "holdoutP95": 0.2499944120645523
+    },
+    {
+      "patch": 36,
+      "offset": 0.0038964152336120605,
+      "fitCells": 961,
+      "holdoutCells": 961,
+      "holdoutP95": 2.4884939193725586e-06
+    },
+    {
+      "patch": 37,
+      "offset": 0.003896079957485199,
+      "fitCells": 441,
+      "holdoutCells": 441,
+      "holdoutP95": 2.9280781745910645e-06
+    },
+    {
+      "patch": 41,
+      "offset": 0.003897830843925476,
+      "fitCells": 324,
+      "holdoutCells": 326,
+      "holdoutP95": 0.2499976009130478
+    },
+    {
+      "patch": 42,
+      "offset": 0.003897562623023987,
+      "fitCells": 1019,
+      "holdoutCells": 1019,
+      "holdoutP95": 0.09375022351741791
+    },
+    {
+      "patch": 43,
+      "offset": 0.003899887204170227,
+      "fitCells": 452,
+      "holdoutCells": 452,
+      "holdoutP95": 0.24999722838401794
+    },
+    {
+      "patch": 44,
+      "offset": 0.0038963928818702698,
+      "fitCells": 1020,
+      "holdoutCells": 1020,
+      "holdoutP95": 2.391636371612549e-06
+    },
+    {
+      "patch": 45,
+      "offset": 0.0038961172103881836,
+      "fitCells": 750,
+      "holdoutCells": 750,
+      "holdoutP95": 2.8312206268310547e-06
+    },
+    {
+      "patch": 46,
+      "offset": 0.003898210823535919,
+      "fitCells": 340,
+      "holdoutCells": 342,
+      "holdoutP95": 2.8230249881744383e-06
+    },
+    {
+      "patch": 47,
+      "offset": 0.003895096480846405,
+      "fitCells": 14,
+      "holdoutCells": 17,
+      "holdoutP95": 2.8833746910095215e-06
+    },
+    {
+      "patch": 48,
+      "offset": 0.003901161253452301,
+      "fitCells": 77,
+      "holdoutCells": 71,
+      "holdoutP95": 4.842877388000488e-07
+    },
+    {
+      "patch": 49,
+      "offset": 0.0038977935910224915,
+      "fitCells": 25,
+      "holdoutCells": 20,
+      "holdoutP95": 2.644956111907959e-06
+    },
+    {
+      "patch": 50,
+      "offset": 0.003897659480571747,
+      "fitCells": 181,
+      "holdoutCells": 181,
+      "holdoutP95": 0.09375012665987015
+    },
+    {
+      "patch": 52,
+      "offset": 0.003896377980709076,
+      "fitCells": 175,
+      "holdoutCells": 175,
+      "holdoutP95": 2.4065375328063965e-06
+    },
+    {
+      "patch": 53,
+      "offset": 0.0038959085941314697,
+      "fitCells": 192,
+      "holdoutCells": 192,
+      "holdoutP95": 4.0978193283081055e-07
+    },
+    {
+      "patch": 54,
+      "offset": 0.0038953758776187897,
+      "fitCells": 192,
+      "holdoutCells": 192,
+      "holdoutP95": 2.902001142501831e-06
+    },
+    {
+      "patch": 55,
+      "offset": 0.003895021975040436,
+      "fitCells": 61,
+      "holdoutCells": 58,
+      "holdoutP95": 2.7280300855636595e-06
+    },
+    {
+      "kind": "direct_cell_holdout",
+      "cells": 23905,
+      "holdoutP95": 5.46872615814209e-06
+    }
+  ],
+  "frames": [
+    {
+      "positionENU": [
+        -4194.5400390625,
+        6361.99951171875,
+        85.00000762939453
+      ],
+      "stamp": 1794126142213329408,
+      "split": "fit"
+    },
+    {
+      "positionENU": [
+        -4189.5400390625,
+        6367.0,
+        75.00000762939453
+      ],
+      "stamp": 1794126143158349568,
+      "split": "holdout"
+    },
+    {
+      "positionENU": [
+        -4135.0400390625,
+        6362.0,
+        85.0
+      ],
+      "stamp": 1794126144118370048,
+      "split": "fit"
+    },
+    {
+      "positionENU": [
+        -4130.0400390625,
+        6366.99951171875,
+        75.0
+      ],
+      "stamp": 1794126145087390720,
+      "split": "holdout"
+    },
+    {
+      "positionENU": [
+        -4194.5400390625,
+        6400.99951171875,
+        85.00000762939453
+      ],
+      "stamp": 1794126146140413184,
+      "split": "fit"
+    },
+    {
+      "positionENU": [
+        -4189.5400390625,
+        6406.0,
+        75.00000762939453
+      ],
+      "stamp": 1794126147091433472,
+      "split": "holdout"
+    },
+    {
+      "positionENU": [
+        -4135.0400390625,
+        6401.0,
+        85.0
+      ],
+      "stamp": 1794126148042453760,
+      "split": "fit"
+    },
+    {
+      "positionENU": [
+        -4130.0400390625,
+        6405.99951171875,
+        75.0
+      ],
+      "stamp": 1794126148996474112,
+      "split": "holdout"
+    }
+  ],
+  "setupOnly": true,
+  "vehicleMoved": false,
+  "scope": "Separate fit/holdout camera poses; observed ground patches only, no target truth",
+  "method": "patch validation plus independent same-cell holdout; preserves curbs and steps"
+}

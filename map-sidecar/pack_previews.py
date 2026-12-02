@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('map-sidecar/pack_atlas.py');s=p.read_text(encoding='utf-8-sig').replace("    temporary=folder/'atlas.zip.tmp'","    from atlas_previews import previews\n    images=previews(folder)\n    temporary=folder/'atlas.zip.tmp'").replace("        z.write(folder/'manifest.json','manifest.json')","        z.write(folder/'manifest.json','manifest.json')\n        for image in images:z.write(image,image.name)");p.write_text(s,encoding='utf8')

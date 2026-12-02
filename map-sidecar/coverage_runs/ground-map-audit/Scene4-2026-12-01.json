@@ -1,0 +1,176 @@
+{
+  "scene": "Scene4",
+  "checkedOn": "2026-12-01",
+  "reviewRelease": "20261123-213240-f1f9ad",
+  "reviewSha256": "3e482ba89dd1c24ba326c76fa0a06a1430c6fd638657d902dd592f7cec19e0c8",
+  "coordinateSystem": "ENU_METERS",
+  "gridSizeMetres": 0.5,
+  "candidateGroundM2": 25537.0,
+  "confirmedGroundM2": 21825.75,
+  "pendingGroundM2": 3711.25,
+  "confirmedCells": 87303,
+  "pendingCells": 14845,
+  "newlyClassifiedGroundM2": 0,
+  "pendingReasonGroups": [
+    {
+      "code": 5,
+      "meaning": "测到了上方表面，下方地面待确认",
+      "areaM2": 460.0,
+      "areaM2ByNumberOfFiniteGroups": [
+        189.5,
+        161.5,
+        89.75,
+        17.0,
+        2.25
+      ]
+    },
+    {
+      "code": 6,
+      "meaning": "有高度记录，仍无法确认是地面",
+      "areaM2": 2411.0,
+      "areaM2ByNumberOfFiniteGroups": [
+        0.0,
+        995.5,
+        843.75,
+        419.25,
+        152.5
+      ]
+    },
+    {
+      "code": 7,
+      "meaning": "可核对的地面高度记录不足",
+      "areaM2": 840.25,
+      "areaM2ByNumberOfFiniteGroups": [
+        840.25,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "checkedDepthGroups": [
+    "overheadFit",
+    "overheadHoldout",
+    "exteriorFit",
+    "exteriorHoldout"
+  ],
+  "groupCountMeaning": "每行依次列出四组归档高度中有 0、1、2、3、4 组存在有效数值的面积。组数不能单独确认地面属性。",
+  "sourceArchiveChecks": {
+    "overhead": {
+      "path": "coverage_runs/all-scenes-calibration/20261108-162611/Scene4-points.npz",
+      "sha256": "e5cba28531ac8897f62cb7023a0c0cd71866269d46fd78d031595b517e286e2d"
+    },
+    "exterior": {
+      "path": "data/scene-ground-probes/atlas-7ddafcd9dbd1-v9/Scene4.npz",
+      "sha256": "830b9252b4909c7f59631f6706db0cc68481813c76608d6331ca9d1bf1e5c4b6"
+    },
+    "exteriorRefinement": {
+      "path": "data/scene-ground-probes/atlas-7ddafcd9dbd1-v9/Scene4-refine.npz",
+      "sha256": "273338862c5bf3a1bb7b6f6a59cb19a66e93f2b7da8882e0dc5cf8418c382ab4"
+    }
+  },
+  "publishedGroundMatchesReviewedCells": true,
+  "legacyFiniteHeightsInPendingCells": 14845,
+  "legacyUniqueFiniteHeightsInPendingMetres": [
+    2.2737367544323206e-13
+  ],
+  "finiteConfirmedHeightsInPendingCells": 0,
+  "finiteConfirmedHeightsOutsideCandidateGround": 0,
+  "archivedClassification": "归档俯拍和斜视深度已经用于这版建图。现有核验资料未给这些待确认格提供独立的地面类别标注。",
+  "numericExport": {
+    "path": "coverage_runs/scene-maps/Scene4/maps.npz",
+    "sha256": "25eeb2ad0d18002a2f15207da5086a43c1b083c8f8676d2f131f1a4b8dede546",
+    "confirmedHeightKey": "GConfirmed",
+    "legacyHeightKey": "G",
+    "allOriginalArrayBytesPreserved": true
+  },
+  "existingSourcesRecheck": {
+    "reviewRelease": "20261123-213240-f1f9ad",
+    "photoSha256": "497cf79c3d13a212df357f87070fd8a5ecf203978d658c5ed8420944324b0f96",
+    "reviewSha256": "3e482ba89dd1c24ba326c76fa0a06a1430c6fd638657d902dd592f7cec19e0c8",
+    "survey": {
+      "taggedImageTiles": 24,
+      "tilesIntersectingScene": 12,
+      "intersectingTilesUsed": 12,
+      "taggedTilesWithNoAreaInScene": 12,
+      "pixelSizeMetres": 0.025,
+      "fullPhotoPixels": 56851200,
+      "validSourcePhotoPixels": 56851200,
+      "pixelsDifferingBetweenSourceAndPublished": 0,
+      "missingPhotoPixelsInScene": 0,
+      "pendingNativeCells": 14845,
+      "validPhotoPixelsOverPendingFootprints": 5938000
+    },
+    "heights": {
+      "originalGroupNames": [
+        "overheadFit",
+        "overheadHoldout",
+        "exteriorFit",
+        "exteriorHoldout"
+      ],
+      "additionalOverheadFields": [
+        "registeredPerspective",
+        "registeredOrthographic"
+      ],
+      "pendingAreaM2": 3711.25,
+      "atLeastOneOfSixM2": 2831,
+      "noneOfSixM2": 880.25,
+      "onlyAdditionalOverheadM2": 149.5,
+      "byOriginalReviewCode": [
+        {
+          "reviewCode": 5,
+          "areaM2": 460,
+          "withNoneOfFourButAtLeastOneOfTwoM2": 17.5,
+          "withNoneOfSixM2": 172
+        },
+        {
+          "reviewCode": 6,
+          "areaM2": 2411,
+          "withNoneOfFourButAtLeastOneOfTwoM2": 0,
+          "withNoneOfSixM2": 0
+        },
+        {
+          "reviewCode": 7,
+          "areaM2": 840.25,
+          "withNoneOfFourButAtLeastOneOfTwoM2": 132,
+          "withNoneOfSixM2": 708.25
+        }
+      ]
+    },
+    "publishedClassSources": {
+      "registeredAtlasSemanticStatus": "unavailable",
+      "registeredSceneSemanticStatus": "unavailable",
+      "exportedRoadFeatures": 0,
+      "exportedBuildingFeatures": 0,
+      "aoiRowsWithOnlyIdAndCoordinates": 33047
+    },
+    "checkedOn": "2026-12-01",
+    "history": {
+      "originallyPendingGroundM2": 10053.25,
+      "previouslyConfirmedFromThatAreaM2": 6342.0,
+      "checkedRegisteredReleases": [
+        {
+          "release": "20261123-212502-a0144c",
+          "sourceSha256": "88ad8df7e45cb5ddead3c90db5a2757700fddcdb884a5e28f52cce89eeee8b1c",
+          "formerlyConfirmedNowPendingM2": 0.0
+        },
+        {
+          "release": "20261123-213240-f1f9ad",
+          "sourceSha256": "3e482ba89dd1c24ba326c76fa0a06a1430c6fd638657d902dd592f7cec19e0c8",
+          "formerlyConfirmedNowPendingM2": 0.0
+        }
+      ]
+    },
+    "sources": {
+      "detailSurveyIndexSha256": "ed9d72a80fd0dda5edeb84a209b2a54ee14b12b36fe835d173db834891ee115d",
+      "orthographicIndexSha256": "67e13b285077ec52c2a495419779414bd99fd9ef6d31f6994cecf5b134c01a4a",
+      "atlasMetadataSha256": "2ecbf960dde5075bed2feb12e39cb0c757078752381a38df018dff7c433c68ac",
+      "sceneMetadataSha256": "288e05013ce0ddd8090f22512e79e5e90dc306ec11cf92febc328924caab824b"
+    },
+    "photoCheck": "按场景实际边界裁出每张原图，检查原图之间覆盖完整且无重叠，并逐像素比较颜色和有效标记。该项核验的是俯拍画面。",
+    "heightCheck": "原有四组高度和另外两层已登记俯拍高度按格去重。有效数值表示量到了表面，地面类别需要另外的证据。六组都无值仅描述这六个字段。",
+    "additionalGroundConfirmedThisCheckM2": 0,
+    "result": "原图均已入图，旧版已确认地面均有保留。此次核对了现有资料的完整性，未取得灰格的独立地面类别标注。"
+  }
+}

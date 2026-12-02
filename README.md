@@ -11,9 +11,12 @@
 
 ## 开始使用
 
-在项目原用的 Windows Python 3.9 环境中，覆盖模块依赖见 `map-sidecar/coverage_mission/requirements.txt`。安装匹配的依赖后，可在仓库根目录运行离线预评估页面。
+在项目原用的 Windows Python 3.9 环境中，覆盖模块依赖见 `map-sidecar/coverage_mission/requirements.txt`。首次克隆到新目录后，先在本机重建地图索引。历史地图几何指纹包含开发机的校准文件路径。以下命令从随仓库提供的地图数据重新导出六场景地图，再启动离线预评估页面。
 
 ```powershell
+cd map-sidecar
+python -m coverage_mission.prepare_scene_maps --skip-predictions
+cd ..
 python CityAVOS/predict_main.py
 ```
 

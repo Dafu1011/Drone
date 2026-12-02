@@ -1,0 +1,12 @@
+import airsim,time
+c=airsim.MultirotorClient(timeout_value=15)
+c.reset()
+c.enableApiControl(True)
+c.simSetVehiclePose(airsim.Pose(airsim.Vector3r(7481.666,-3555.187,-90),airsim.to_quaternion(0,0,0)),True)
+print('arm',c.armDisarm(True),flush=True)
+print('before',c.getMultirotorState().landed_state,flush=True)
+c.takeoffAsync(timeout_sec=10).join()
+print('takeoff',c.getMultirotorState().kinematics_estimated.position,flush=True)
+c.moveByVelocityZAsync(0,0,-90,5).join()
+print('after',c.getMultirotorState().kinematics_estimated.position,flush=True)
+c.hoverAsync().join()

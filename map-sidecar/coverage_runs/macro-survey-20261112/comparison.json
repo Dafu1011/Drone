@@ -1,0 +1,466 @@
+{
+  "runs": [
+    {
+      "id": "20261112-171425-a0959f64",
+      "outcome": "inconclusive",
+      "reason": "budget_reserved_for_return",
+      "budget": 1200.0,
+      "searchStoppedAt": 995.7349999998696,
+      "elapsed": 1101.98,
+      "referenceArea": 8519.719,
+      "referenceCoverage": 0.014084351258733621,
+      "facadeArea": 327.719,
+      "groundCoverage": 0.11388,
+      "repeatRatio": 0.7362533072496426,
+      "detectionSeconds": 409.211,
+      "processedFrames": 155,
+      "failedFrames": 0,
+      "pathLength": 708.27,
+      "enteredSectorInteriors": [
+        "NE",
+        "SE",
+        "SW"
+      ],
+      "mapFingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "startENU": [
+        -3655.5,
+        6122.5,
+        20.012405395507812
+      ],
+      "closestHorizontalToAnnotation": 212.74675879060226,
+      "searchBounds": [
+        -3838.532470703125,
+        5968.49169921875,
+        -3597.509765625,
+        6122.5
+      ],
+      "sectorSurvey": null,
+      "landing": {
+        "groundContact": true,
+        "disarmed": true,
+        "landedState": 1,
+        "positionENU": [
+          -3655.545166015625,
+          6122.45751953125,
+          0.3408640921115875
+        ],
+        "timestamp": 1794475978560743680,
+        "apiControl": false,
+        "afterMissionOnly": true,
+        "landingGround": 0.3365372605208137,
+        "groundMeasurement": {
+          "source": "downward AirSim DepthPlanar",
+          "ground": 0.3365372605208137,
+          "mapGround": 0.14649587869644165,
+          "offset": 0.17846872195641872,
+          "samples": 826,
+          "heightSpread": 4.3866899090971856e-07,
+          "maximumHeight": 0.32496491801936145,
+          "fullFootprint": true,
+          "scope": "landing footprint only",
+          "frames": 3,
+          "positionENU": [
+            -3655.54541015625,
+            6122.45751953125,
+            20.104177474975586
+          ]
+        },
+        "recovery": [],
+        "diagnostics": []
+      },
+      "collision": null,
+      "constraintViolations": 0,
+      "targetAnnotationUsedOnlyOffline": true,
+      "observedVoxelsWithin10mOfAnnotation": 0,
+      "detections": []
+    },
+    {
+      "id": "20261112-180659-9bd73477",
+      "outcome": "inconclusive",
+      "reason": "budget_reserved_for_return",
+      "budget": 1200.0,
+      "searchStoppedAt": 1086.780999999959,
+      "elapsed": 1142.53,
+      "referenceArea": 4620.25,
+      "referenceCoverage": 0.007637954476616309,
+      "facadeArea": 164.25,
+      "groundCoverage": 0.05752,
+      "repeatRatio": 0.6394812949085938,
+      "detectionSeconds": 476.867,
+      "processedFrames": 158,
+      "failedFrames": 2,
+      "pathLength": 593.92,
+      "enteredSectorInteriors": [
+        "NE",
+        "NW",
+        "SE",
+        "SW"
+      ],
+      "mapFingerprint": "7ddafcd9dbd153a089a771303c9125e459b898f38acddf9aedcc9999bc0314ba",
+      "startENU": [
+        -3655.5,
+        6122.5,
+        20.009218215942383
+      ],
+      "closestHorizontalToAnnotation": 106.705296087159,
+      "searchBounds": [
+        -3745.460693359375,
+        6068.1376953125,
+        -3638.549072265625,
+        6227.61328125
+      ],
+      "sectorSurvey": {
+        "phase": "blind_refinement",
+        "shape": [
+          2,
+          2
+        ],
+        "servedCount": 4,
+        "totalCount": 4,
+        "activeSector": null,
+        "criterion": {
+          "minimumDistinctViews": 2,
+          "minimumLocalReferenceArea": 8.0,
+          "minimumTranslation": 12.0,
+          "alternativeYawChange": 45,
+          "alternativePitchChange": 20,
+          "vehicleMustEnterInterior": true,
+          "validDetectorRequired": true
+        },
+        "meaning": "Basic search opportunity only; not sector clearance, coverage or target absence.",
+        "sectors": [
+          {
+            "id": "SW",
+            "bounds": [
+              -3874.0,
+              5918.0,
+              -3693.5,
+              6087.0
+            ],
+            "basicObserved": true,
+            "enteredAt": 226.203,
+            "servedAt": 242.844,
+            "observations": 3,
+            "attempts": 2,
+            "evidence": [
+              {
+                "t": 226.203,
+                "pose": {
+                  "x": -3712.968994140625,
+                  "y": 6068.4287109375,
+                  "z": 20.03860092163086,
+                  "yaw": 227.93052319341146,
+                  "pitch": -2.385526583998497
+                },
+                "localReferenceArea": 57.562
+              },
+              {
+                "t": 242.844,
+                "pose": {
+                  "x": -3713.415283203125,
+                  "y": 6068.4287109375,
+                  "z": 20.0106258392334,
+                  "yaw": 231.5320630289491,
+                  "pitch": -26.99999671984036
+                },
+                "localReferenceArea": 155.0
+              }
+            ]
+          },
+          {
+            "id": "SE",
+            "bounds": [
+              -3693.5,
+              5918.0,
+              -3513.0,
+              6087.0
+            ],
+            "basicObserved": true,
+            "enteredAt": 91.5,
+            "servedAt": 103.406,
+            "observations": 3,
+            "attempts": 2,
+            "evidence": [
+              {
+                "t": 91.5,
+                "pose": {
+                  "x": -3655.5,
+                  "y": 6068.869140625,
+                  "z": 23.692686080932617,
+                  "yaw": 136.93597615689842,
+                  "pitch": 0.4972495423452485
+                },
+                "localReferenceArea": 27.0
+              },
+              {
+                "t": 103.406,
+                "pose": {
+                  "x": -3655.5,
+                  "y": 6068.396484375,
+                  "z": 23.690330505371094,
+                  "yaw": 195.6130798279392,
+                  "pitch": -2.529256348109745
+                },
+                "localReferenceArea": 92.0
+              }
+            ]
+          },
+          {
+            "id": "NW",
+            "bounds": [
+              -3874.0,
+              6087.0,
+              -3693.5,
+              6256.0
+            ],
+            "basicObserved": true,
+            "enteredAt": 295.078,
+            "servedAt": 307.265,
+            "observations": 3,
+            "attempts": 2,
+            "evidence": [
+              {
+                "t": 295.078,
+                "pose": {
+                  "x": -3713.463623046875,
+                  "y": 6105.04443359375,
+                  "z": 22.514009475708008,
+                  "yaw": 289.96381379128457,
+                  "pitch": -5.428435005933238
+                },
+                "localReferenceArea": 182.0
+              },
+              {
+                "t": 307.265,
+                "pose": {
+                  "x": -3713.463623046875,
+                  "y": 6105.6474609375,
+                  "z": 22.5119571685791,
+                  "yaw": 358.2528792179632,
+                  "pitch": -1.9054689821293778
+                },
+                "localReferenceArea": 78.0
+              }
+            ]
+          },
+          {
+            "id": "NE",
+            "bounds": [
+              -3693.5,
+              6087.0,
+              -3513.0,
+              6256.0
+            ],
+            "basicObserved": true,
+            "enteredAt": 1.453,
+            "servedAt": 4.156,
+            "observations": 2,
+            "attempts": 0,
+            "evidence": [
+              {
+                "t": 1.453,
+                "pose": {
+                  "x": -3655.5,
+                  "y": 6122.5,
+                  "z": 20.009218215942383,
+                  "yaw": 0.0,
+                  "pitch": -44.99999481355351
+                },
+                "localReferenceArea": 735.0
+              },
+              {
+                "t": 4.156,
+                "pose": {
+                  "x": -3655.5,
+                  "y": 6122.5,
+                  "z": 20.007503509521484,
+                  "yaw": 66.64123877882086,
+                  "pitch": -25.000000812093013
+                },
+                "localReferenceArea": 197.937
+              }
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 4.156,
+            "sector": "NE",
+            "kind": "basic_observation_received",
+            "pose": {
+              "x": -3655.5,
+              "y": 6122.5,
+              "z": 20.007503509521484,
+              "yaw": 66.64123877882086,
+              "pitch": -25.000000812093013
+            },
+            "coverageCredited": false
+          },
+          {
+            "t": 103.406,
+            "sector": "SE",
+            "kind": "basic_observation_received",
+            "pose": {
+              "x": -3655.5,
+              "y": 6068.396484375,
+              "z": 23.690330505371094,
+              "yaw": 195.6130798279392,
+              "pitch": -2.529256348109745
+            },
+            "coverageCredited": false
+          },
+          {
+            "t": 242.844,
+            "sector": "SW",
+            "kind": "basic_observation_received",
+            "pose": {
+              "x": -3713.415283203125,
+              "y": 6068.4287109375,
+              "z": 20.0106258392334,
+              "yaw": 231.5320630289491,
+              "pitch": -26.99999671984036
+            },
+            "coverageCredited": false
+          },
+          {
+            "t": 307.265,
+            "sector": "NW",
+            "kind": "basic_observation_received",
+            "pose": {
+              "x": -3713.463623046875,
+              "y": 6105.6474609375,
+              "z": 22.5119571685791,
+              "yaw": 358.2528792179632,
+              "pitch": -1.9054689821293778
+            },
+            "coverageCredited": false
+          }
+        ]
+      },
+      "landing": {
+        "groundContact": true,
+        "disarmed": true,
+        "landedState": 0,
+        "positionENU": [
+          -3655.075439453125,
+          6122.0546875,
+          0.3390146791934967
+        ],
+        "timestamp": 1794479174144914688,
+        "apiControl": false,
+        "afterMissionOnly": true,
+        "landingGround": 0.3277604757528749,
+        "groundMeasurement": {
+          "source": "downward AirSim DepthPlanar",
+          "ground": 0.3277604757528749,
+          "mapGround": 0.14649587869644165,
+          "offset": 0.18196897646458154,
+          "samples": 832,
+          "heightSpread": 0.0005894098143851556,
+          "maximumHeight": 0.3288814855610127,
+          "fullFootprint": true,
+          "scope": "landing footprint only",
+          "frames": 3,
+          "positionENU": [
+            -3655.11865234375,
+            6122.05517578125,
+            20.035215377807617
+          ]
+        },
+        "recovery": [],
+        "diagnostics": []
+      },
+      "collision": null,
+      "constraintViolations": 0,
+      "targetAnnotationUsedOnlyOffline": true,
+      "observedVoxelsWithin10mOfAnnotation": 249,
+      "detections": [],
+      "firstPassCompletedAt": 307.265,
+      "refinementBeforeAllServed": [],
+      "selectedServedSectorDuringFirstPass": [],
+      "basicEvidenceChecks": [
+        {
+          "sector": "SW",
+          "t": 226.203,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 57.562,
+          "minimumAreaPassed": true
+        },
+        {
+          "sector": "SW",
+          "t": 242.844,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 155.0,
+          "minimumAreaPassed": true
+        },
+        {
+          "sector": "SE",
+          "t": 91.5,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 27.0,
+          "minimumAreaPassed": true
+        },
+        {
+          "sector": "SE",
+          "t": 103.406,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 92.0,
+          "minimumAreaPassed": true
+        },
+        {
+          "sector": "NW",
+          "t": 295.078,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 182.0,
+          "minimumAreaPassed": true
+        },
+        {
+          "sector": "NW",
+          "t": 307.265,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 78.0,
+          "minimumAreaPassed": true
+        },
+        {
+          "sector": "NE",
+          "t": 1.453,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 735.0,
+          "minimumAreaPassed": true
+        },
+        {
+          "sector": "NE",
+          "t": 4.156,
+          "insideInterior": true,
+          "recordedObservationExists": true,
+          "samePose": true,
+          "validDetector": true,
+          "localReferenceArea": 197.937,
+          "minimumAreaPassed": true
+        }
+      ]
+    }
+  ],
+  "limitation": "One paired engineering trial, not statistical proof. Sector opportunity is not complete coverage. Annotation is used only after flight."
+}
